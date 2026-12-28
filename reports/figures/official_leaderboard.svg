@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="548" viewBox="0 0 980 548">
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <text x="24" y="34" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700" fill="#0f172a">PLE Official Judge Leaderboard (Mean Completed Score vs. /29 Coverage)</text>
+  <text x="24" y="56" font-family="Inter,Arial,sans-serif" font-size="12" fill="#475569">Teal = ple-harness2-general-v2 (H2v2) | Slate = prior v10/v10x baselines | Lower inner bar = score scaled to all 29 tasks</text>
+  <line x1="285" y1="70" x2="285" y2="500" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+<text x="285" y="516" text-anchor="middle" font-family="monospace" font-size="11" fill="#475569">0.0</text>
+<line x1="393" y1="70" x2="393" y2="500" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+<text x="393" y="516" text-anchor="middle" font-family="monospace" font-size="11" fill="#475569">0.2</text>
+<line x1="501" y1="70" x2="501" y2="500" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+<text x="501" y="516" text-anchor="middle" font-family="monospace" font-size="11" fill="#475569">0.4</text>
+<line x1="609" y1="70" x2="609" y2="500" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+<text x="609" y="516" text-anchor="middle" font-family="monospace" font-size="11" fill="#475569">0.6</text>
+<line x1="717" y1="70" x2="717" y2="500" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+<text x="717" y="516" text-anchor="middle" font-family="monospace" font-size="11" fill="#475569">0.8</text>
+<line x1="825" y1="70" x2="825" y2="500" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+<text x="825" y="516" text-anchor="middle" font-family="monospace" font-size="11" fill="#475569">1.0</text>
+  <g transform="translate(0,78)">
+  <text x="273" y="20" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="12" fill="#0f172a">H2v2 AGY Hydrogen (per-Q 1-shot)</text>
+  <rect x="285" y="6" width="540" height="20" rx="3" fill="#e2e8f0"/>
+  <rect x="285" y="6" width="322" height="20" rx="3" fill="#0f766e" opacity="0.9"/>
+  <rect x="285" y="18" width="44" height="8" rx="2" fill="#14b8a6" opacity="0.95"/>
+  <text x="835" y="20" font-family="monospace" font-size="11.5" fill="#0f172a">0.5968 (4/29 | 2/4 HC)</text>
+</g>
+<g transform="translate(0,116)">
+  <text x="273" y="20" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="12" fill="#0f172a">Muse Ember H2v2 100t (all 29)</text>
+  <rect x="285" y="6" width="540" height="20" rx="3" fill="#e2e8f0"/>
+  <rect x="285" y="6" width="306" height="20" rx="3" fill="#0f766e" opacity="0.9"/>
+  <rect x="285" y="18" width="306" height="8" rx="2" fill="#14b8a6" opacity="0.95"/>
+  <text x="835" y="20" font-family="monospace" font-size="11.5" fill="#0f172a">0.5671 (29/29 | 12/29 HC)</text>
+</g>
+<g transform="translate(0,154)">
+  <text x="273" y="20" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="12" fill="#0f172a">H2v2 AGY Helium (per-Q 1-shot)</text>
+  <rect x="285" y="6" width="540" height="20" rx="3" fill="#e2e8f0"/>
+  <rect x="285" y="6" width="277" height="20" rx="3" fill="#0f766e" opacity="0.9"/>
+  <rect x="285" y="18" width="153" height="8" rx="2" fill="#14b8a6" opacity="0.95"/>
+  <text x="835" y="20" font-family="monospace" font-size="11.5" fill="#0f172a">0.5138 (16/29 | 4/16 HC)</text>
+</g>
+<g transform="translate(0,192)">
+  <text x="273" y="20" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="12" fill="#0f172a">Book 4 v10 AGY Hydrogen</text>
+  <rect x="285" y="6" width="540" height="20" rx="3" fill="#e2e8f0"/>
+  <rect x="285" y="6" width="245" height="20" rx="3" fill="#64748b" opacity="0.9"/>
+  <rect x="285" y="18" width="211" height="8" rx="2" fill="#94a3b8" opacity="0.95"/>
+  <text x="835" y="20" font-family="monospace" font-size="11.5" fill="#0f172a">0.4535 (25/29 | 1/25 HC)</text>
+</g>
+<g transform="translate(0,230)">
+  <text x="273" y="20" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="12" fill="#0f172a">H2v2 OpenRouter Particle-1:free</text>
+  <rect x="285" y="6" width="540" height="20" rx="3" fill="#e2e8f0"/>
+  <rect x="285" y="6" width="239" height="20" rx="3" fill="#0f766e" opacity="0.9"/>
+  <rect x="285" y="18" width="33" height="8" rx="2" fill="#14b8a6" opacity="0.95"/>
+  <text x="835" y="20" font-family="monospace" font-size="11.5" fill="#0f172a">0.4433 (4/29 | 2/4 HC)</text>
+</g>
+<g transform="translate(0,268)">
+  <text x="273" y="20" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="12" fill="#0f172a">Book 2 v10x-multi Helium</text>
+  <rect x="285" y="6" width="540" height="20" rx="3" fill="#e2e8f0"/>
+  <rect x="285" y="6" width="208" height="20" rx="3" fill="#64748b" opacity="0.9"/>
+  <rect x="285" y="18" width="208" height="8" rx="2" fill="#94a3b8" opacity="0.95"/>
+  <text x="835" y="20" font-family="monospace" font-size="11.5" fill="#0f172a">0.3856 (29/29 | n/a)</text>
+</g>
+<g transform="translate(0,306)">
+  <text x="273" y="20" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="12" fill="#0f172a">Book 1 v10-fix Helium</text>
+  <rect x="285" y="6" width="540" height="20" rx="3" fill="#e2e8f0"/>
+  <rect x="285" y="6" width="176" height="20" rx="3" fill="#64748b" opacity="0.9"/>
+  <rect x="285" y="18" width="176" height="8" rx="2" fill="#94a3b8" opacity="0.95"/>
+  <text x="835" y="20" font-family="monospace" font-size="11.5" fill="#0f172a">0.3255 (29/29 | n/a)</text>
+</g>
+<g transform="translate(0,344)">
+  <text x="273" y="20" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="12" fill="#0f172a">Book 4 v10x-apex Helium</text>
+  <rect x="285" y="6" width="540" height="20" rx="3" fill="#e2e8f0"/>
+  <rect x="285" y="6" width="175" height="20" rx="3" fill="#64748b" opacity="0.9"/>
+  <rect x="285" y="18" width="115" height="8" rx="2" fill="#94a3b8" opacity="0.95"/>
+  <text x="835" y="20" font-family="monospace" font-size="11.5" fill="#0f172a">0.3242 (19/29 | 4/19 HC)</text>
+</g>
+<g transform="translate(0,382)">
+  <text x="273" y="20" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="12" fill="#0f172a">H2v2 NVIDIA Nemotron 3.5 Super VL</text>
+  <rect x="285" y="6" width="540" height="20" rx="3" fill="#e2e8f0"/>
+  <rect x="285" y="6" width="156" height="20" rx="3" fill="#0f766e" opacity="0.9"/>
+  <rect x="285" y="18" width="48" height="8" rx="2" fill="#14b8a6" opacity="0.95"/>
+  <text x="835" y="20" font-family="monospace" font-size="11.5" fill="#0f172a">0.2887 (9/29 | 6/9 HC)</text>
+</g>
+<g transform="translate(0,420)">
+  <text x="273" y="20" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="12" fill="#0f172a">Book 3 v10x-omega Helium</text>
+  <rect x="285" y="6" width="540" height="20" rx="3" fill="#e2e8f0"/>
+  <rect x="285" y="6" width="152" height="20" rx="3" fill="#64748b" opacity="0.9"/>
+  <rect x="285" y="18" width="152" height="8" rx="2" fill="#94a3b8" opacity="0.95"/>
+  <text x="835" y="20" font-family="monospace" font-size="11.5" fill="#0f172a">0.2816 (29/29 | n/a)</text>
+</g>
+<g transform="translate(0,458)">
+  <text x="273" y="20" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="12" fill="#0f172a">H2v2 Gemini 3.5 Flash Lite</text>
+  <rect x="285" y="6" width="540" height="20" rx="3" fill="#e2e8f0"/>
+  <rect x="285" y="6" width="64" height="20" rx="3" fill="#0f766e" opacity="0.9"/>
+  <rect x="285" y="18" width="40" height="8" rx="2" fill="#14b8a6" opacity="0.95"/>
+  <text x="835" y="20" font-family="monospace" font-size="11.5" fill="#0f172a">0.1179 (18/29 | 0/18 HC)</text>
+</g>
+  <text x="24" y="534" font-family="Inter,Arial,sans-serif" font-size="11" fill="#64748b">Source: Official gemini-helium Judge JSONs on binterizwan678/ple-harness-checkpoints (zero contamination; zero tests/ mounted on solvers).</text>
+</svg>

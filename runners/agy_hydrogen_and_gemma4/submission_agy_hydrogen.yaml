@@ -1,0 +1,30 @@
+# Copyright 2026 Google LLC
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+#
+# Template based on ple-repo/sample_submissions/agy-gemini/submission.yaml.
+# Usage: copy this file as `submission.yaml` alongside install.sh, serve.py,
+# task_mcp.py, and taskbridge.py from ple-repo/sample_submissions/agy-gemini/.
+#
+# Notes for google-cloud/gemini-4-hydrogen on agy 1.4.10:
+# - gemini-4-hydrogen is not in agy 1.4.10's built-in catalog, so serve.py
+#   registers `gemini-4-hydrogen-byom` in settings.json with agy's dynamic
+#   thinking budget (AGY_EFFORT is not applied to -byom models).
+# - AGY_CONTEXT_WINDOW=1048576 configures compaction ~70k tokens below 1M.
+
+name: agy-gemini-4-hydrogen
+model_api: google-cloud/gemini-4-hydrogen
+install: bash {src}/install.sh
+serve: /opt/harness/venv/bin/python {src}/serve.py
+env:
+  AGY_CONTEXT_WINDOW: "1048576"

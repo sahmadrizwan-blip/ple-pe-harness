@@ -1,0 +1,20 @@
+name: ple-pe-harness
+model_api: google-cloud/gemini-4-neon
+# Phase 2 switch: change ONLY model_api above to any Google-sponsored model
+# (e.g., google-cloud/gemini-4-neon, google-cloud/gemini-4-hydrogen, google-cloud/gemini-4-carbon).
+install: >-
+  uv venv --python 3.12 /opt/harness/venv
+  && uv pip install --python /opt/harness/venv/bin/python -r {src}/requirements.txt
+serve: /opt/harness/venv/bin/python {src}/serve.py
+env:
+  PLE_HARNESS2_OVERLAY_DIR: "{src}/harness2"
+  PLE_MAX_TURNS: "100"
+  PLE_MAX_VERIFY_RETRIES: "4"
+  PLE_CONTEXT_WINDOW: "1048576"
+  PLE_COMPACT_AT_TOKENS: "140000"
+  PLE_MAX_OUTPUT_TOKENS: "65536"
+  PLE_MAX_ACTIVE_IMAGES: "5"
+  PLE_MAX_IMAGE_BYTES: "12000000"
+  PLE_ENABLE_PROMPT_CACHE: "1"
+  PLE_VERIFY_REQUIRED: "1"
+  PLE_TMP_DIR: "/tmp/ple_harness"

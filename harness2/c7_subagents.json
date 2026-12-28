@@ -1,0 +1,6 @@
+{
+  "verify_required": true,
+  "max_verify_retries": 4,
+  "verifier_reasoning_effort": "medium",
+  "max_turns": 100
+}

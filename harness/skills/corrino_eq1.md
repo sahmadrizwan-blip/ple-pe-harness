@@ -1,0 +1,11 @@
+# Skill: Corrino / Eq. 1 Package (`submission.zip`)
+- **Hard-Constraint Cliff (`s = 0.4*p + 0.6*G*O'`):** `G = 1` iff EVERY hard constraint passes. Never trade a hard constraint violation for lower cost or shorter cable/pipe length.
+- **Mandatory Register:** Call `register_constraint` for EVERY hard constraint with `source_file`, `clause_or_page`, `threshold`, `units`, and `tolerance` before writing code. Empty `constraints.json` fails `G=0`.
+- **Exact Output Path & Double-Path Check:** Verify the exact required `submission.zip` path in the prompt (watch for `/filesystem/filesystem/...` vs `/filesystem/...`). Never leave deliverables only in `/tmp` or as symlinks.
+- **Early Feasible Draft + Atomic Rollback:** Build a 100% feasible (`G=1`) `submission.zip` early, verify every number numerically in Python, call `snapshot_feasible`, and only then optimize the objective (`O'`).
+- **Internal ZIP Audit:** Every member inside `submission.zip` is graded:
+  - `.csv`: exact required headers, UTF-8, non-empty, zero unexpected `NaN`/`Inf`.
+  - `.json`: strict valid JSON (no `NaN`/`Infinity`, exact schema keys/units).
+  - `.xlsx`: live formulas (never hardcoded totals), zero `#REF!`/`#DIV/0!`/`#VALUE!`/`#NAME?`/`#N/A`/`#NUM!` after recalculation.
+  - `.docx`/`.pdf`/`.md`: numbers must match CSV/XLSX/JSON to the last significant digit; NEVER deliver `.odt`/`.ods`/`.odp`.
+- **Revision Control:** Check `.eml`, `ADDENDUM`, `Rev.2`, and `SUPERSEDED` files before freezing parameters.

@@ -1,0 +1,253 @@
+{
+  "schema": "ple-two-container-specs/v1",
+  "sourceRepo": "google/physical-engineerings-last-exam",
+  "harness": {
+    "cpus": 2,
+    "memoryMb": 4096,
+    "storageMb": 10240,
+    "readOnlyRootfs": true,
+    "uid": 1000,
+    "gid": 1000,
+    "bundleLimitGb": 2,
+    "sbxShape": "small"
+  },
+  "shapeCounts": {
+    "small": 6,
+    "medium": 18,
+    "large": 5
+  },
+  "tasks": [
+    {
+      "task": "backfeed-energization-reply",
+      "cpus": 4,
+      "memoryMb": 12288,
+      "storageMb": 10240,
+      "timeoutSec": 1800,
+      "sbxShape": "large"
+    },
+    {
+      "task": "cooling-water-flush-plan",
+      "cpus": 4,
+      "memoryMb": 8192,
+      "storageMb": null,
+      "timeoutSec": 4800,
+      "sbxShape": "medium"
+    },
+    {
+      "task": "data-center-site-model",
+      "cpus": 2,
+      "memoryMb": 4096,
+      "storageMb": 10240,
+      "timeoutSec": 1800,
+      "sbxShape": "small"
+    },
+    {
+      "task": "data-hall-device-takeoff",
+      "cpus": 4,
+      "memoryMb": 8192,
+      "storageMb": null,
+      "timeoutSec": 4800,
+      "sbxShape": "medium"
+    },
+    {
+      "task": "data-hall-mep-routing",
+      "cpus": 2,
+      "memoryMb": 4096,
+      "storageMb": 10240,
+      "timeoutSec": 1800,
+      "sbxShape": "small"
+    },
+    {
+      "task": "data-hall-mep-routing-offset",
+      "cpus": 2,
+      "memoryMb": 4096,
+      "storageMb": 10240,
+      "timeoutSec": 1800,
+      "sbxShape": "small"
+    },
+    {
+      "task": "division-26-specifications",
+      "cpus": 4,
+      "memoryMb": 8192,
+      "storageMb": null,
+      "timeoutSec": 4800,
+      "sbxShape": "medium"
+    },
+    {
+      "task": "emergency-spillway-check",
+      "cpus": 2,
+      "memoryMb": 8192,
+      "storageMb": 10240,
+      "timeoutSec": 1800,
+      "sbxShape": "medium"
+    },
+    {
+      "task": "engineers-estimate-check",
+      "cpus": 2,
+      "memoryMb": 4096,
+      "storageMb": 10240,
+      "timeoutSec": 1800,
+      "sbxShape": "small"
+    },
+    {
+      "task": "eor-review-corrections",
+      "cpus": 4,
+      "memoryMb": 8192,
+      "storageMb": 10240,
+      "timeoutSec": 9900,
+      "sbxShape": "medium"
+    },
+    {
+      "task": "fill-compaction-acceptance",
+      "cpus": 2,
+      "memoryMb": 8192,
+      "storageMb": 10240,
+      "timeoutSec": 1800,
+      "sbxShape": "medium"
+    },
+    {
+      "task": "fire-solve-convergence",
+      "cpus": 2,
+      "memoryMb": 8192,
+      "storageMb": 10240,
+      "timeoutSec": 1800,
+      "sbxShape": "medium"
+    },
+    {
+      "task": "fire-test-validation-memo",
+      "cpus": 2,
+      "memoryMb": 4096,
+      "storageMb": 10240,
+      "timeoutSec": 1800,
+      "sbxShape": "small"
+    },
+    {
+      "task": "footing-settlement-verification",
+      "cpus": 2,
+      "memoryMb": 8192,
+      "storageMb": 10240,
+      "timeoutSec": 1800,
+      "sbxShape": "medium"
+    },
+    {
+      "task": "foundation-strategy",
+      "cpus": 4,
+      "memoryMb": 8192,
+      "storageMb": 10240,
+      "timeoutSec": 9900,
+      "sbxShape": "medium"
+    },
+    {
+      "task": "frame-extension-method",
+      "cpus": 4,
+      "memoryMb": 8192,
+      "storageMb": 10240,
+      "timeoutSec": 9900,
+      "sbxShape": "medium"
+    },
+    {
+      "task": "heat-rejection-life-cycle-cost",
+      "cpus": 4,
+      "memoryMb": 8192,
+      "storageMb": null,
+      "timeoutSec": 4800,
+      "sbxShape": "medium"
+    },
+    {
+      "task": "landscape-sheet-revision",
+      "cpus": 2,
+      "memoryMb": 4096,
+      "storageMb": 10240,
+      "timeoutSec": 1800,
+      "sbxShape": "small"
+    },
+    {
+      "task": "les-mesh-resolution",
+      "cpus": 2,
+      "memoryMb": 8192,
+      "storageMb": 10240,
+      "timeoutSec": 1800,
+      "sbxShape": "medium"
+    },
+    {
+      "task": "lv-cable-sizing",
+      "cpus": 4,
+      "memoryMb": 8192,
+      "storageMb": 10240,
+      "timeoutSec": 9900,
+      "sbxShape": "medium"
+    },
+    {
+      "task": "mv-conveyance-study",
+      "cpus": 4,
+      "memoryMb": 8192,
+      "storageMb": null,
+      "timeoutSec": 4800,
+      "sbxShape": "medium"
+    },
+    {
+      "task": "permission-to-operate-memo",
+      "cpus": 4,
+      "memoryMb": 12288,
+      "storageMb": 10240,
+      "timeoutSec": 1800,
+      "sbxShape": "large"
+    },
+    {
+      "task": "pre-application-capacity-response",
+      "cpus": 4,
+      "memoryMb": 12288,
+      "storageMb": 10240,
+      "timeoutSec": 1800,
+      "sbxShape": "large"
+    },
+    {
+      "task": "roof-deck-design",
+      "cpus": 4,
+      "memoryMb": 8192,
+      "storageMb": null,
+      "timeoutSec": 4800,
+      "sbxShape": "medium"
+    },
+    {
+      "task": "seismic-diaphragm-shear",
+      "cpus": 4,
+      "memoryMb": 8192,
+      "storageMb": null,
+      "timeoutSec": 4800,
+      "sbxShape": "medium"
+    },
+    {
+      "task": "shoring-design-verification",
+      "cpus": 2,
+      "memoryMb": 8192,
+      "storageMb": 10240,
+      "timeoutSec": 1800,
+      "sbxShape": "medium"
+    },
+    {
+      "task": "solar-supplemental-review",
+      "cpus": 4,
+      "memoryMb": 12288,
+      "storageMb": 10240,
+      "timeoutSec": 1800,
+      "sbxShape": "large"
+    },
+    {
+      "task": "solar-witness-test-package",
+      "cpus": 4,
+      "memoryMb": 12288,
+      "storageMb": 10240,
+      "timeoutSec": 1800,
+      "sbxShape": "large"
+    },
+    {
+      "task": "wind-diaphragm-shear",
+      "cpus": 4,
+      "memoryMb": 8192,
+      "storageMb": null,
+      "timeoutSec": 4800,
+      "sbxShape": "medium"
+    }
+  ]
+}

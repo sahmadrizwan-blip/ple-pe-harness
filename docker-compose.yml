@@ -1,0 +1,121 @@
+# Official PLE two-container boundary (matches google-research/ple kit/README.md):
+#   - Harness container: FIXED 2 vCPU / 4 GB RAM, read-only rootfs, uid 1000,
+#     pids_limit 512, 1 GB /tmp + 1 GB /home/harness
+#   - Worker containers: SEPARATE per-question profiles matching task.toml specs
+#       * worker-small  (6 tasks):  2 vCPU / 4 GB RAM
+#       * worker-medium (18 tasks): 4 vCPU / 8 GB RAM (covers 2-4 vCPU / 8 GB)
+#       * worker-large  (5 tasks):  4 vCPU / 12 GB RAM
+# See scripts/task_container_specs.json for the exact per-question table.
+services:
+  ple-harness-openrouter:
+    build: .
+    container_name: ple-fresh-particle1-harness
+    user: "1000:1000"
+    read_only: true
+    pids_limit: 512
+    tmpfs:
+      - /tmp:size=1g,mode=1777
+      - /home/harness:size=1g,mode=0755,uid=1000,gid=1000
+    environment:
+      PORT: "8080"
+      MODEL_API: "openai-compatible/particle-ai/particle-1:free"
+      MODEL_NAME: "particle-ai/particle-1:free"
+      MODEL_BASE_URL: "http://127.0.0.1:8789/v1"
+      MODEL_API_KEY: "proxy-managed"
+      PLE_UPSTREAM_PROVIDER: "openrouter"
+      PLE_UPSTREAM_BASE_URL: "https://openrouter.ai/api/v1"
+      PLE_FALLBACK_MODEL: "openrouter/free"
+      PLE_REASONING_EFFORT: "xhigh"
+      PLE_COMPACT_AT_TOKENS: "140000"
+      PLE_MAX_OUTPUT_TOKENS: "65536"
+      PLE_MAX_TURNS: "100"
+      PLE_ENABLE_PROMPT_CACHE: "1"
+      OPENROUTER_API_KEYS: "${OPENROUTER_API_KEYS:-}"
+    command: ["python", "-u", "scripts/run_non_agy_book.py", "--book", "h2v2-openrouter-particle1"]
+    restart: "no"
+    cpus: "2.0"
+    mem_limit: "4g"
+
+  ple-harness-nemotron:
+    build: .
+    container_name: ple-fresh-nemotron-vl-harness
+    user: "1000:1000"
+    read_only: true
+    pids_limit: 512
+    tmpfs:
+      - /tmp:size=1g,mode=1777
+      - /home/harness:size=1g,mode=0755,uid=1000,gid=1000
+    environment:
+      PORT: "8080"
+      MODEL_API: "openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b"
+      MODEL_NAME: "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      MODEL_BASE_URL: "http://127.0.0.1:8789/v1"
+      MODEL_API_KEY: "proxy-managed"
+      PLE_UPSTREAM_PROVIDER: "nvidia_nim"
+      PLE_UPSTREAM_BASE_URL: "https://integrate.api.nvidia.com/v1"
+      PLE_FALLBACK_MODEL: "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+      PLE_COMPACT_AT_TOKENS: "140000"
+      PLE_MAX_OUTPUT_TOKENS: "65536"
+      PLE_MAX_TURNS: "100"
+      PLE_ENABLE_PROMPT_CACHE: "1"
+      NVIDIA_API_KEYS: "${NVIDIA_API_KEYS:-}"
+    command: ["python", "-u", "scripts/run_non_agy_book.py", "--book", "h2v2-nvidia-nemotron-vl"]
+    restart: "no"
+    cpus: "2.0"
+    mem_limit: "4g"
+
+  ple-harness-g35-flash-lite:
+    build: .
+    container_name: ple-fresh-g35-flash-lite-harness
+    user: "1000:1000"
+    read_only: true
+    pids_limit: 512
+    tmpfs:
+      - /tmp:size=1g,mode=1777
+      - /home/harness:size=1g,mode=0755,uid=1000,gid=1000
+    environment:
+      PORT: "8080"
+      MODEL_API: "openai-compatible/gemini-3.5-flash-lite"
+      MODEL_NAME: "gemini-3.5-flash-lite"
+      MODEL_BASE_URL: "http://127.0.0.1:8789/v1"
+      MODEL_API_KEY: "proxy-managed"
+      PLE_UPSTREAM_PROVIDER: "gemini_direct"
+      PLE_UPSTREAM_BASE_URL: "https://generativelanguage.googleapis.com/v1beta/openai"
+      PLE_FALLBACK_MODEL: "gemini-3.5-flash-lite"
+      PLE_REASONING_EFFORT: "high"
+      PLE_COMPACT_AT_TOKENS: "140000"
+      PLE_MAX_OUTPUT_TOKENS: "65536"
+      PLE_MAX_TURNS: "100"
+      PLE_ENABLE_PROMPT_CACHE: "1"
+      GEMINI_API_KEY_FLASH_LITE: "${GEMINI_API_KEY_FLASH_LITE:-}"
+    command: ["python", "-u", "scripts/run_non_agy_book.py", "--book", "h2v2-gemini-35-flash-lite"]
+    restart: "no"
+    cpus: "2.0"
+    mem_limit: "4g"
+
+  worker-small:
+    profiles: ["worker-small"]
+    image: python:3.12-slim
+    container_name: ple-worker-small
+    cpus: "2.0"
+    mem_limit: "4g"
+    working_dir: /app/files
+    command: ["sleep", "infinity"]
+
+  worker-medium:
+    profiles: ["worker-medium"]
+    image: python:3.12-slim
+    container_name: ple-worker-medium
+    cpus: "4.0"
+    mem_limit: "8g"
+    working_dir: /app/files
+    command: ["sleep", "infinity"]
+
+  worker-large:
+    profiles: ["worker-large"]
+    image: python:3.12-slim
+    container_name: ple-worker-large
+    cpus: "4.0"
+    mem_limit: "12g"
+    working_dir: /app/files
+    command: ["sleep", "infinity"]

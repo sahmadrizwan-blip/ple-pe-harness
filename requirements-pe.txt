@@ -1,0 +1,17 @@
+httpx>=0.27.0
+pyyaml>=6.0.2
+websockets>=14.0
+ifcopenshell
+ezdxf
+python-docx
+pymupdf
+pypdf
+openpyxl
+sympy
+scipy
+trimesh
+CoolProp
+pdfplumber
+shapely
+reportlab
+requests

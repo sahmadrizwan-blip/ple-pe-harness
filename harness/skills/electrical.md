@@ -1,0 +1,6 @@
+# Skill: Electrical Engineering (NEC / MV-LV / PV-DER / Div 26)
+- **NEC Ampacity & Derating (Art. 210, 215, 240, 310):** Apply 125% continuous-load factor, terminal temperature rating (60°C/75°C per 110.14(C)), ambient temperature correction (Table 310.15(B)(1)), and conductor count adjustment (Table 310.15(C)(1)) BEFORE selecting conductor size & OCPD.
+- **Voltage Drop (3-Phase vs 1-Phase):** Verify exact formula (`sqrt(3)*I*L*(R*cos(pf)+X*sin(pf))` for 3-phase vs `2*I*L*(R*cos(pf)+X*sin(pf))` for 1-phase) against feeder (≤3%) and total (≤5%) limits.
+- **Ductbank & Conduit Separation:** Check thermal mutual heating (Neher-McGrath / Table 310.60), conduit fill (Ch. 9 Table 1: ≤40% for >2 conductors), and MV/LV/comms separation clearances.
+- **UFC / UFGS Div 26 & Photometrics:** Parse `.ies` files programmatically for candela tables, fixture wattage, and maintained illuminance (LLF = LLD × LDD) & uniformity ratios (avg/min, max/min).
+- **DER / PV Interconnection & PTO Audit:** Cross-check Active Queue status, AMI interval load data, transformer thermal/reverse-power limits, SOC notices, and every PTO blocker (witness test, relay settings, as-builts, fee/agreement) as of the exact cutoff date.

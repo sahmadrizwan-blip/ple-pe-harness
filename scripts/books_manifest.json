@@ -1,0 +1,125 @@
+{
+  "schema": "ple-h2v2-phase1-books/v1",
+  "phase2ModelSwitch": "submission.yaml -> model_api",
+  "contaminationFree": true,
+  "testsMounted": false,
+  "freshRunOnly": true,
+  "books": [
+    {
+      "id": "h2v2-openrouter-particle1",
+      "sbxName": "ple-h2v2-particle1",
+      "kind": "docker_h2v2_non_agy",
+      "provider": "openrouter",
+      "primaryModel": "particle-ai/particle-1:free",
+      "fallbackModel": "openrouter/free",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "keyEnvVars": [
+        "OPENROUTER_API_KEYS",
+        "OPENROUTER_API_KEY"
+      ],
+      "contextWindow": 1048576,
+      "compactAtTokens": 140000,
+      "maxOutputTokens": 65536,
+      "reasoningEffort": "xhigh",
+      "maxTurns": 100,
+      "sbxShape": "medium",
+      "notes": "OpenRouter 7-key rotation on strongest free non-NVIDIA/non-Gemini vision model; 100-turn H2v2 WS loop."
+    },
+    {
+      "id": "h2v2-nvidia-nemotron-vl",
+      "sbxName": "ple-h2v2-nemotron-vl",
+      "kind": "docker_h2v2_non_agy",
+      "provider": "nvidia_nim",
+      "primaryModel": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "fallbackModel": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "keyEnvVars": [
+        "NVIDIA_API_KEYS",
+        "NVIDIA_API_KEY"
+      ],
+      "pinnedKeyFps": [
+        "8fdd43",
+        "e74e50"
+      ],
+      "contextWindow": 1000000,
+      "compactAtTokens": 140000,
+      "maxOutputTokens": 65536,
+      "reasoningEffort": "",
+      "maxTurns": 100,
+      "sbxShape": "medium",
+      "notes": "Direct NVIDIA NIM dual-key rotation on strongest Nemotron Vision model; 100-turn H2v2 WS loop."
+    },
+    {
+      "id": "h2v2-docker-glm53-flash",
+      "sbxName": "ple-h2v2-glm53-flash",
+      "kind": "docker_h2v2_non_agy",
+      "provider": "docker_ai",
+      "primaryModel": "glm-5.3-flash",
+      "fallbackModel": "deepseek-4.1-flash",
+      "baseUrl": "DOCKER_AI_GATEWAY_AUTO",
+      "keyEnvVars": [
+        "DOCKER_PAT"
+      ],
+      "contextWindow": 1000000,
+      "compactAtTokens": 140000,
+      "maxOutputTokens": 65536,
+      "reasoningEffort": "high",
+      "maxTurns": 100,
+      "sbxShape": "medium",
+      "notes": "Uses Docker.com $30/mo AI inference allowance via sbx built-in gateway; zero external API key needed."
+    },
+    {
+      "id": "h2v2-gemini-35-flash-lite",
+      "sbxName": "ple-h2v2-g35-flash-lite",
+      "kind": "docker_h2v2_non_agy",
+      "provider": "gemini_direct",
+      "primaryModel": "gemini-3.5-flash-lite",
+      "fallbackModel": "gemini-3.5-flash-lite",
+      "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "keyEnvVars": [
+        "GEMINI_API_KEY_FLASH_LITE"
+      ],
+      "pinnedKeyFps": [
+        "fbb09a"
+      ],
+      "avoidKeyFps": [
+        "96fb02",
+        "5a16a4",
+        "549c14"
+      ],
+      "contextWindow": 1048576,
+      "compactAtTokens": 140000,
+      "maxOutputTokens": 65536,
+      "reasoningEffort": "high",
+      "maxTurns": 100,
+      "sbxShape": "small",
+      "notes": "Single dedicated Google AIza key (fbb09a); 100-turn H2v2 WS loop aligned with submission.yaml."
+    },
+    {
+      "id": "h2v2-agy-helium-oneshot",
+      "sbxName": "ple-h2v2-agy-helium",
+      "kind": "agy_helium_oneshot",
+      "provider": "agy",
+      "primaryModel": "gemini-helium",
+      "fallbackModel": "gemini-helium",
+      "baseUrl": "https://generativelanguage.googleapis.com",
+      "keyEnvVars": [
+        "GEMINI_API_KEY_HELIUM"
+      ],
+      "pinnedKeyFps": [
+        "5a16a4"
+      ],
+      "avoidKeyFps": [
+        "96fb02",
+        "fbb09a",
+        "549c14"
+      ],
+      "contextWindow": 1048576,
+      "compactAtTokens": 850000,
+      "maxOutputTokens": 65536,
+      "reasoningEffort": "",
+      "maxTurns": 100,
+      "notes": "Single-call per-question AGY sandbox ONLY for gemini-helium (separate key 5a16a4; push 1 task + H2v2 once)."
+    }
+  ]
+}
