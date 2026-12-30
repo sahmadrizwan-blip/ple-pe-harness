@@ -15,45 +15,46 @@
               <text x="875.0" y="382" text-anchor="middle" font-size="11" fill="#475569">1.0</text>
   <line x1="215" y1="76" x2="215" y2="362" stroke="#94a3b8"/>
   
-        <text x="203" y="89.66444444444444" text-anchor="end" font-size="12.5" font-weight="600" fill="#0f172a">Docker Fresh AGY Helium</text>
-        <text x="203" y="96.97333333333333" text-anchor="end" font-size="10.5" fill="#64748b">29/29 verified ZIPs</text>
-        <rect x="215" y="81.1" width="316.6" height="9.5" rx="3" fill="#0f766e"/>
-          <text x="537.6" y="88.5" font-size="11" font-weight="600" fill="#0f766e">0.480 (/29: 0.480)</text>
-        <rect x="215" y="95.6" width="289.3" height="9.5" rx="3" fill="#2563eb"/>
-          <text x="510.3" y="103.1" font-size="11" font-weight="600" fill="#2563eb">0.438 (/29: 0.438)</text>
+        <text x="203" y="89.66444444444444" text-anchor="end" font-size="12.5" font-weight="600" fill="#0f172a">Docker Fresh AGY G3.8 Flash</text>
+        <text x="203" y="96.97333333333333" text-anchor="end" font-size="10.5" fill="#64748b">4/29 verified ZIPs</text>
+        <rect x="215" y="81.1" width="358.1" height="9.5" rx="3" fill="#0f766e"/>
+          <text x="579.0" y="88.5" font-size="11" font-weight="600" fill="#0f766e">0.542 (/29: 0.075)</text>
+        <rect x="215" y="95.6" width="168.0" height="9.5" rx="3" fill="#2563eb"/>
+          <text x="389.0" y="103.1" font-size="11" font-weight="600" fill="#2563eb">0.255 (/29: 0.035)</text>
       
-        <text x="203" y="121.44222222222221" text-anchor="end" font-size="12.5" font-weight="600" fill="#0f172a">Docker Fresh AGY Hydrogen</text>
-        <text x="203" y="128.7511111111111" text-anchor="end" font-size="10.5" fill="#64748b">15/29 verified ZIPs</text>
-        <rect x="215" y="112.9" width="286.9" height="9.5" rx="3" fill="#0f766e"/>
-          <text x="507.9" y="120.3" font-size="11" font-weight="600" fill="#0f766e">0.435 (/29: 0.225)</text>
-        <rect x="215" y="127.4" width="356.1" height="9.5" rx="3" fill="#2563eb"/>
-          <text x="577.1" y="134.8" font-size="11" font-weight="600" fill="#2563eb">0.539 (/29: 0.186)</text>
+        <text x="203" y="121.44222222222221" text-anchor="end" font-size="12.5" font-weight="600" fill="#0f172a">Docker Fresh AGY Helium</text>
+        <text x="203" y="128.7511111111111" text-anchor="end" font-size="10.5" fill="#64748b">29/29 verified ZIPs</text>
+        <rect x="215" y="112.9" width="316.6" height="9.5" rx="3" fill="#0f766e"/>
+          <text x="537.6" y="120.3" font-size="11" font-weight="600" fill="#0f766e">0.480 (/29: 0.480)</text>
+        <rect x="215" y="127.4" width="289.3" height="9.5" rx="3" fill="#2563eb"/>
+          <text x="510.3" y="134.8" font-size="11" font-weight="600" fill="#2563eb">0.438 (/29: 0.438)</text>
       
-        <text x="203" y="153.22" text-anchor="end" font-size="12.5" font-weight="600" fill="#0f172a">Docker Fresh OR Nemotron Ultra 550B</text>
-        <text x="203" y="160.52888888888887" text-anchor="end" font-size="10.5" fill="#64748b">3/29 verified ZIPs</text>
-        <rect x="215" y="144.6" width="254.1" height="9.5" rx="3" fill="#0f766e"/>
-          <text x="475.1" y="152.1" font-size="11" font-weight="600" fill="#0f766e">0.385 (/29: 0.027)</text>
+        <text x="203" y="153.22" text-anchor="end" font-size="12.5" font-weight="600" fill="#0f172a">Docker Fresh AGY Hydrogen</text>
+        <text x="203" y="160.52888888888887" text-anchor="end" font-size="10.5" fill="#64748b">15/29 verified ZIPs</text>
+        <rect x="215" y="144.6" width="286.9" height="9.5" rx="3" fill="#0f766e"/>
+          <text x="507.9" y="152.1" font-size="11" font-weight="600" fill="#0f766e">0.435 (/29: 0.225)</text>
+        <rect x="215" y="159.2" width="356.1" height="9.5" rx="3" fill="#2563eb"/>
+          <text x="577.1" y="166.6" font-size="11" font-weight="600" fill="#2563eb">0.539 (/29: 0.186)</text>
+      
+        <text x="203" y="184.9977777777778" text-anchor="end" font-size="12.5" font-weight="600" fill="#0f172a">Docker Fresh OR Nemotron Ultra 550B</text>
+        <text x="203" y="192.30666666666667" text-anchor="end" font-size="10.5" fill="#64748b">4/29 verified ZIPs</text>
+        <rect x="215" y="176.4" width="254.1" height="9.5" rx="3" fill="#0f766e"/>
+          <text x="475.1" y="183.9" font-size="11" font-weight="600" fill="#0f766e">0.385 (/29: 0.027)</text>
         
       
-        <text x="203" y="184.9977777777778" text-anchor="end" font-size="12.5" font-weight="600" fill="#0f172a">Docker Fresh G3.5 Flash Lite</text>
-        <text x="203" y="192.30666666666667" text-anchor="end" font-size="10.5" fill="#64748b">1/29 verified ZIPs</text>
-        <rect x="215" y="176.4" width="198.0" height="9.5" rx="3" fill="#0f766e"/>
-          <text x="419.0" y="183.9" font-size="11" font-weight="600" fill="#0f766e">0.300 (/29: 0.010)</text>
-        <rect x="215" y="191.0" width="30.3" height="9.5" rx="3" fill="#2563eb"/>
-          <text x="251.3" y="198.4" font-size="11" font-weight="600" fill="#2563eb">0.046 (/29: 0.002)</text>
+        <text x="203" y="216.77555555555557" text-anchor="end" font-size="12.5" font-weight="600" fill="#0f172a">Docker Fresh G3.5 Flash Lite</text>
+        <text x="203" y="224.08444444444444" text-anchor="end" font-size="10.5" fill="#64748b">1/29 verified ZIPs</text>
+        <rect x="215" y="208.2" width="217.8" height="9.5" rx="3" fill="#0f766e"/>
+          <text x="438.8" y="215.6" font-size="11" font-weight="600" fill="#0f766e">0.330 (/29: 0.011)</text>
+        <rect x="215" y="222.7" width="30.3" height="9.5" rx="3" fill="#2563eb"/>
+          <text x="251.3" y="230.2" font-size="11" font-weight="600" fill="#2563eb">0.046 (/29: 0.002)</text>
       
-        <text x="203" y="216.77555555555557" text-anchor="end" font-size="12.5" font-weight="600" fill="#0f172a">Docker Fresh Nemotron VL</text>
-        <text x="203" y="224.08444444444444" text-anchor="end" font-size="10.5" fill="#64748b">22/29 verified ZIPs</text>
-        <rect x="215" y="208.2" width="171.3" height="9.5" rx="3" fill="#0f766e"/>
-          <text x="392.3" y="215.6" font-size="11" font-weight="600" fill="#0f766e">0.260 (/29: 0.179)</text>
-        <rect x="215" y="222.7" width="102.8" height="9.5" rx="3" fill="#2563eb"/>
-          <text x="323.8" y="230.2" font-size="11" font-weight="600" fill="#2563eb">0.156 (/29: 0.102)</text>
-      
-        <text x="203" y="248.55333333333334" text-anchor="end" font-size="12.5" font-weight="600" fill="#0f172a">Docker Fresh AGY G3.8 Flash</text>
-        <text x="203" y="255.86222222222221" text-anchor="end" font-size="10.5" fill="#64748b">4/29 verified ZIPs</text>
-        
-        <rect x="215" y="254.5" width="168.0" height="9.5" rx="3" fill="#2563eb"/>
-          <text x="389.0" y="261.9" font-size="11" font-weight="600" fill="#2563eb">0.255 (/29: 0.035)</text>
+        <text x="203" y="248.55333333333334" text-anchor="end" font-size="12.5" font-weight="600" fill="#0f172a">Docker Fresh Nemotron VL</text>
+        <text x="203" y="255.86222222222221" text-anchor="end" font-size="10.5" fill="#64748b">22/29 verified ZIPs</text>
+        <rect x="215" y="240.0" width="171.3" height="9.5" rx="3" fill="#0f766e"/>
+          <text x="392.3" y="247.4" font-size="11" font-weight="600" fill="#0f766e">0.260 (/29: 0.179)</text>
+        <rect x="215" y="254.5" width="102.8" height="9.5" rx="3" fill="#2563eb"/>
+          <text x="323.8" y="261.9" font-size="11" font-weight="600" fill="#2563eb">0.156 (/29: 0.102)</text>
       
         <text x="203" y="280.3311111111111" text-anchor="end" font-size="12.5" font-weight="600" fill="#0f172a">Docker Fresh AGY Helium (MEP2 Fix)</text>
         <text x="203" y="287.64000000000004" text-anchor="end" font-size="10.5" fill="#64748b">2/29 verified ZIPs</text>
