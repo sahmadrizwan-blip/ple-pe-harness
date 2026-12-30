@@ -1,30 +1,33 @@
 {
   "schema_version": "ple_phase1_results_v1",
-  "generated_at": "2026-12-30T07:06:54.046Z",
+  "generated_at": "2026-12-30T19:06:59.481Z",
   "repo_url": "https://github.com/sahmadrizwan-blip/ple-pe-harness",
   "judge_meta": {
-    "opusModel": "claude-opus-5-5-default (reasoning=high)",
-    "opusCostUsd": 4.0833,
+    "opusModel": "claude-opus-5-5-default (reasoning=default, official PLE judge setting)",
+    "opusCostUsd": 7.6357,
     "opusRuns": [
       "10474142",
       "10474157",
       "10565048",
-      "10565311",
-      "10565259"
+      "10625453",
+      "10625454",
+      "10625455",
+      "10625450",
+      "10625461"
     ],
     "agyModel": "gemini-helium",
     "agyFallbackNote": "Probed gemini-4-neon first via AGY /v1beta/interactions; Free Tier returned HTTP 429 (limit: 0), so fell back transparently to gemini-helium (HTTP 200)",
     "agyWavesCompleted": 11
   },
   "cross_judge_stats": {
-    "n": 65,
-    "meanX": 0.3835384615384616,
-    "meanY": 0.3493080461538462,
-    "delta": 0.03423041538461541,
-    "mae": 0.21539918461538454,
-    "r": 0.456524221282549,
-    "slope": 0.5887569970097072,
-    "intercept": 0.12349709330073846
+    "n": 61,
+    "meanX": 0.3791803278688525,
+    "meanY": 0.3555266065573771,
+    "delta": 0.023653721311475362,
+    "mae": 0.22707290163934415,
+    "r": 0.41846534339434105,
+    "slope": 0.5621639250995499,
+    "intercept": 0.14236510512208875
   },
   "books": [
     {
@@ -38,12 +41,12 @@
       "unreached": 0,
       "opus_scores": {
         "completedCount": 29,
-        "meanCompletedOnly": 0.5003,
-        "mean29": 0.5003,
+        "meanCompletedOnly": 0.4797,
+        "mean29": 0.4797,
         "byMode": {
           "checks": {
             "count": 12,
-            "mean": 0.4842
+            "mean": 0.4492
           },
           "checks-judge": {
             "count": 3,
@@ -51,72 +54,72 @@
           },
           "rubric": {
             "count": 14,
-            "mean": 0.51
+            "mean": 0.4971
           }
         },
         "tasks": {
           "data-center-site-model": {
-            "score": 0.6,
+            "score": 0.55,
             "gradingMode": "checks",
             "execGate": null
           },
           "data-hall-device-takeoff": {
-            "score": 0.64,
+            "score": 0.55,
             "gradingMode": "checks",
             "execGate": null
           },
           "division-26-specifications": {
-            "score": 0.4,
+            "score": 0.42,
             "gradingMode": "checks",
             "execGate": null
           },
           "emergency-spillway-check": {
-            "score": 0.55,
+            "score": 0.5,
             "gradingMode": "rubric",
             "execGate": null
           },
           "engineers-estimate-check": {
-            "score": 0.18,
+            "score": 0.15,
             "gradingMode": "rubric",
             "execGate": null
           },
           "eor-review-corrections": {
-            "score": 0.6,
+            "score": 0.57,
             "gradingMode": "checks-judge",
             "execGate": null
           },
           "fill-compaction-acceptance": {
-            "score": 0.28,
+            "score": 0.3,
             "gradingMode": "rubric",
             "execGate": null
           },
           "footing-settlement-verification": {
-            "score": 0.56,
+            "score": 0.55,
             "gradingMode": "rubric",
             "execGate": null
           },
           "foundation-strategy": {
-            "score": 0.58,
+            "score": 0.52,
             "gradingMode": "checks-judge",
             "execGate": null
           },
           "frame-extension-method": {
-            "score": 0.6,
+            "score": 0.58,
             "gradingMode": "checks",
             "execGate": null
           },
           "landscape-sheet-revision": {
-            "score": 0.38,
+            "score": 0.33,
             "gradingMode": "rubric",
             "execGate": null
           },
           "mv-conveyance-study": {
-            "score": 0.57,
+            "score": 0.52,
             "gradingMode": "checks",
             "execGate": null
           },
           "permission-to-operate-memo": {
-            "score": 0.62,
+            "score": 0.68,
             "gradingMode": "rubric",
             "execGate": null
           },
@@ -126,27 +129,27 @@
             "execGate": null
           },
           "roof-deck-design": {
-            "score": 0.52,
+            "score": 0.5,
             "gradingMode": "checks",
             "execGate": null
           },
           "seismic-diaphragm-shear": {
-            "score": 0.7,
+            "score": 0.58,
             "gradingMode": "checks",
             "execGate": null
           },
           "shoring-design-verification": {
-            "score": 0.27,
+            "score": 0.28,
             "gradingMode": "rubric",
             "execGate": null
           },
           "solar-supplemental-review": {
-            "score": 0.68,
+            "score": 0.6,
             "gradingMode": "rubric",
             "execGate": null
           },
           "solar-witness-test-package": {
-            "score": 0.82,
+            "score": 0.8,
             "gradingMode": "rubric",
             "execGate": null
           },
@@ -156,12 +159,12 @@
             "execGate": null
           },
           "backfeed-energization-reply": {
-            "score": 0.3,
+            "score": 0.25,
             "gradingMode": "rubric",
             "execGate": null
           },
           "cooling-water-flush-plan": {
-            "score": 0.4,
+            "score": 0.33,
             "gradingMode": "checks",
             "execGate": null
           },
@@ -176,27 +179,27 @@
             "execGate": "cap_missing_mandatory_0.15"
           },
           "fire-solve-convergence": {
-            "score": 0.7,
+            "score": 0.64,
             "gradingMode": "rubric",
             "execGate": null
           },
           "fire-test-validation-memo": {
-            "score": 0.62,
+            "score": 0.66,
             "gradingMode": "rubric",
             "execGate": null
           },
           "heat-rejection-life-cycle-cost": {
-            "score": 0.6,
+            "score": 0.58,
             "gradingMode": "checks",
             "execGate": null
           },
           "les-mesh-resolution": {
-            "score": 0.76,
+            "score": 0.8,
             "gradingMode": "rubric",
             "execGate": null
           },
           "lv-cable-sizing": {
-            "score": 0.38,
+            "score": 0.47,
             "gradingMode": "checks-judge",
             "execGate": null
           }
@@ -401,35 +404,69 @@
       }
     },
     {
+      "book_id": "docker_fresh_agy_helium_mep2",
+      "label": "Docker Fresh AGY Helium (MEP2 Fix)",
+      "namespace": "phase1_docker_fresh/agy-helium__mep2-fix",
+      "model": "gemini-helium",
+      "done": 2,
+      "verified_ok": 2,
+      "empty": 0,
+      "unreached": 27,
+      "opus_scores": {
+        "completedCount": 2,
+        "meanCompletedOnly": 0.12,
+        "mean29": 0.0083,
+        "byMode": {
+          "checks": {
+            "count": 2,
+            "mean": 0.12
+          }
+        },
+        "tasks": {
+          "data-hall-mep-routing": {
+            "score": 0.12,
+            "gradingMode": "checks",
+            "execGate": "cap_missing_mandatory_0.15"
+          },
+          "data-hall-mep-routing-offset": {
+            "score": 0.12,
+            "gradingMode": "checks",
+            "execGate": "cap_missing_mandatory_0.15"
+          }
+        }
+      },
+      "agy_scores": null
+    },
+    {
       "book_id": "docker_fresh_nemotron_vl",
       "label": "Docker Fresh Nemotron VL",
       "namespace": "phase1_docker_fresh/nvidia-nemotron-3.5-super-vl-120b__h2v2-100t",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "done": 29,
-      "verified_ok": 20,
-      "empty": 9,
+      "verified_ok": 22,
+      "empty": 7,
       "unreached": 0,
       "opus_scores": {
-        "completedCount": 17,
-        "meanCompletedOnly": 0.2694,
-        "mean29": 0.1579,
+        "completedCount": 20,
+        "meanCompletedOnly": 0.2595,
+        "mean29": 0.179,
         "byMode": {
           "checks": {
-            "count": 4,
-            "mean": 0.14
+            "count": 5,
+            "mean": 0.132
           },
           "checks-judge": {
-            "count": 2,
-            "mean": 0.04
+            "count": 3,
+            "mean": 0.0467
           },
           "rubric": {
-            "count": 11,
-            "mean": 0.3582
+            "count": 12,
+            "mean": 0.3658
           }
         },
         "tasks": {
           "emergency-spillway-check": {
-            "score": 0.4,
+            "score": 0.45,
             "gradingMode": "rubric",
             "execGate": null
           },
@@ -439,37 +476,37 @@
             "execGate": null
           },
           "fill-compaction-acceptance": {
-            "score": 0.56,
+            "score": 0.58,
             "gradingMode": "rubric",
             "execGate": null
           },
           "footing-settlement-verification": {
-            "score": 0.55,
+            "score": 0.48,
             "gradingMode": "rubric",
             "execGate": null
           },
           "foundation-strategy": {
-            "score": 0.08,
+            "score": 0.1,
             "gradingMode": "checks-judge",
             "execGate": null
           },
           "frame-extension-method": {
-            "score": 0.05,
+            "score": 0.07,
             "gradingMode": "checks",
             "execGate": null
           },
           "landscape-sheet-revision": {
-            "score": 0.42,
+            "score": 0.48,
             "gradingMode": "rubric",
             "execGate": null
           },
           "mv-conveyance-study": {
-            "score": 0.47,
+            "score": 0.5,
             "gradingMode": "checks",
             "execGate": null
           },
           "permission-to-operate-memo": {
-            "score": 0.04,
+            "score": 0.03,
             "gradingMode": "rubric",
             "execGate": null
           },
@@ -479,22 +516,22 @@
             "execGate": null
           },
           "shoring-design-verification": {
-            "score": 0.35,
+            "score": 0.4,
             "gradingMode": "rubric",
             "execGate": null
           },
           "solar-supplemental-review": {
-            "score": 0.33,
+            "score": 0.3,
             "gradingMode": "rubric",
             "execGate": null
           },
           "solar-witness-test-package": {
-            "score": 0.55,
+            "score": 0.52,
             "gradingMode": "rubric",
             "execGate": null
           },
           "backfeed-energization-reply": {
-            "score": 0.15,
+            "score": 0.1,
             "gradingMode": "rubric",
             "execGate": null
           },
@@ -503,15 +540,30 @@
             "gradingMode": "checks",
             "execGate": null
           },
+          "engineers-estimate-check": {
+            "score": 0.45,
+            "gradingMode": "rubric",
+            "execGate": null
+          },
           "heat-rejection-life-cycle-cost": {
             "score": 0.04,
             "gradingMode": "checks",
             "execGate": "cap_exec_crash_0.15"
           },
           "les-mesh-resolution": {
-            "score": 0.07,
+            "score": 0.08,
             "gradingMode": "rubric",
             "execGate": null
+          },
+          "lv-cable-sizing": {
+            "score": 0.04,
+            "gradingMode": "checks-judge",
+            "execGate": "cap_hybrid_defect_0.35"
+          },
+          "roof-deck-design": {
+            "score": 0.05,
+            "gradingMode": "checks",
+            "execGate": "cap_exec_crash_0.15"
           }
         }
       },
@@ -654,46 +706,93 @@
       }
     },
     {
+      "book_id": "docker_fresh_or_nemotron_ultra",
+      "label": "Docker Fresh OR Nemotron Ultra 550B",
+      "namespace": "phase1_docker_fresh/openrouter-nemotron-ultra-550b__h2v2-100t",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "done": 3,
+      "verified_ok": 3,
+      "empty": 0,
+      "unreached": 26,
+      "opus_scores": {
+        "completedCount": 2,
+        "meanCompletedOnly": 0.385,
+        "mean29": 0.0266,
+        "byMode": {
+          "checks": {
+            "count": 1,
+            "mean": 0.44
+          },
+          "checks-judge": {
+            "count": 1,
+            "mean": 0.33
+          }
+        },
+        "tasks": {
+          "eor-review-corrections": {
+            "score": 0.33,
+            "gradingMode": "checks-judge",
+            "execGate": null
+          },
+          "wind-diaphragm-shear": {
+            "score": 0.44,
+            "gradingMode": "checks",
+            "execGate": null
+          }
+        }
+      },
+      "agy_scores": null
+    },
+    {
       "book_id": "docker_fresh_agy_hydrogen",
       "label": "Docker Fresh AGY Hydrogen",
       "namespace": "phase1_docker_fresh/agy-hydrogen__h2v2-oneshot",
       "model": "gemini-4-hydrogen",
-      "done": 14,
-      "verified_ok": 11,
-      "empty": 3,
-      "unreached": 15,
+      "done": 21,
+      "verified_ok": 15,
+      "empty": 6,
+      "unreached": 8,
       "opus_scores": {
-        "completedCount": 10,
-        "meanCompletedOnly": 0.394,
-        "mean29": 0.1359,
+        "completedCount": 15,
+        "meanCompletedOnly": 0.4347,
+        "mean29": 0.2248,
         "byMode": {
           "checks": {
-            "count": 3,
-            "mean": 0.44
+            "count": 5,
+            "mean": 0.48
+          },
+          "checks-judge": {
+            "count": 2,
+            "mean": 0.4
           },
           "rubric": {
-            "count": 7,
-            "mean": 0.3743
+            "count": 8,
+            "mean": 0.415
           }
         },
         "tasks": {
           "data-center-site-model": {
-            "score": 0.1,
+            "score": 0.12,
             "gradingMode": "checks",
             "execGate": "cap_exec_crash_0.15"
           },
           "emergency-spillway-check": {
-            "score": 0.35,
+            "score": 0.5,
             "gradingMode": "rubric",
             "execGate": null
           },
           "engineers-estimate-check": {
-            "score": 0.22,
+            "score": 0.12,
             "gradingMode": "rubric",
             "execGate": null
           },
+          "eor-review-corrections": {
+            "score": 0.2,
+            "gradingMode": "checks-judge",
+            "execGate": null
+          },
           "fill-compaction-acceptance": {
-            "score": 0.33,
+            "score": 0.28,
             "gradingMode": "rubric",
             "execGate": null
           },
@@ -702,14 +801,29 @@
             "gradingMode": "rubric",
             "execGate": null
           },
+          "foundation-strategy": {
+            "score": 0.6,
+            "gradingMode": "checks-judge",
+            "execGate": null
+          },
           "frame-extension-method": {
-            "score": 0.62,
+            "score": 0.68,
             "gradingMode": "checks",
             "execGate": null
           },
           "landscape-sheet-revision": {
-            "score": 0.58,
+            "score": 0.52,
             "gradingMode": "rubric",
+            "execGate": null
+          },
+          "mv-conveyance-study": {
+            "score": 0.48,
+            "gradingMode": "checks",
+            "execGate": null
+          },
+          "roof-deck-design": {
+            "score": 0.52,
+            "gradingMode": "checks",
             "execGate": null
           },
           "seismic-diaphragm-shear": {
@@ -723,7 +837,12 @@
             "execGate": null
           },
           "solar-supplemental-review": {
-            "score": 0.42,
+            "score": 0.38,
+            "gradingMode": "rubric",
+            "execGate": null
+          },
+          "solar-witness-test-package": {
+            "score": 0.8,
             "gradingMode": "rubric",
             "execGate": null
           }
@@ -814,47 +933,11 @@
       "label": "Docker Fresh AGY G3.8 Flash",
       "namespace": "phase1_docker_fresh/agy-g38-flash__h2v2-oneshot",
       "model": "gemini-3.8-flash",
-      "done": 13,
+      "done": 17,
       "verified_ok": 4,
-      "empty": 9,
-      "unreached": 16,
-      "opus_scores": {
-        "completedCount": 4,
-        "meanCompletedOnly": 0.3125,
-        "mean29": 0.0431,
-        "byMode": {
-          "checks": {
-            "count": 2,
-            "mean": 0.315
-          },
-          "rubric": {
-            "count": 2,
-            "mean": 0.31
-          }
-        },
-        "tasks": {
-          "data-center-site-model": {
-            "score": 0.03,
-            "gradingMode": "checks",
-            "execGate": "cap_exec_crash_0.15"
-          },
-          "emergency-spillway-check": {
-            "score": 0.2,
-            "gradingMode": "rubric",
-            "execGate": null
-          },
-          "footing-settlement-verification": {
-            "score": 0.42,
-            "gradingMode": "rubric",
-            "execGate": null
-          },
-          "frame-extension-method": {
-            "score": 0.6,
-            "gradingMode": "checks",
-            "execGate": null
-          }
-        }
-      },
+      "empty": 13,
+      "unreached": 12,
+      "opus_scores": null,
       "agy_scores": {
         "completedCount": 4,
         "meanCompletedOnly": 0.2545,
@@ -988,6 +1071,47 @@
           }
         }
       }
+    },
+    {
+      "book_id": "docker_fresh_gemini_gemma4_26b",
+      "label": "Docker Fresh Gemini Gemma 4 26B",
+      "namespace": "phase1_docker_fresh/gemini-gemma-4-26b-a4b-it__h2v2-100t",
+      "model": "gemma-4-26b-a4b-it",
+      "done": 3,
+      "verified_ok": 1,
+      "empty": 2,
+      "unreached": 26,
+      "opus_scores": {
+        "completedCount": 1,
+        "meanCompletedOnly": 0.02,
+        "mean29": 0.0007,
+        "byMode": {
+          "checks": {
+            "count": 1,
+            "mean": 0.02
+          }
+        },
+        "tasks": {
+          "wind-diaphragm-shear": {
+            "score": 0.02,
+            "gradingMode": "checks",
+            "execGate": null
+          }
+        }
+      },
+      "agy_scores": null
+    },
+    {
+      "book_id": "docker_fresh_gemini_gemma4_31b",
+      "label": "Docker Fresh Gemini Gemma 4 31B",
+      "namespace": "phase1_docker_fresh/gemini-gemma-4-31b-it__h2v2-100t",
+      "model": "gemma-4-31b-it",
+      "done": 3,
+      "verified_ok": 0,
+      "empty": 3,
+      "unreached": 26,
+      "opus_scores": null,
+      "agy_scores": null
     },
     {
       "book_id": "docker_fresh_g35_lite",
