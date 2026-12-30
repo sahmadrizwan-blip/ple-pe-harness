@@ -1,17 +1,18 @@
 {
   "format": 1,
   "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-  "created": "2026-12-30T16:46:35Z",
+  "created": "2026-12-30T20:19:37Z",
   "harness": {
     "name": "ple-pe-harness",
     "model_api": "google-cloud/gemini-helium",
-    "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+    "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
     "files": {
       ".env.example": "100644 c842bbe3013b2bba5a82604b8c452d875a6348d9",
       ".gitignore": "100644 227c5f8c31f3b00916480e890a7a09e51f83ee4d",
       "Dockerfile": "100644 7d1e216d822894633642d60ad3b33288d79621d6",
       "LICENSE": "100644 d645695673349e3947e8e5ae42332d0ac3164cd7",
-      "README.md": "100644 3dee19c808861a8f14b28cd56e4f5015247bc846",
+      "README.md": "100644 5c1957e5f82531539028fe80e43e190bacd0ab7d",
+      "WRITEUP.md": "100644 9033ce2902c7b71ab091dd6841ca625cfcd8383a",
       "docker-compose.yml": "100644 80093aa76de1b0745f1eff4625445128827d7676",
       "harness/__init__.py": "100644 34ba7659b5f1ecb64221de2a9f0b017da0ab643c",
       "harness/constraints.py": "100644 19fd2761bd165fe4a7e3b3f1749ec6770066b7ce",
@@ -40,15 +41,17 @@
       "harness2/c7_subagents.json": "100644 3fed77cc84fbb4e654bc4181d5b5a2df03366d0a",
       "harness2/c8_plugins.json": "100644 0182e51653d521640cef1bc0e148509ce73afdee",
       "harness2/harness2_state.json": "100644 92ab5716f1e791c1fa8d3acfb0ec39f0672dddb4",
-      "reports/PHASE1_EVALUATION_REPORT.md": "100644 532d32282cee75428ec3ce37a1a04416ac8ea900",
+      "reports/PHASE1_EVALUATION_REPORT.md": "100644 f94646a4221be0f36ca892c65713b5580c243fc5",
       "reports/PHASE1_REPORT.md": "100644 f688ff068b94c1cd3b4ef45709d14ab688119849",
-      "reports/fig1_model_scores_comparison.svg": "100644 977950d857c30f2c0a83ec4f8933aaae137e6500",
-      "reports/fig2_judge_agreement_scatter.svg": "100644 437cafccfc6930e0fad1e61ab083f3c1d37027d9",
-      "reports/fig3_task_completion_and_modes.svg": "100644 c765458c7c4e6a00b248c2e43136f4ea5705ffee",
-      "reports/fig4_per_task_heatmap.svg": "100644 417bc86a971dc8d94c06a9d4e3fc1a004ddff9cf",
+      "reports/fig1_model_scores_comparison.svg": "100644 889ce1804465ca7b91339190eb5377f86637f740",
+      "reports/fig2_judge_agreement_scatter.svg": "100644 3d89b01520da18d292087a2b1a401a539788d90b",
+      "reports/fig3_task_completion_and_modes.svg": "100644 073e78738352bfb0ff5f8f0eb0496f62361999de",
+      "reports/fig4_per_task_heatmap.svg": "100644 077a86212ce7f6dab590d8fe45baef8fa8c6830f",
+      "reports/fig5_opus_official_modes.svg": "100644 cf7cf8bf2b66663daf7886407214cc0535324728",
+      "reports/fig6_cost_and_cache_projections.svg": "100644 f7841686809055de70ef7a408370b1ce31328d18",
       "reports/figures/h2v2_helium_ablation.svg": "100644 80b8921afd01ce4ed0b02f33be02a9357b7f3fcd",
       "reports/figures/official_leaderboard.svg": "100644 c8e8bda442c00a6fa502475b3d309c215c3c2219",
-      "reports/phase1_results_summary.json": "100644 83503f2223bea68a6726d04516e6aa1b202280d1",
+      "reports/phase1_results_summary.json": "100644 e6b96bf3dc7810001bb08fd93bf1fb9fcb92e8ba",
       "reports/phase1_summary.json": "100644 278503fb345ffc4ac1724f20294b3daaf3f3122e",
       "reports/submission_manifest.json": "100644 bd745fd4307b1bf7a4b68e9c13ca6b99403123f5",
       "requirements-pe.txt": "100644 840b87088765b44956dfa8af98198cc9ce67d6f5",
@@ -86,7 +89,7 @@
       "tests/test_p0_p1_upgrades.py": "100644 ea228d4628abf1168fb2f8fce7ec530dba5df9e4",
       "tests/test_protocol_ws.py": "100644 e65a4aea623e37a97362216943f2b10f43898eca"
     },
-    "commit": "f1e56e7adad16339aad5e8fa7bf480d569295ef6",
+    "commit": "160dc313999b4f208efcfcd68e3e06bcb2e14316",
     "dirty": false
   },
   "tasks": {
@@ -94,20 +97,38 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "data-hall-mep-routing",
       "ended": "",
-      "reward": 0.1,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.68,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-      "files": {},
+      "files": {
+        "app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py": "6175cec278c47286bc32893c58536fb8113e8043"
+      },
       "final_message": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
       "deleted": [],
       "skipped": [
         {
           "path": "dc_model__hall_seed000_d000__mep_routing/output/hall_mep_routing.ifc",
-          "reason": "did not match solution.py"
+          "reason": "not in task deliverables"
+        },
+        {
+          "path": "dc_model__hall_seed000_d000__mep_routing/output/model.ifc",
+          "reason": "not in task deliverables"
         },
         {
           "path": "dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json",
-          "reason": "did not match solution.py"
+          "reason": "not in task deliverables"
+        },
+        {
+          "path": "dc_model__hall_seed000_d000__mep_routing/output/solution.py",
+          "reason": "not in task deliverables"
+        },
+        {
+          "path": "output/hall_mep_routing.ifc",
+          "reason": "not in task deliverables"
+        },
+        {
+          "path": "output/reconciliation.json",
+          "reason": "not in task deliverables"
         }
       ]
     },
@@ -115,8 +136,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "fire-test-validation-memo",
       "ended": "",
-      "reward": 0.62,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.66,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "app/files/fire_test_validation_memo.md": "146c62122c729822578be77e3bbce32f24d11e49",
@@ -135,24 +156,38 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "data-hall-mep-routing-offset",
       "ended": "",
-      "reward": 0.1,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.6,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-      "files": {},
+      "files": {
+        "app/files/dc_model__hall_seed005_d100__mep_routing/output/solution.py": "0df2c46934112b494c642f05d0d4cfcb704e7876"
+      },
       "final_message": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
       "deleted": [],
       "skipped": [
         {
           "path": "dc_model__hall_seed005_d100__mep_routing/output/hall_offset_routing.ifc",
-          "reason": "did not match solution.py"
+          "reason": "not in task deliverables"
         },
         {
           "path": "dc_model__hall_seed005_d100__mep_routing/output/model.ifc",
-          "reason": "did not match solution.py"
+          "reason": "not in task deliverables"
         },
         {
           "path": "dc_model__hall_seed005_d100__mep_routing/output/reconciliation.json",
-          "reason": "did not match solution.py"
+          "reason": "not in task deliverables"
+        },
+        {
+          "path": "dc_model__hall_seed005_d100__mep_routing/output/solution.py",
+          "reason": "not in task deliverables"
+        },
+        {
+          "path": "output/hall_offset_routing.ifc",
+          "reason": "not in task deliverables"
+        },
+        {
+          "path": "output/reconciliation.json",
+          "reason": "not in task deliverables"
         }
       ]
     },
@@ -160,8 +195,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "eor-review-corrections",
       "ended": "",
-      "reward": 0.6,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.57,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/dc_structural__eor_revision__blind/output/submission.zip": "5b64a382d8a7ec09c3c2d62720d175a5312f60dc"
@@ -174,8 +209,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "foundation-strategy",
       "ended": "",
-      "reward": 0.58,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.52,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/dc_structural__foundation_strategy__blind/output/submission.zip": "958618e739afd04f25415da74e10467b73aa9480"
@@ -188,8 +223,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "landscape-sheet-revision",
       "ended": "",
-      "reward": 0.38,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.33,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "app/files/landscape_revisions.csv": "e394974764f00c12fc192a1954836bef28bb0ce1",
@@ -205,8 +240,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "data-center-site-model",
       "ended": "",
-      "reward": 0.6,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.55,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "app/files/frontier__DCBim__p6_002/submission/model.ifc": "99c77681db739f82d7e28f927efda6fc2326b349"
@@ -232,8 +267,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "engineers-estimate-check",
       "ended": "",
-      "reward": 0.18,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.15,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/Correspondence/Client/Memo_to_Callaway_2026-10-31.docx": "eb4d5d538da710254d34b13c92d6863e8ffe5d1d",
@@ -248,8 +283,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "footing-settlement-verification",
       "ended": "",
-      "reward": 0.56,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.55,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/Thelbridge_Verification_Memo_Item051_BlockC.docx": "442bc804415d26301d73fcd5b58ca4eef6c4be88",
@@ -264,8 +299,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "solar-supplemental-review",
       "ended": "",
-      "reward": 0.68,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.6,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/Bramwick_Commons_Screen_Memo.docx": "7ec809d68eb582b59edcdbd34d55cdf438babeae",
@@ -280,8 +315,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "solar-witness-test-package",
       "ended": "",
-      "reward": 0.82,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.8,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/Commissioning/Municipal/Municipal_Witness_Test_Package.docx": "c95eb20689a70da6d384c0ade72c2aa685fa6ff0",
@@ -297,8 +332,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "frame-extension-method",
       "ended": "",
-      "reward": 0.6,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.58,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/field_eng__constructability_4d__blind/output/submission.zip": "31b4b48de658a11e4f49ad3443402b4c83b5349c"
@@ -311,8 +346,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "fire-solve-convergence",
       "ended": "",
-      "reward": 0.7,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.64,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/convergence_disposition.md": "2b6e0d8ddbb80d6dd4fb0daa17424fa9745911db",
@@ -326,8 +361,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "les-mesh-resolution",
       "ended": "",
-      "reward": 0.76,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.8,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/les_mesh_basis_memo.md": "ab1eae43b1e5559d524dec599a8691f2cd06eca9",
@@ -341,8 +376,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "mv-conveyance-study",
       "ended": "",
-      "reward": 0.57,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.52,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip": "ed741bf2d9818d63ebc1d61de22ca760c0212543"
@@ -355,8 +390,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "data-hall-device-takeoff",
       "ended": "",
-      "reward": 0.64,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.55,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip": "ca140db215bc697621044abb897e2ec755363572"
@@ -369,8 +404,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "division-26-specifications",
       "ended": "",
-      "reward": 0.4,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.42,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip": "5a4aff57004da9c331360e758690658d0e1bab19"
@@ -383,8 +418,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "heat-rejection-life-cycle-cost",
       "ended": "",
-      "reward": 0.6,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.58,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip": "aa09630a3f7a41a3c182eec6692d40640f9778a5"
@@ -397,8 +432,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "cooling-water-flush-plan",
       "ended": "",
-      "reward": 0.4,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.33,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip": "e6faf3658fa3c26cdb17fcc2e580f7db7102e599"
@@ -412,7 +447,7 @@
       "trial": "wind-diaphragm-shear",
       "ended": "",
       "reward": 0.58,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip": "c43bf7cb22ec04e7e6eef2c904c2509b246ad5f5"
@@ -425,8 +460,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "seismic-diaphragm-shear",
       "ended": "",
-      "reward": 0.7,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.58,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip": "d51ac9a4ee6a4a4812194b38e6386e752861554d"
@@ -439,8 +474,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "roof-deck-design",
       "ended": "",
-      "reward": 0.52,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.5,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip": "5402cf41b9851894404f563a8f410d77c5c09e60"
@@ -453,8 +488,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "fill-compaction-acceptance",
       "ended": "",
-      "reward": 0.28,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.3,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx": "981aec4c2f9c7c47583fbd82a9c549b15e1f84e7",
@@ -469,8 +504,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "shoring-design-verification",
       "ended": "",
-      "reward": 0.27,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.28,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/Thelbridge_Verification_Memo_Item048_BlockB.docx": "454af7b85008c0cfe9411ab75a5f7b1ca8263c76",
@@ -485,8 +520,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "emergency-spillway-check",
       "ended": "",
-      "reward": 0.55,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.5,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/Memo_to_Callaway_Spillway_2026-10-31.docx": "54f23f29080a5cfa1b1394fe5d431d5c79bca86f",
@@ -502,7 +537,7 @@
       "trial": "pre-application-capacity-response",
       "ended": "",
       "reward": 0.42,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/ALN-108_PreApplication_Response.docx": "f0a3b5c1de194697d5c49ca07bfa6aa7d735ee53",
@@ -517,8 +552,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "permission-to-operate-memo",
       "ended": "",
-      "reward": 0.62,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.68,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/Corwyn_PTO_Memo.docx": "390c14a5cb42186de75eb2b82637ae9c420a101d",
@@ -533,8 +568,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "backfeed-energization-reply",
       "ended": "",
-      "reward": 0.3,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.25,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/Halbray_Backfeed_Reply.docx": "4c522aec11530bc10b247b6c1bd83eec9b5af244",
@@ -549,8 +584,8 @@
       "run": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
       "trial": "lv-cable-sizing",
       "ended": "",
-      "reward": 0.38,
-      "tree": "9ac5ba45a78d59cf46d29aba76e7f11993e5a9b73d2ee5b598717f337ede84de",
+      "reward": 0.47,
+      "tree": "df22311eacdb997c1d77fd23d9df236edcfe89c8fbb77494a51771a9dac78572",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/electrical__lv_cable_sizing__blind/output/submission.zip": "571dc17b9fca2932f401d07130f34013aaa27465"
