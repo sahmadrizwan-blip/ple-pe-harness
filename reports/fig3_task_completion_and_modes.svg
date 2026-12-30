@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">
+  <rect width="920" height="390" fill="#ffffff" rx="8"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="#0f172a">29-Task Pipeline Completion Breakdown (Docker-Fresh Runs)</text>
+  <text x="28" y="54" font-size="11.5" fill="#475569">Green = Verified non-empty ZIP · Amber = Empty / no_deliverables (retried on resume) · Gray = Unreached</text>
+  <rect x="610" y="22" width="12" height="12" rx="2" fill="#059669"/><text x="626" y="32" font-size="11" fill="#0f172a">Verified OK</text>
+  <rect x="710" y="22" width="12" height="12" rx="2" fill="#f59e0b"/><text x="726" y="32" font-size="11" fill="#0f172a">Empty</text>
+  <rect x="785" y="22" width="12" height="12" rx="2" fill="#cbd5e1"/><text x="801" y="32" font-size="11" fill="#0f172a">Unreached</text>
+  
+        <text x="208" y="99.32548571428572" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh AGY Helium</text>
+        <rect x="220" y="84.2" width="655.0" height="21.0" fill="#059669"/>
+        <rect x="875.0" y="84.2" width="0.0" height="21.0" fill="#f59e0b"/>
+        <rect x="875.0" y="84.2" width="0.0" height="21.0" fill="#cbd5e1"/>
+        <text x="883.0" y="99.32548571428572" font-size="10.5" fill="#334155">29✓ / 0∅ / 0·</text>
+      
+        <text x="208" y="136.75405714285716" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh Nemotron VL</text>
+        <rect x="220" y="121.7" width="429.1" height="21.0" fill="#059669"/>
+        <rect x="649.1" y="121.7" width="225.9" height="21.0" fill="#f59e0b"/>
+        <rect x="875.0" y="121.7" width="0.0" height="21.0" fill="#cbd5e1"/>
+        <text x="883.0" y="136.75405714285716" font-size="10.5" fill="#334155">19✓ / 10∅ / 0·</text>
+      
+        <text x="208" y="174.18262857142858" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh AGY Hydrogen</text>
+        <rect x="220" y="159.1" width="225.9" height="21.0" fill="#059669"/>
+        <rect x="445.9" y="159.1" width="90.3" height="21.0" fill="#f59e0b"/>
+        <rect x="536.2" y="159.1" width="338.8" height="21.0" fill="#cbd5e1"/>
+        <text x="883.0" y="174.18262857142858" font-size="10.5" fill="#334155">10✓ / 4∅ / 15·</text>
+      
+        <text x="208" y="211.6112" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh AGY G3.8 Flash</text>
+        <rect x="220" y="196.5" width="90.3" height="21.0" fill="#059669"/>
+        <rect x="310.3" y="196.5" width="203.3" height="21.0" fill="#f59e0b"/>
+        <rect x="513.6" y="196.5" width="361.4" height="21.0" fill="#cbd5e1"/>
+        <text x="883.0" y="211.6112" font-size="10.5" fill="#334155">4✓ / 9∅ / 16·</text>
+      
+        <text x="208" y="249.03977142857144" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh Flint v1.1</text>
+        <rect x="220" y="233.9" width="90.3" height="21.0" fill="#059669"/>
+        <rect x="310.3" y="233.9" width="338.8" height="21.0" fill="#f59e0b"/>
+        <rect x="649.1" y="233.9" width="225.9" height="21.0" fill="#cbd5e1"/>
+        <text x="883.0" y="249.03977142857144" font-size="10.5" fill="#334155">4✓ / 15∅ / 10·</text>
+      
+        <text x="208" y="286.4683428571429" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh G3.5 Flash Lite</text>
+        <rect x="220" y="271.4" width="22.6" height="21.0" fill="#059669"/>
+        <rect x="242.6" y="271.4" width="0.0" height="21.0" fill="#f59e0b"/>
+        <rect x="242.6" y="271.4" width="632.4" height="21.0" fill="#cbd5e1"/>
+        <text x="883.0" y="286.4683428571429" font-size="10.5" fill="#334155">1✓ / 0∅ / 28·</text>
+      
+        <text x="208" y="323.8969142857143" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh Particle-1</text>
+        <rect x="220" y="308.8" width="0.0" height="21.0" fill="#059669"/>
+        <rect x="220.0" y="308.8" width="67.8" height="21.0" fill="#f59e0b"/>
+        <rect x="287.8" y="308.8" width="587.2" height="21.0" fill="#cbd5e1"/>
+        <text x="883.0" y="323.8969142857143" font-size="10.5" fill="#334155">0✓ / 3∅ / 26·</text>
+      
+  <text x="547.5" y="376" text-anchor="middle" font-size="11.5" fill="#334155">Share of 29 Public Dev Tasks</text>
+</svg>

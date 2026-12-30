@@ -1,6 +1,13 @@
 {
-  "schema": "ple-dev-artifacts-manifest/v1",
-  "note": "Populated by eval/run.py or scripts/run_fresh_<book>.py (unpacked <task-id>/{final_message.md, files/..., trajectory.json}; <=512 MiB, <=10,000 files, no LFS/symlinks).",
-  "declaredStage2ModelApi": "google-cloud/gemini-4-neon",
-  "tasks": {}
+  "schema_version": 1,
+  "updated_at": "2026-12-30T05:24:42.989Z",
+  "run_provenance": "phase1_docker_fresh/agy-helium__h2v2-oneshot",
+  "model_declared": "gemini-helium",
+  "hf_checkpoint_repo": "binterizwan678/ple-harness-checkpoints",
+  "verified_ok_tasks": 29,
+  "total_tasks": 29,
+  "opus_55_mean_graded": 0.5275,
+  "agy_helium_mean_graded": 0.4644,
+  "reports_index": "reports/PHASE1_EVALUATION_REPORT.md",
+  "notes": "Pure metadata manifest; full deliverables stored privately on HF binterizwan678/ple-harness-checkpoints. Analysis, SVG figures, and cross-judge calibration live under reports/."
 }
