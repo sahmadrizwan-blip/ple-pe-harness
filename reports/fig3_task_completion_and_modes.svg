@@ -13,16 +13,16 @@
         <text x="883.0" y="99.32548571428572" font-size="10.5" fill="#334155">29✓ / 0∅ / 0·</text>
       
         <text x="208" y="136.75405714285716" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh Nemotron VL</text>
-        <rect x="220" y="121.7" width="429.1" height="21.0" fill="#059669"/>
-        <rect x="649.1" y="121.7" width="225.9" height="21.0" fill="#f59e0b"/>
+        <rect x="220" y="121.7" width="451.7" height="21.0" fill="#059669"/>
+        <rect x="671.7" y="121.7" width="203.3" height="21.0" fill="#f59e0b"/>
         <rect x="875.0" y="121.7" width="0.0" height="21.0" fill="#cbd5e1"/>
-        <text x="883.0" y="136.75405714285716" font-size="10.5" fill="#334155">19✓ / 10∅ / 0·</text>
+        <text x="883.0" y="136.75405714285716" font-size="10.5" fill="#334155">20✓ / 9∅ / 0·</text>
       
         <text x="208" y="174.18262857142858" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh AGY Hydrogen</text>
-        <rect x="220" y="159.1" width="225.9" height="21.0" fill="#059669"/>
-        <rect x="445.9" y="159.1" width="90.3" height="21.0" fill="#f59e0b"/>
+        <rect x="220" y="159.1" width="248.4" height="21.0" fill="#059669"/>
+        <rect x="468.4" y="159.1" width="67.8" height="21.0" fill="#f59e0b"/>
         <rect x="536.2" y="159.1" width="338.8" height="21.0" fill="#cbd5e1"/>
-        <text x="883.0" y="174.18262857142858" font-size="10.5" fill="#334155">10✓ / 4∅ / 15·</text>
+        <text x="883.0" y="174.18262857142858" font-size="10.5" fill="#334155">11✓ / 3∅ / 15·</text>
       
         <text x="208" y="211.6112" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh AGY G3.8 Flash</text>
         <rect x="220" y="196.5" width="90.3" height="21.0" fill="#059669"/>

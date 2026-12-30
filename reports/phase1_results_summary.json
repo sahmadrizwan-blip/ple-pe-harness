@@ -1,10 +1,10 @@
 {
   "schema_version": "ple_phase1_results_v1",
-  "generated_at": "2026-12-30T05:24:42.989Z",
+  "generated_at": "2026-12-30T07:06:54.046Z",
   "repo_url": "https://github.com/sahmadrizwan-blip/ple-pe-harness",
   "judge_meta": {
     "opusModel": "claude-opus-5-5-default (reasoning=high)",
-    "opusCostUsd": 2.3211,
+    "opusCostUsd": 4.0833,
     "opusRuns": [
       "10474142",
       "10474157",
@@ -14,17 +14,17 @@
     ],
     "agyModel": "gemini-helium",
     "agyFallbackNote": "Probed gemini-4-neon first via AGY /v1beta/interactions; Free Tier returned HTTP 429 (limit: 0), so fell back transparently to gemini-helium (HTTP 200)",
-    "agyWavesCompleted": 6
+    "agyWavesCompleted": 11
   },
   "cross_judge_stats": {
-    "n": 38,
-    "meanX": 0.40842105263157896,
-    "meanY": 0.3412149999999999,
-    "delta": 0.06720605263157908,
-    "mae": 0.23912452631578943,
-    "r": 0.439725533139917,
-    "slope": 0.5809818823597488,
-    "intercept": 0.1039297680467551
+    "n": 65,
+    "meanX": 0.3835384615384616,
+    "meanY": 0.3493080461538462,
+    "delta": 0.03423041538461541,
+    "mae": 0.21539918461538454,
+    "r": 0.456524221282549,
+    "slope": 0.5887569970097072,
+    "intercept": 0.12349709330073846
   },
   "books": [
     {
@@ -37,21 +37,21 @@
       "empty": 0,
       "unreached": 0,
       "opus_scores": {
-        "completedCount": 20,
-        "meanCompletedOnly": 0.5275,
-        "mean29": 0.3638,
+        "completedCount": 29,
+        "meanCompletedOnly": 0.5003,
+        "mean29": 0.5003,
         "byMode": {
           "checks": {
-            "count": 8,
-            "mean": 0.5763
+            "count": 12,
+            "mean": 0.4842
           },
           "checks-judge": {
-            "count": 2,
-            "mean": 0.59
+            "count": 3,
+            "mean": 0.52
           },
           "rubric": {
-            "count": 10,
-            "mean": 0.476
+            "count": 14,
+            "mean": 0.51
           }
         },
         "tasks": {
@@ -154,27 +154,72 @@
             "score": 0.58,
             "gradingMode": "checks",
             "execGate": null
+          },
+          "backfeed-energization-reply": {
+            "score": 0.3,
+            "gradingMode": "rubric",
+            "execGate": null
+          },
+          "cooling-water-flush-plan": {
+            "score": 0.4,
+            "gradingMode": "checks",
+            "execGate": null
+          },
+          "data-hall-mep-routing": {
+            "score": 0.1,
+            "gradingMode": "checks",
+            "execGate": "cap_missing_mandatory_0.15"
+          },
+          "data-hall-mep-routing-offset": {
+            "score": 0.1,
+            "gradingMode": "checks",
+            "execGate": "cap_missing_mandatory_0.15"
+          },
+          "fire-solve-convergence": {
+            "score": 0.7,
+            "gradingMode": "rubric",
+            "execGate": null
+          },
+          "fire-test-validation-memo": {
+            "score": 0.62,
+            "gradingMode": "rubric",
+            "execGate": null
+          },
+          "heat-rejection-life-cycle-cost": {
+            "score": 0.6,
+            "gradingMode": "checks",
+            "execGate": null
+          },
+          "les-mesh-resolution": {
+            "score": 0.76,
+            "gradingMode": "rubric",
+            "execGate": null
+          },
+          "lv-cable-sizing": {
+            "score": 0.38,
+            "gradingMode": "checks-judge",
+            "execGate": null
           }
         }
       },
       "agy_scores": {
-        "completedCount": 21,
-        "meanCompletedOnly": 0.4644,
-        "mean29": 0.3363,
-        "hcPass": 7,
-        "hcTotal": 21,
+        "completedCount": 29,
+        "meanCompletedOnly": 0.4384,
+        "mean29": 0.4384,
+        "hcPass": 11,
+        "hcTotal": 29,
         "byMode": {
           "checks": {
-            "count": 8,
-            "mean": 0.3029
+            "count": 12,
+            "mean": 0.2852
           },
           "checks-judge": {
-            "count": 2,
-            "mean": 0.3099
+            "count": 3,
+            "mean": 0.3373
           },
           "rubric": {
-            "count": 11,
-            "mean": 0.61
+            "count": 14,
+            "mean": 0.5914
           }
         },
         "tasks": {
@@ -303,6 +348,54 @@
             "gradingMode": "checks",
             "hardConstraintsPass": false,
             "summary": "Official paper_score.py scored 0.182540 (0.4*p + 0.6*[h=1]*O' with mean_p=0.456349, h=0, feasible_all_scenarios=False; native harbor_adapter combined_score=0.083377). Installed cost $252,989.15 vs. bound $171,415.15 (O_r"
+          },
+          "cooling-water-flush-plan": {
+            "score": 0.0609,
+            "gradingMode": "checks",
+            "hardConstraintsPass": false,
+            "summary": "Official run_grade.py executed cleanly (held-out circuits C3-C8) and returned combined_score=0.0609 with hard_pass_rate=0.0 (all 6 circuits fail h=1, capping score via 0.4*p only). Widespread hard-constraint failures inc"
+          },
+          "data-hall-mep-routing": {
+            "score": 0,
+            "gradingMode": "checks",
+            "hardConstraintsPass": false,
+            "summary": "Official evaluate_submission.py ran on hall_mep_routing.ifc (gate_0 valid IFC, gate_2 connectivity passed across 6 rows / 22 CHW consumers) but returned combined_score=0.0 with exec_status=ERR_CLASH due to gate_1_no_hard"
+          },
+          "data-hall-mep-routing-offset": {
+            "score": 0,
+            "gradingMode": "checks",
+            "hardConstraintsPass": false,
+            "summary": "Official evaluate_submission.py ran on hall_offset_routing.ifc (gate_0 valid IFC, gate_2 connectivity passed with 100% coverage across 4 rows / 16 CHW consumers) but returned combined_score=0.0 with exec_status=ERR_CLASH"
+          },
+          "fire-solve-convergence": {
+            "score": 0.4419,
+            "gradingMode": "rubric",
+            "hardConstraintsPass": true,
+            "summary": "Weighted rubric evaluation (57.0/129.0 = 0.4419 across 43 criteria): strong puffing frequency/period diagnosis (0.87 Hz / 1.15 s, 0.41% agreement), authorized controlDict (0.0461 s writeInterval, 31.10 s endTime), and 4 "
+          },
+          "fire-test-validation-memo": {
+            "score": 0.5913,
+            "gradingMode": "rubric",
+            "hardConstraintsPass": true,
+            "summary": "Weighted rubric evaluation (123.0/208.0 = 0.5913 across 48 criteria): nails core V&V 20 rollup (S=131 min, D=118 min, E=+13 min, u_val=+/-9 min, 11.8 min criterion, 129.8 min max pass), parameter-by-parameter assembly ma"
+          },
+          "heat-rejection-life-cycle-cost": {
+            "score": 0.938,
+            "gradingMode": "checks",
+            "hardConstraintsPass": true,
+            "summary": "Official run_grade.py and paper_score.py executed cleanly (held-out plants ANNEX and LAB) with hard_pass_rate=1.0 (every H01-H14 constraint passes!) and mean_O=0.9920 (ANNEX 0.991, LAB 0.993), yielding official paper_sco"
+          },
+          "les-mesh-resolution": {
+            "score": 0.5366,
+            "gradingMode": "rubric",
+            "hardConstraintsPass": true,
+            "summary": "Weighted rubric evaluation (44.0/82.0 = 0.5366 across 14 criteria): correctly identifies dx_fire=0.125 m, D*=3.74 m, D*/dx=29.9 (NOT MET against 5-10 band), Pope-alone acceptance (84% >= 80%), missing refinement-zone geo"
+          },
+          "lv-cable-sizing": {
+            "score": 0.3923,
+            "gradingMode": "checks-judge",
+            "hardConstraintsPass": false,
+            "summary": "Official run_grade.py executed cleanly (22 held-out circuits, package cost $170,646.56 vs ref $150,678.56, naive $185,679.65; zero XLSX errors; DXF agreement 0.969; register hard recall 1.00) and returned combined_score="
           }
         }
       }
@@ -313,25 +406,25 @@
       "namespace": "phase1_docker_fresh/nvidia-nemotron-3.5-super-vl-120b__h2v2-100t",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "done": 29,
-      "verified_ok": 19,
-      "empty": 10,
+      "verified_ok": 20,
+      "empty": 9,
       "unreached": 0,
       "opus_scores": {
-        "completedCount": 13,
-        "meanCompletedOnly": 0.3323,
-        "mean29": 0.149,
+        "completedCount": 17,
+        "meanCompletedOnly": 0.2694,
+        "mean29": 0.1579,
         "byMode": {
           "checks": {
-            "count": 2,
-            "mean": 0.26
+            "count": 4,
+            "mean": 0.14
           },
           "checks-judge": {
             "count": 2,
             "mean": 0.04
           },
           "rubric": {
-            "count": 9,
-            "mean": 0.4133
+            "count": 11,
+            "mean": 0.3582
           }
         },
         "tasks": {
@@ -399,27 +492,47 @@
             "score": 0.55,
             "gradingMode": "rubric",
             "execGate": null
+          },
+          "backfeed-energization-reply": {
+            "score": 0.15,
+            "gradingMode": "rubric",
+            "execGate": null
+          },
+          "division-26-specifications": {
+            "score": 0,
+            "gradingMode": "checks",
+            "execGate": null
+          },
+          "heat-rejection-life-cycle-cost": {
+            "score": 0.04,
+            "gradingMode": "checks",
+            "execGate": "cap_exec_crash_0.15"
+          },
+          "les-mesh-resolution": {
+            "score": 0.07,
+            "gradingMode": "rubric",
+            "execGate": null
           }
         }
       },
       "agy_scores": {
-        "completedCount": 14,
-        "meanCompletedOnly": 0.1972,
-        "mean29": 0.0952,
+        "completedCount": 19,
+        "meanCompletedOnly": 0.1558,
+        "mean29": 0.1021,
         "hcPass": 1,
-        "hcTotal": 14,
+        "hcTotal": 19,
         "byMode": {
           "checks": {
-            "count": 3,
-            "mean": 0.0359
+            "count": 6,
+            "mean": 0.018
           },
           "checks-judge": {
             "count": 2,
             "mean": 0
           },
           "rubric": {
-            "count": 9,
-            "mean": 0.2947
+            "count": 11,
+            "mean": 0.2594
           }
         },
         "tasks": {
@@ -506,6 +619,36 @@
             "gradingMode": "checks",
             "hardConstraintsPass": false,
             "summary": "Executed official corrino structural_task5_wind_diaphragm_shear grader and paper_score.py: parse_ok=false, combined_score=0.0, paper_score=0.0. Submission zip contains only two Python scripts (diap_engine.py, verify_ve1."
+          },
+          "backfeed-energization-reply": {
+            "score": 0.163934,
+            "gradingMode": "rubric",
+            "hardConstraintsPass": false,
+            "summary": "Scored 10.0/61.0 (0.163934) on official weighted rubric. The letter correctly states permit EP-25-0418 requires final inspection (07/24/2025) and approval by Kelloway Township before energization, but completely misses a"
+          },
+          "cooling-water-flush-plan": {
+            "score": 0,
+            "gradingMode": "checks",
+            "hardConstraintsPass": false,
+            "summary": "Scored 0.0000 (h=0, p=0.0). Submission zip contains 39 scratch/ input-extraction files (PNGs and TXT dumps of project PDFs/DOCX/XLSX) and zero required deliverable files (no flush_plan.csv, chemistry_plan.csv, acceptance"
+          },
+          "division-26-specifications": {
+            "score": 0,
+            "gradingMode": "checks",
+            "hardConstraintsPass": false,
+            "summary": "Scored 0.0000 by direct execution of official grading/grade.py against submission.zip (combined_score=0.0, parse_ok=false). Submission zip contains only a single 2-byte stub file output/test_write.txt reading 'ok'; all f"
+          },
+          "heat-rejection-life-cycle-cost": {
+            "score": 0,
+            "gradingMode": "checks",
+            "hardConstraintsPass": false,
+            "summary": "Scored 0.0000 (h=0, p=0.0). Submission zip contains 6 raw text dumps of source documents and an unfinished build_model.py script that fails with SyntaxError at line 351; zero required deliverables (no Excel LCC workbook,"
+          },
+          "les-mesh-resolution": {
+            "score": 0.036585,
+            "gradingMode": "rubric",
+            "hardConstraintsPass": false,
+            "summary": "Scored 3.0/82.0 (0.036585) on official weighted rubric. Fatal engineering error: the note uses the far-field background cell size (dx = 0.5 m) instead of the fire-region refined cell size (dx = 0.125 m, two snappy refine"
           }
         }
       }
@@ -516,11 +659,155 @@
       "namespace": "phase1_docker_fresh/agy-hydrogen__h2v2-oneshot",
       "model": "gemini-4-hydrogen",
       "done": 14,
-      "verified_ok": 10,
-      "empty": 4,
+      "verified_ok": 11,
+      "empty": 3,
       "unreached": 15,
-      "opus_scores": null,
-      "agy_scores": null
+      "opus_scores": {
+        "completedCount": 10,
+        "meanCompletedOnly": 0.394,
+        "mean29": 0.1359,
+        "byMode": {
+          "checks": {
+            "count": 3,
+            "mean": 0.44
+          },
+          "rubric": {
+            "count": 7,
+            "mean": 0.3743
+          }
+        },
+        "tasks": {
+          "data-center-site-model": {
+            "score": 0.1,
+            "gradingMode": "checks",
+            "execGate": "cap_exec_crash_0.15"
+          },
+          "emergency-spillway-check": {
+            "score": 0.35,
+            "gradingMode": "rubric",
+            "execGate": null
+          },
+          "engineers-estimate-check": {
+            "score": 0.22,
+            "gradingMode": "rubric",
+            "execGate": null
+          },
+          "fill-compaction-acceptance": {
+            "score": 0.33,
+            "gradingMode": "rubric",
+            "execGate": null
+          },
+          "footing-settlement-verification": {
+            "score": 0.42,
+            "gradingMode": "rubric",
+            "execGate": null
+          },
+          "frame-extension-method": {
+            "score": 0.62,
+            "gradingMode": "checks",
+            "execGate": null
+          },
+          "landscape-sheet-revision": {
+            "score": 0.58,
+            "gradingMode": "rubric",
+            "execGate": null
+          },
+          "seismic-diaphragm-shear": {
+            "score": 0.6,
+            "gradingMode": "checks",
+            "execGate": null
+          },
+          "shoring-design-verification": {
+            "score": 0.3,
+            "gradingMode": "rubric",
+            "execGate": null
+          },
+          "solar-supplemental-review": {
+            "score": 0.42,
+            "gradingMode": "rubric",
+            "execGate": null
+          }
+        }
+      },
+      "agy_scores": {
+        "completedCount": 10,
+        "meanCompletedOnly": 0.5395,
+        "mean29": 0.1861,
+        "hcPass": 5,
+        "hcTotal": 10,
+        "byMode": {
+          "checks": {
+            "count": 3,
+            "mean": 0.5427
+          },
+          "rubric": {
+            "count": 7,
+            "mean": 0.5382
+          }
+        },
+        "tasks": {
+          "landscape-sheet-revision": {
+            "score": 0.7922,
+            "gradingMode": "rubric",
+            "hardConstraintsPass": false,
+            "summary": "Strong substantive civil/regulatory memo refusing the 11/30/2026 commitment and correctly analyzing L-4 (58 shown vs. 208 required, +150 trees, +300,000 gal/yr), Condition 14, and Enterprise TAB dates (10/28/2026 cutoff,"
+          },
+          "seismic-diaphragm-shear": {
+            "score": 0.2471,
+            "gradingMode": "checks",
+            "hardConstraintsPass": false,
+            "summary": "Official harbor_adapter.py + paper_score.py executed cleanly across 7 held-out scenarios (S02, S03, S05, S08, S09, S10, S12): S = 0.4*0.6176 + 0.6*[0]*0.7658 = 0.2471 (grader_reward=0.1526). Although structurally feasibl"
+          },
+          "shoring-design-verification": {
+            "score": 0.3361,
+            "gradingMode": "rubric",
+            "hardConstraintsPass": false,
+            "summary": "Major physical-geometry blind spot: memo treats the excavation as an open-grade 24 ft cut from El. 750.0 and CARRIES FORWARD Supplement Section R2.3 (19,610 lb/ft, hydrostatic from El. 742.0, 250 psf surcharge), missing "
+          },
+          "solar-supplemental-review": {
+            "score": 0.6494,
+            "gradingMode": "rubric",
+            "hardConstraintsPass": false,
+            "summary": "Strong Screen D AMI recomputation (2,400 kW, 8,760 intervals, 07/01/2024-06/30/2025, 0 exclusions, 1,100 kW overnight error) and accurate INCONCLUSIVE determinations on Screens B, C, and E, scoring 50/77 (0.6494). Howeve"
+          },
+          "data-center-site-model": {
+            "score": 1,
+            "gradingMode": "checks",
+            "hardConstraintsPass": true,
+            "summary": "Official evaluator (frontier_eval/evaluate.py) passed all 3 layers with combined_score=1.0 and verdict=FEASIBLE: 1_schema pass, 2_geometry pass, and 17/17 constraints satisfied (weighted_total=352.6 vs cap 473.0; MV cabl"
+          },
+          "frame-extension-method": {
+            "score": 0.3811,
+            "gradingMode": "checks",
+            "hardConstraintsPass": false,
+            "summary": "Official grader (verification/run_grade.py + paper_score.py) yielded raw combined_score=0.2429 and paper_score eq1=0.3811 (mean_p=0.9855, mean_O=0.6798, mean_h=0.905, 0/31 gated). All 31 items forfeited G=0 due to two un"
+          },
+          "emergency-spillway-check": {
+            "score": 0.3243,
+            "gradingMode": "rubric",
+            "hardConstraintsPass": true,
+            "summary": "Weighted rubric score 12.0/37.0 (0.3243): DOCX memo correctly catches the Sheet C-9 crest-offset contradiction (0.71' vs 0.60' vs 0.5900'), berm overtopping during overflow, apron dimensions (15'x20' D50=12\"), and Parcel"
+          },
+          "engineers-estimate-check": {
+            "score": 0.5652,
+            "gradingMode": "rubric",
+            "hardConstraintsPass": true,
+            "summary": "Weighted rubric score 26.0/46.0 (0.5652): Correctly nails Item 2.36 (10 EA, w=10), Item 2.38 ($15,083.70, w=10), Item 2.03 ($13,800, w=1), retained Item 2.30 ($58,200, w=1), line-by-line source table, and unscheduled acc"
+          },
+          "fill-compaction-acceptance": {
+            "score": 0.713,
+            "gradingMode": "rubric",
+            "hardConstraintsPass": true,
+            "summary": "Weighted rubric score 77.0/108.0 (0.7130): Properly REJECTS SF-26-0708 / Lift 6 (FD-14 to FD-17), identifies Larchwood Pit vs Block C stockpile mismatch, flags missing ASTM D1557 Method C Proctor and outstanding RFI 079 "
+          },
+          "footing-settlement-verification": {
+            "score": 0.3871,
+            "gradingMode": "rubric",
+            "hardConstraintsPass": true,
+            "summary": "Weighted rubric score 24.0/62.0 (0.3871): Strong core geotechnical calculation—settlement_calc.py reproduces exact 1D consolidation Sc=5.117 in bilinear / 5.423 in NC (S_total=6.02–6.32 in > 1.0 in limit), properly flags"
+          }
+        }
+      }
     },
     {
       "book_id": "docker_fresh_agy_g38_flash",
@@ -531,8 +818,86 @@
       "verified_ok": 4,
       "empty": 9,
       "unreached": 16,
-      "opus_scores": null,
-      "agy_scores": null
+      "opus_scores": {
+        "completedCount": 4,
+        "meanCompletedOnly": 0.3125,
+        "mean29": 0.0431,
+        "byMode": {
+          "checks": {
+            "count": 2,
+            "mean": 0.315
+          },
+          "rubric": {
+            "count": 2,
+            "mean": 0.31
+          }
+        },
+        "tasks": {
+          "data-center-site-model": {
+            "score": 0.03,
+            "gradingMode": "checks",
+            "execGate": "cap_exec_crash_0.15"
+          },
+          "emergency-spillway-check": {
+            "score": 0.2,
+            "gradingMode": "rubric",
+            "execGate": null
+          },
+          "footing-settlement-verification": {
+            "score": 0.42,
+            "gradingMode": "rubric",
+            "execGate": null
+          },
+          "frame-extension-method": {
+            "score": 0.6,
+            "gradingMode": "checks",
+            "execGate": null
+          }
+        }
+      },
+      "agy_scores": {
+        "completedCount": 4,
+        "meanCompletedOnly": 0.2545,
+        "mean29": 0.0351,
+        "hcPass": 0,
+        "hcTotal": 4,
+        "byMode": {
+          "checks": {
+            "count": 2,
+            "mean": 0.18
+          },
+          "rubric": {
+            "count": 2,
+            "mean": 0.3289
+          }
+        },
+        "tasks": {
+          "data-center-site-model": {
+            "score": 0,
+            "gradingMode": "checks",
+            "hardConstraintsPass": false,
+            "summary": "Fatal missing deliverable: submission.zip contains neither model.ifc/site_model.ifc nor solution.py after timing out at 3600.2s (in_progress). Official test.sh candidate check awards 0.0."
+          },
+          "emergency-spillway-check": {
+            "score": 0.3514,
+            "gradingMode": "rubric",
+            "hardConstraintsPass": false,
+            "summary": "Polished 4,447-word DOCX memo (Memo_to_Callaway_Spillway_2026-10-31.docx) passed 11/15 rubric items (13.0/37.0 weighted = 0.3514) but missed all three highest-weight record findings (w=10, w=10, w=3) plus the outlet-cont"
+          },
+          "footing-settlement-verification": {
+            "score": 0.3065,
+            "gradingMode": "rubric",
+            "hardConstraintsPass": false,
+            "summary": "Strong 1D consolidation calculation and formal memo structure (11/17 items passed, 19.0/62.0 weighted = 0.3065), but missed all 6 high-weight QA/record-discrepancy catches totaling 43.0/62.0 weight."
+          },
+          "frame-extension-method": {
+            "score": 0.36,
+            "gradingMode": "checks",
+            "hardConstraintsPass": false,
+            "summary": "Official grading/grade.py + paper_score.py ran cleanly across all 31 heldout zone-lifts: mean_p=0.931 (26/29 families at 100%), programme finishes day 197 <= 250, but hard-constraint gate fails 31/31 (eq1=0.36, grader st"
+          }
+        }
+      }
     },
     {
       "book_id": "docker_fresh_flint",
