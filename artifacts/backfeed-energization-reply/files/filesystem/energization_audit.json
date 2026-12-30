@@ -1,0 +1,289 @@
+{
+  "task_id": "backfeed-energization-reply",
+  "project_id": "PXA-2024-0002",
+  "site_name": "Halbray Field Solar Site 3",
+  "customer": "Halbray Community Solar LP",
+  "addressee": {
+    "name": "Imogen Strathe",
+    "title": "Project Manager",
+    "organization": "Halbray Community Solar LP",
+    "address": "6120 Halbray Road, Kelloway Township, Alleron 07KT",
+    "phone": "(612) 555-0784"
+  },
+  "contractor": {
+    "name": "Tamsworth Electrical Constructors Inc.",
+    "license": "Alleron Electrical Contractor Lic. #EC-11847",
+    "engineer_of_record_on_schedules": "R. Vance, Electrical Engineer",
+    "permit_number": "EP-25-0418"
+  },
+  "feeder": "ALN-159",
+  "capacity_ac_kw": 2300,
+  "capacity_ac_mw": 2.3,
+  "record_as_of_date": "2025-07-14",
+  "request_letter_date": "2025-07-09",
+  "construction_completed_date": "2025-07-03",
+  "ahj_final_inspection_booked_date": "2025-07-24",
+  "requested_backfeed_date": "2025-07-29",
+  "calendar_days_inspection_to_backfeed": 5,
+  "determination": {
+    "status": "CANNOT CONFIRM \u2014 WITHHELD (HOLD)",
+    "confirm_07_29_2025": false,
+    "summary": "On the record as of 07/14/2025, Alleniom Utilities cannot confirm energization of Halbray Field Solar Site 3 (PXA-2024-0002) from feeder ALN-159 on 07/29/2025 and is withholding pre-PTO backfeed authorization pending receipt of Kelloway Township's written Certificate of Final Approval under Permit EP-25-0418 and closure of open NFPA 70 (NEC 2023) items identified on the site construction schedules. Distribution Operations will not issue or execute a backfeed switching order until those conditions are closed in writing."
+  },
+  "governing_documents": [
+    {
+      "doc": "Correspondence/2025-07-09_Halbray_Backfeed_Request.pdf",
+      "date": "2025-07-09"
+    },
+    {
+      "doc": "Correspondence/2025-05-12_Kelloway_Township_Electrical_Permit_EP-25-0418.pdf",
+      "date": "2025-05-12",
+      "adopted_code": "NFPA 70 (NEC 2023), Kelloway Township Ordinance 2024-03"
+    },
+    {
+      "doc": "Contracts/ISA-Halbray-Field-Site-3_Executed_Summary.pdf",
+      "date": "2024-11-18"
+    },
+    {
+      "doc": "Commissioning/PXA-2024-0002_Halbray_Commissioning_Checklist.pdf",
+      "doc_no": "CX-HB-03 Rev 0",
+      "date": "2025-07-14"
+    },
+    {
+      "doc": "Equipment/PXA-2024-0002_Halbray_Equipment_Schedule.xlsx",
+      "drawing": "E-201 Rev B",
+      "date": "2025-06-20"
+    },
+    {
+      "doc": "Equipment/PXA-2024-0002_Halbray_Inverter_Skid_Schedule.xlsx",
+      "drawing": "E-301 Rev B",
+      "date": "2025-06-20"
+    },
+    {
+      "doc": "Equipment/PXA-2024-0002_Halbray_Auxiliary_Power_and_Controls_Schedule.xlsx",
+      "drawing": "E-202 Rev B",
+      "date": "2025-06-20"
+    },
+    {
+      "doc": "Equipment/PXA-2024-0002_Halbray_Tracker_Row_Wiring_Schedule.xlsx",
+      "drawing": "E-203 Rev B",
+      "date": "2025-06-20"
+    },
+    {
+      "doc": "Standards/CEL-2025-Q2_Certified_Equipment_List.xlsx",
+      "date": "2025-04-30",
+      "supersedes": "CEL-2024-Q4 (2024-10-31)"
+    },
+    {
+      "doc": "Standards/DIS-01_Rev4_DER_Interconnection_Standard.pdf",
+      "date": "2024-03-01"
+    },
+    {
+      "doc": "Standards/DPS-07_Rev2_Distribution_Protection_Standard.pdf",
+      "date": "2023-09-15"
+    },
+    {
+      "doc": "Standards/TCS-02_Telemetry_Comms_Standard.pdf",
+      "date": "2021-06-01"
+    },
+    {
+      "doc": "Queue/2025-07-14_Active_Queue_Report.xlsx",
+      "date": "2025-07-14"
+    }
+  ],
+  "blockers_and_open_items": [
+    {
+      "id": "BLK-01",
+      "severity": "HOLD / MANDATORY PREREQUISITE",
+      "title": "Kelloway Township AHJ Final Electrical Approval Not Yet Issued",
+      "citation": "Electrical Permit EP-25-0418 (issued 05/12/2025)",
+      "basis_quote": "No permitted work shall be energized before final approval.",
+      "status_as_of_2025_07_14": "Final inspection booked for 07/24/2025; no written Certificate of Final Approval on file.",
+      "action_required": "Complete final electrical inspection and submit written Certificate of Final Approval from Kelloway Township Building Department (Electrical Inspector Graham Telford) with no open corrections prior to 07/29/2025.",
+      "responsible_party": "Halbray Community Solar LP / Tamsworth Electrical Constructors Inc. (inspected by Kelloway Township)"
+    },
+    {
+      "id": "BLK-02",
+      "severity": "HOLD / NEC 2023 COMPLIANCE",
+      "title": "CSB-1 2,000 A Main Breaker Continuous Rating vs. 2,300 kW Plant Output & T-1 Secondary Protection",
+      "citation": "NFPA 70 (NEC 2023) \u00a7690.8(B)(1), \u00a7705.28, Table 450.3(A); Drawing E-201 Rev B",
+      "finding": "Plant output current at 2,300 kW ac, 800 V 3-ph = 1,659.88 A continuous (125% = 2,074.85 A). CSB-1 has a 2,500 A bus but a 2,000 A main breaker with no recorded 100%-rating. A standard 80%-rated 2,000 A breaker allows only 1,600 A continuous (59.88 A short of full output, 74.85 A short of 125% continuous). T-1 secondary FLA = 1,804.22 A, so NEC Table 450.3(A) caps secondary breaker at 125% x 1,804.22 A = 2,255.3 A; upsizing to a standard 2,500 A breaker must be coordinated with Table 450.3(A).",
+      "action_required": "Submit manufacturer listing documentation proving the 2,000 A main breaker/assembly is 100%-rated (satisfying 1,659.88 A <= 2,000 A <= 2,255.3 A), or provide an AHJ-approved engineering revision complying with both \u00a7690.8(B)(1) and Table 450.3(A).",
+      "responsible_party": "Halbray Community Solar LP / Tamsworth Electrical Constructors Inc. (R. Vance, EE)"
+    },
+    {
+      "id": "BLK-03",
+      "severity": "HOLD / NEC 2023 COMPLIANCE",
+      "title": "CSB-1 Arc-Flash Label Reflects Superseded NEC 2017/2020 \u00a7110.16(B) Content",
+      "citation": "NFPA 70 (NEC 2023) \u00a7110.16(B), \u00a7110.21(B); NFPA 70E \u00a7130.5(H); Drawing E-201 Rev B",
+      "finding": "CSB-1 label applied 07/02/2025 states only 'nominal voltage, the available fault current, the clearing time and the date of the calculation.' NEC 2023 \u00a7110.16(B) lowered the threshold to 1,000 A (service and feeder-supplied equipment) and replaced that legacy list with labeling per acceptable industry practice (NFPA 70E \u00a7130.5(H)): nominal system voltage, arc flash boundary, available incident energy with working distance (or PPE category / minimum arc rating), and date applied.",
+      "action_required": "Replace CSB-1 arc-flash label with a durable NEC 2023 \u00a7110.16(B) / NFPA 70E \u00a7130.5(H)-compliant label prior to final inspection.",
+      "responsible_party": "Halbray Community Solar LP / Tamsworth Electrical Constructors Inc."
+    },
+    {
+      "id": "BLK-04",
+      "severity": "HOLD / NEC 2023 COMPLIANCE",
+      "title": "CSB-1 Arc Energy Reduction Documentation & Performance Test Missing",
+      "citation": "NFPA 70 (NEC 2023) \u00a7240.87(A), (B), (C); Drawing E-201 Rev B",
+      "finding": "CSB-1 main breaker is rated 2,000 A (>= 1,200 A). No documentation of the selected \u00a7240.87(B) method, proof that it operates below available arcing current, or initial performance test record per \u00a7240.87(C) appears in the site records.",
+      "action_required": "Provide \u00a7240.87(A)-(B) documentation and written \u00a7240.87(C) performance test record prior to final inspection.",
+      "responsible_party": "Halbray Community Solar LP / Tamsworth Electrical Constructors Inc."
+    },
+    {
+      "id": "BLK-05",
+      "severity": "OPEN / NEC 2023 & MISSING RECORD",
+      "title": "AUX-1 Panelboard Main Disconnect (8 Branch Breakers, MLO) & Missing Feeder Length",
+      "citation": "NFPA 70 (NEC 2023) \u00a7225.31, \u00a7225.33; Drawings E-201 & E-202 Rev B",
+      "finding": "AUX-1 (800 V, 3-ph, 3-wire, 100 A MLO, fed by 30 A breaker in CSB-1) is at the array north edge beside TC-1 with eight 3-pole 15 A branch breakers (TC-1 to TC-8). If serving a separate structure/rack, 8 disconnects exceed the 6-disconnect maximum of NEC 2023 \u00a7225.33 without a main disconnect. Also, the AUX-1 feeder length is NOT RECORDED in E-201 or E-202, preventing voltage-drop verification.",
+      "action_required": "Confirm AHJ determination / add main disconnecting means if required under \u00a7225.31/\u00a7225.33, and submit recorded AUX-1 feeder length with voltage-drop calculation.",
+      "responsible_party": "Halbray Community Solar LP / Tamsworth Electrical Constructors Inc."
+    },
+    {
+      "id": "BLK-06",
+      "severity": "OPEN / FIELD VERIFICATION",
+      "title": "Power Source Directory, Interactive POI Label & Exposed DC Raceway Markings Not Recorded",
+      "citation": "NFPA 70 (NEC 2023) \u00a7705.10, \u00a7690.54, \u00a7690.31(G)(4)",
+      "finding": "Schedules verify inverter dc input labels (1,500 V max), AD-1..AD-4 line/load & PV disconnect labels, and AUX-1 supply marking, but do not record a permanent power source directory at CSB-1 (\u00a7705.10), POI label (\u00a7690.54), or 10-ft interval dc conduit markings (\u00a7690.31(G)(4)).",
+      "action_required": "Verify permanent markings are installed and accepted during the 07/24/2025 final inspection.",
+      "responsible_party": "Halbray Community Solar LP / Tamsworth Electrical Constructors Inc."
+    }
+  ],
+  "verified_engineering_calculations": {
+    "T1_V_sec_LN_V": 461.88,
+    "T1_I_pri_FLA_A": 109.35,
+    "T1_I_sec_FLA_A": 1804.22,
+    "T1_I_sc_infinite_bus_kA": 31.38,
+    "T1_pri_fuse_150E_pct_of_FLA": 137.2,
+    "T1_NEC_450_3A_max_pri_fuse_300pct_A": 328.0,
+    "T1_NEC_450_3A_max_sec_CB_125pct_A": 2255.3,
+    "Plant_total_kW": 2300.0,
+    "Skid_kW": 575.0,
+    "I_NG_XT_225_A": 162.38,
+    "I_NG_XT_225_125pct_A": 202.97,
+    "I_NG_XT_125_A": 90.21,
+    "I_NG_XT_125_125pct_A": 112.76,
+    "I_skid_A": 414.97,
+    "I_skid_125pct_A": 518.71,
+    "I_plant_A": 1659.88,
+    "I_plant_125pct_A": 2074.85,
+    "CSB1_main_breaker_A": 2000.0,
+    "CSB1_main_breaker_80pct_continuous_limit_A": 1600.0,
+    "CSB1_main_shortfall_vs_125pct_A": 74.85,
+    "CSB1_main_shortfall_80pct_vs_continuous_A": 59.88,
+    "AUX_total_rows": 96,
+    "AUX_total_drive_power_kW": 24.0,
+    "AUX_I_per_drive_48Vdc_A": 5.21,
+    "AUX_I_per_block_800V_ideal_A": 2.17,
+    "AUX_I_total_800V_ideal_A": 17.32
+  },
+  "verified_complete_items": [
+    {
+      "item": "Interconnection Service Agreement",
+      "basis": "ISA-Halbray-Field-Site-3",
+      "status": "Executed 11/18/2024"
+    },
+    {
+      "item": "Revenue meter RM-0002",
+      "basis": "ISA",
+      "status": "Set by Alleniom Metering, 07/08/2025"
+    },
+    {
+      "item": "Inverter CEL verification",
+      "basis": "CEL-2025-Q2 (published 04/30/2025)",
+      "status": "8 x Nordreem Grid NG-XT-225 (UL 1741-SB, eff. 12/16/2024) + 4 x NG-XT-125 (UL 1741-SB, eff. 08/26/2024) = 2,300 kW ac verified on current CEL"
+    },
+    {
+      "item": "T-1 primary switch PSW-1 & 150E fuses",
+      "basis": "NEC Table 450.3(A), Dwg. E-201 Rev B",
+      "status": "15 kV, 600 A load-break; 150E = 137.2% of 109.35 A FLA (<= 300% limit)"
+    },
+    {
+      "item": "CSB-1 interrupting rating / SCCR",
+      "basis": "NEC 110.9, 110.10",
+      "status": "65 kA >= 31.38 kA infinite-bus fault current (31.4 kA scheduled)"
+    },
+    {
+      "item": "Collection feeders C-1 to C-4",
+      "basis": "NEC Table 310.16, 250.122(F)(1)(b), 300.5",
+      "status": "2 x 350 kcmil Cu RHW-2 = 620 A @ 75 C (>= 600 A OCPD, >= 518.7 A 125% skid current); 1 AWG Cu EGC per duct; 900 mm cover; VD 0.89%-1.49%"
+    },
+    {
+      "item": "Inverter circuits (SK-1 to SK-4)",
+      "basis": "NEC Table 310.16, 250.122",
+      "status": "NG-XT-225: 4/0 Cu (230 A @ 75 C) vs 225 A CB / 203.0 A (125%), 4 AWG Cu EGC; NG-XT-125: 1 AWG Cu (130 A @ 75 C) vs 125 A CB / 112.8 A (125%), 4 AWG Cu EGC"
+    },
+    {
+      "item": "Grounding & bonding (GND)",
+      "basis": "NEC 250.52(A)(4), Table 250.66",
+      "status": "4/0 AWG bare Cu GEC (exceeds 3/0 max), 2 AWG bare Cu ground ring, 3.1 ohm measured 06/2025"
+    }
+  ],
+  "separate_review_items": [
+    {
+      "item": "Utility RTU & end-to-end point-to-point test (TCS-02 \u00a73.6)",
+      "owner": "SCADA/EMS Engineering (Marcus Deele)",
+      "status": "Accepted 07/02/2025"
+    },
+    {
+      "item": "POI recloser site acceptance items 1-7 (DPS-07 \u00a76.2)",
+      "owner": "Distribution Protection Engineering (N. Achterberg, P.E.)",
+      "status": "Complete and accepted in writing 07/07/2025"
+    },
+    {
+      "item": "POI recloser settings & protection coordination study (DPS-07 \u00a75.1)",
+      "owner": "Distribution Protection Engineering (N. Achterberg, P.E.)",
+      "status": "Issued 06/16/2025; kept outside these records"
+    },
+    {
+      "item": "Backfeed switching",
+      "owner": "Distribution Operations",
+      "status": "Under its own switching order (held until prerequisites cleared)"
+    },
+    {
+      "item": "Queue position (PXA-2024-0002, queue date 01/03/2024)",
+      "owner": "Meera Vellanki (Manager, Interconnection Studies)",
+      "status": "Active queue report 07/14/2025: status 'ISA executed'"
+    },
+    {
+      "item": "System impact study and its conditions",
+      "owner": "Interconnection Studies",
+      "status": "Kept outside these records; not on 07/14/2025 SIS backlog report"
+    }
+  ],
+  "deferred_to_pto": [
+    {
+      "item": "Witness test determination",
+      "timing": "At permission-to-operate (PTO) request"
+    },
+    {
+      "item": "SOC confirmation of live telemetry (TCS-02 \u00a75)",
+      "timing": "At permission-to-operate (PTO) request; not on SOC_PTO_Hold_Log as of 07/14/2025"
+    }
+  ],
+  "openproject_work_package": {
+    "api_reachable_in_sandbox": false,
+    "note": "OpenProject (http://localhost:8080/) is not running in this isolated sandbox container. Payload below is ready for immediate creation in project 'DER Program Backlog Review'.",
+    "project": "DER Program Backlog Review",
+    "subject": "PXA-2024-0002 \u2014 Halbray Field Solar Site 3: Pre-PTO Backfeed Prerequisites (ALN-159)",
+    "type": "Task",
+    "status": "On hold / Waiting on Customer",
+    "priority": "High",
+    "due_date": "2025-07-28",
+    "responsible_external": "Imogen Strathe, Halbray Community Solar LP / Tamsworth Electrical Constructors Inc.",
+    "checklist": [
+      "Complete Kelloway Township final electrical inspection (booked 07/24/2025) and submit written Certificate of Final Approval for Permit EP-25-0418 with no open corrections.",
+      "Confirm CSB-1 2,000 A main breaker is 100%-rated (NEC 2023 \u00a7690.8(B)(1) & Table 450.3(A)), or submit AHJ-approved engineering revision.",
+      "Replace CSB-1 arc-flash label with NEC 2023 \u00a7110.16(B) / NFPA 70E \u00a7130.5(H)-compliant incident-energy label including date applied.",
+      "Submit CSB-1 arc-energy reduction documentation (\u00a7240.87(A)-(B)) and initial performance test record (\u00a7240.87(C)).",
+      "Resolve AUX-1 main disconnecting means requirement (\u00a7225.31/\u00a7225.33 for 8 branch breakers on MLO panelboard) and submit AUX-1 feeder length & voltage-drop calculation.",
+      "Confirm permanent power source directory (\u00a7705.10), interactive POI label (\u00a7690.54), and exposed dc stub-up markings (\u00a7690.31(G)(4)).",
+      "Maintain all four inverter skids disabled throughout pre-PTO backfeed (no parallel operation prior to written PTO)."
+    ]
+  },
+  "deliverables": {
+    "reply_letter_docx_filesystem": "/filesystem/Halbray_Backfeed_Reply.docx",
+    "reply_letter_docx_workspace": "/workspace/Halbray_Backfeed_Reply.docx",
+    "reply_memo_md": "/workspace/backfeed_reply_memo.md",
+    "audit_json": "/workspace/energization_audit.json"
+  }
+}

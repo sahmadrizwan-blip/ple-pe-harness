@@ -1,0 +1,192 @@
+{
+  "project": {
+    "site_name": "Corwyn Office Complex PV",
+    "application_no": "PXA-2023-0629",
+    "customer": "Corwyn Realty Partners",
+    "customer_contact": "Nadia Ferreira-Holt, Director of Property Operations",
+    "contractor": "Brantley Electric Company (Lic. #EC-12306)",
+    "site_address": "2400 Corwyn Parkway, Wrenford, Alleron 04WR",
+    "feeder": "ALN-072 (13.2 kV, three-phase)",
+    "capacity_kw_ac": 700,
+    "dc_nameplate_kw": 841.5,
+    "dc_ac_ratio": 1.202,
+    "isa_no": "ISA-Corwyn-Office-Complex",
+    "isa_executed_date": "2024-09-12"
+  },
+  "review_metadata": {
+    "addressee": "Lena Kovalchuk, Shift Supervisor, System Operations Center",
+    "record_date": "2025-07-14",
+    "requested_pto_date": "2025-08-04",
+    "calendar_days_available": 21,
+    "business_days_available": 15,
+    "determination": "HOLD / WITHHOLD \u2014 Permission to Operate CANNOT issue on 08/04/2025 on the record as it stands at 07/14/2025.",
+    "pto_can_issue_on_2025_08_04": false,
+    "status_code": "HOLD / WITHHOLD"
+  },
+  "excluded_separate_review_matters": [
+    {
+      "id": "EX-1",
+      "matter": "Installation, configuration, and commissioning tests of the Company's RTU and POI recloser at the site",
+      "owner": "SCADA/EMS Engineering (Marcus Deele) and Distribution Protection Engineering (N. Achterberg, P.E.)"
+    },
+    {
+      "id": "EX-2",
+      "matter": "POI recloser settings and the protection coordination study behind them",
+      "owner": "Distribution Protection Engineering (N. Achterberg, P.E.) \u2014 kept outside these records"
+    },
+    {
+      "id": "EX-3",
+      "matter": "Site queue position",
+      "owner": "Meera Vellanki, Manager, Interconnection Studies \u2014 weekly queue reports"
+    },
+    {
+      "id": "EX-4",
+      "matter": "System impact study and its conditions",
+      "owner": "Ivo Grantham, Manager, DER Planning Group \u2014 kept outside these records"
+    }
+  ],
+  "blockers_and_observations": [
+    {
+      "id": "B-1",
+      "severity": "FATAL / BLOCKER",
+      "title": "RTU station AC supply fed from DER side of POI recloser creates pre-PTO circular dependency",
+      "governing_citations": [
+        "ISA \u00a75.2",
+        "ISA \u00a76.1",
+        "ISA \u00a76.2",
+        "ISA \u00a77.2",
+        "TCS-02 Rev 1 \u00a73.4",
+        "TCS-02 Rev 1 \u00a75",
+        "DIR-2025-0627",
+        "E-101 Rev C (TX-1, PP-1)",
+        "WT-0629-01 Rev 0 (07/08/2025)"
+      ],
+      "evidence": "PP-1 Circuit 1 feeds RTU enclosure from TX-1 (480->120/240 V) fed from SWBD-PV behind T-1 and the POI recloser. POI recloser opened at 15:35 on 07/08/2025. Elapsed hours: 128.4 h to 07/14/2025, 632.4 h to 08/04/2025. 07/08/2025 SOC live-telemetry confirmation is stale.",
+      "required_action": "Re-feed RTU dedicated 20 A circuit from continuous utility-side/building source (e.g., LP-2 or utility-side drop), execute bilateral ISA \u00a712.1-12.2 change order/amendment, obtain updated City of Wrenford AHJ permit/inspection, and obtain fresh SOC live-telemetry confirmation at PTO issuance.",
+      "owners": [
+        "Corwyn Realty Partners",
+        "Brantley Electric Company",
+        "Alleniom Utilities Contracts / VP Distribution Operations",
+        "City of Wrenford Department of Inspections",
+        "System Operations Center (Lena Kovalchuk)"
+      ],
+      "feasible_by_2025_08_04": "Unlikely / Not assured (prior WEP-25-0317 took 36 days; only 21 calendar / 15 business days remain)"
+    },
+    {
+      "id": "B-2",
+      "severity": "HIGH / BLOCKER (UNSUBSTANTIATED)",
+      "title": "RTU UPS runtime claim (5.5 h) unsubstantiated; UPS model and enclosure loads not recorded",
+      "governing_citations": [
+        "TCS-02 Rev 1 \u00a73.4",
+        "E-101 Rev C (PP-1)",
+        "OL1500R-DS Rev 4 (03/2024)"
+      ],
+      "evidence": "Corwyn record omits UPS manufacturer/model/Wh rating, RTU draw (W), modem draw (W), and heater draw (W). Using Corvane OL-1500R physics formula t = 376 / (P/0.88 + 40), 5.5 h new@25C requires P_out <= 24.96 W. Benchmark only (Prairie Corridor PC-RTU-01, NOT Corwyn): 50 W -> 3.88 h new / 3.11 h derated; 110 W w/ heater -> 2.28 h new / 1.82 h derated (fails 4.0 h min).",
+      "required_action": "Submit UPS datasheet/model, actual RTU enclosure continuous load breakdown (with heater if fitted), and battery runtime calculation proving >= 4.0 h derated ride-through (or upgrade UPS/battery).",
+      "owners": [
+        "Corwyn Realty Partners",
+        "Brantley Electric Company",
+        "SCADA/EMS Engineering (review)"
+      ],
+      "feasible_by_2025_08_04": "Feasible for submittal if data ready; longer if UPS upgrade required"
+    },
+    {
+      "id": "OBS-1",
+      "severity": "OBSERVATION / ADMIN CLOSURE",
+      "title": "Witness test scope note on SWBD-PV breakers & VX-Service software threshold shift",
+      "governing_citations": [
+        "CX-CW-01 Rev 2",
+        "WT-0629-01 Rev 0",
+        "ENG-PRC-014 Rev 3 \u00a74.1-\u00a74.3"
+      ],
+      "evidence": "CX-CW-01 stated SWBD-PV breakers required a witness test, but WT-0629-01 tested only INV-C1..C5 and facility anti-islanding/enter-service (using VX-Service 3.8 threshold shifting).",
+      "required_action": "Add brief clarifying memo note to commissioning file confirming breaker role and test method.",
+      "owners": [
+        "Commissioning (S. Rennick)",
+        "DER Field Engineering (M. Halbrook, P.E.)"
+      ],
+      "feasible_by_2025_08_04": "Yes"
+    },
+    {
+      "id": "OBS-2",
+      "severity": "OBSERVATION / WATCH",
+      "title": "CEL-2025-Q3 planned publication 07/31/2025",
+      "governing_citations": [
+        "CEL-2025-Q2 Front Matter R12",
+        "ENG-PRC-014 Rev 3"
+      ],
+      "evidence": "VX-140C listed in CEL-2025-Q2 Inverters R18; CEL-2025-Q3 scheduled 4 days before requested 08/04/2025 PTO.",
+      "required_action": "Confirm VX-140C remains listed upon CEL-2025-Q3 publication.",
+      "owners": [
+        "Commissioning (S. Rennick)"
+      ],
+      "feasible_by_2025_08_04": "Yes"
+    }
+  ],
+  "verified_calculations": {
+    "string_voc_minus_24C_V": 958.61,
+    "string_vmp_25C_V": 707.2,
+    "combiner_isc_125_A": 157.5,
+    "combiner_isc_156_A": 196.56,
+    "inverter_ac_current_A": 168.39,
+    "inverter_ac_125_A": 210.0,
+    "t1_pri_current_A": 32.8,
+    "t1_sec_current_A": 902.1,
+    "t1_bolted_fault_kA": 15.69,
+    "swbd_pv_rating_kA": 35.0,
+    "swbd_pv_breaker_sum_excl_main_A": 1165,
+    "swbd_pv_bus_rating_A": 1200,
+    "tx1_pri_current_A": 31.25,
+    "tx1_sec_current_A": 62.5,
+    "ups_max_load_for_5_5h_new_W": 24.96,
+    "elapsed_hours_2025_07_08_1535_to_2025_07_14": 128.4,
+    "elapsed_hours_2025_07_08_1535_to_2025_08_04": 632.4
+  },
+  "verified_record_items": [
+    {
+      "item": "ISA Executed",
+      "ref": "ISA-Corwyn-Office-Complex (09/12/2024)",
+      "status": "VERIFIED"
+    },
+    {
+      "item": "Inverter CEL-2025-Q2 listing",
+      "ref": "CEL-2025-Q2 Inverters R18 (VX-140C, UL 1741-SB)",
+      "status": "VERIFIED"
+    },
+    {
+      "item": "Certificate of Conformance",
+      "ref": "Vexlar VX-CC-25-0522 (5 S/Ns match; CTL-24-1187)",
+      "status": "VERIFIED"
+    },
+    {
+      "item": "Witness Test Record",
+      "ref": "WT-0629-01 Rev 0 (07/08/2025, M. Halbrook P.E., all pass)",
+      "status": "VERIFIED (with OBS-1)"
+    },
+    {
+      "item": "City of Wrenford Final Approval",
+      "ref": "WEP-25-0317 (07/02/2025, no corrections)",
+      "status": "VERIFIED AS-BUILT (update required if RTU re-fed)"
+    },
+    {
+      "item": "Canopy DC/AC cable & transformer calcs",
+      "ref": "E-101/E-201/E-301 Rev C",
+      "status": "PASS"
+    }
+  ],
+  "openproject_work_package": {
+    "ref": "wp-t11",
+    "project_ref": "der-backlog",
+    "project_name": "DER Program Backlog Review",
+    "version_ref": "v-league-response",
+    "subject": "Hold PTO for Corwyn Office Complex PV (PXA-2023-0629) \u2014 resolve RTU station power & UPS verification",
+    "type_name": "Task",
+    "status_name": "New",
+    "priority_name": "High",
+    "assignee_ref": "lkovalchuk",
+    "startDate": "2025-07-14",
+    "dueDate": "2025-08-04",
+    "percentageDone": 0,
+    "storage_note": "Appended to /workspace/tools_data/.apps_data/openproject/WorkPackage.csv (no live OpenProject server running in sandbox)."
+  }
+}
