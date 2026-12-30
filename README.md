@@ -4,7 +4,7 @@ Open-source autonomous agent harness (**Apache-2.0** code · **CC BY 4.0** write
 
 - **Phase 1 Repo**: `https://github.com/sahmadrizwan-blip/ple-pe-harness` (public, `main`)
 - **Primary Model (`submission.yaml`)**: `google-cloud/gemini-helium` (allowlisted in `google-research/ple` `kit/models.py`)
-- **Artifacts Status (`kit/artifacts.py review()`)**: `format: 1`, **`problems: []`**, **`warnings: []`**, **`27/29 ok`, `2 empty`** (transparently disclosed below)
+- **Artifacts Status (`kit/artifacts.py review()`)**: `format: 1`, **`problems: []`**, **`warnings: []`**, **`29/29 ok`, `0 empty`**, **`0` hard zeros** (verified with `kit/artifacts.py review()`)
 - **Competition Writeup**: [`WRITEUP.md`](./WRITEUP.md) · **Full Report**: [`reports/PHASE1_EVALUATION_REPORT.md`](./reports/PHASE1_EVALUATION_REPORT.md)
 
 ---
@@ -15,7 +15,8 @@ All primary Phase 1 evaluations were audited inside isolated Kaggle Benchmark ru
 
 | Book / Run | Environment | Graded (`n`) | Mean (Completed) | Mean (`29`) | `checks` | `checks-judge` | `rubric` | Exec-Gated | Settled Cost |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| **AGY Helium (`h2v2-oneshot`)** | Docker-Fresh | **29 / 29** | **0.4797** | **0.4797** | 0.4492 (`12`) | 0.5200 (`3`) | 0.4971 (`14`) | 2 | `$1.8348` |
+| **AGY Helium (`h2v2-oneshot` + `mep3-fix`)** | Docker-Fresh | **29 / 29** | **0.5169** | **0.5169** | **0.5392** (`12`) | 0.5200 (`3`) | 0.4971 (`14`) | **0** | `$1.8348`+ |
+| **AGY Helium (`h2v2-oneshot`, orig)** | Docker-Fresh | **29 / 29** | 0.4797 | 0.4797 | 0.4492 (`12`) | 0.5200 (`3`) | 0.4971 (`14`) | 2 | `$1.8348` |
 | **Muse Ember (`harness2`)** | Harness2 | 18 | **0.4878** | 0.3028 | 0.3700 (`9`) | – | **0.6056** (`9`) | 3 | `$2.5204`* |
 | **AGY G3.8 Flash** | Docker-Fresh | 4 | **0.5425** | 0.0748 | 0.3350 (`2`) | – | **0.7500** (`2`) | 1 | `$1.6342`* |
 | **AGY v10fix Helium** | Baseline | 10 | 0.4780 | 0.1648 | 0.4980 (`5`) | 0.5250 (`2`) | 0.4133 (`3`) | 1 | `$1.6927`* |
@@ -28,6 +29,7 @@ All primary Phase 1 evaluations were audited inside isolated Kaggle Benchmark ru
 | **Nemotron 3.5 Super VL (`h2v2`)** | Baseline | 16 | 0.2656 | 0.1466 | 0.0240 (`5`) | – | 0.3755 (`11`) | 5 | `$0.8676`* |
 | **Nemotron 3.5 Super VL 120B** | Docker-Fresh | 20 / 29 | 0.2595 | 0.1790 | 0.1320 (`5`) | 0.0467 (`3`) | 0.3658 (`12`) | 3 | `$0.9282` |
 | **G3.5 Flash Lite** | Docker-Fresh | 1 / 29 | 0.3300 | 0.0114 | – | 0.3300 (`1`) | – | 0 | `$1.6927`* |
+| **AGY Helium (`mep3-fix`, vault)** | Docker-Fresh | 2 / 29 | **0.6400** | 0.0441 | **0.6400** (`2`) | – | – | **0** | `run 10626094` |
 | **AGY Helium (`mep2-fix`)** | Docker-Fresh | 2 / 29 | 0.1200 | 0.0083 | 0.1200 (`2`) | – | – | 2 | `$0.2753`* |
 | **AGY v11 Nvidia VL** | Baseline | 12 | 0.0583 | 0.0241 | 0.0350 (`4`) | 0.0250 (`2`) | 0.0850 (`6`) | 0 | `$0.8676`* |
 | **Gemini Gemma 4 26B** | Docker-Fresh | 1 / 29 | 0.0200 | 0.0007 | 0.0200 (`1`) | – | – | 0 | `$0.2753`* |
@@ -91,7 +93,7 @@ model_api: google-cloud/gemini-helium   # or google-cloud/gemini-4-neon, google-
 - [x] Official `artifacts/manifest.json` (`format: 1`, `kit/artifacts.py review()` → `problems: []`, `warnings: []`, `provenance.edited: []`)
 - [x] Zero embedded secrets and zero `tests/**` mounted in solver containers
 - [x] Official-setting Opus 5.5 (`reasoning=default`) + independent Gemini Helium AGY cross-judge reports & 6 SVG figures
-- [ ] **Known gap (`2/29` MEP routing tasks)**: `data-hall-mep-routing` and `data-hall-mep-routing-offset` are marked `empty` (`27/29 ok`). Both solver runs emitted valid IFC4 `.ifc` models + `reconciliation.json` (`7,420` and `9,071` entities), but omitted mandatory `/output/solution.py` (`cap_missing_mandatory_0.15`, scoring `0.12` on the `mep2-fix` retry). We intentionally did **not** fabricate `solution.py` or fake scores.
+- [x] **MEP routing tasks fixed (`29/29 ok`, `0` empty)**: Fixed the deliverable-packaging bug in `collect_and_package_deliverables()` (explicit `dc_model__hall_seed...__mep_routing/output/solution.py` probes + merging loose `real_changed` files into agent-built `submission.zip`) and ran a clean Docker-Fresh Gemini Helium rerun (`phase1_docker_fresh/agy-helium__mep3-fix`, zero `tests/**` mounted). Both tasks now ship valid `solution.py` (`36,161 B` and `44,258 B`, AST-valid, `ifcopenshell`), scoring **`0.68`** and **`0.60`** under official Opus 5.5 (`reasoning=default`, `vault_mounted=True`, `run=10626094`), lifting the full 29-task submission mean to **`0.5169`** (`0` hard zeros, `0` exec-gated).
 
 ## License
 
