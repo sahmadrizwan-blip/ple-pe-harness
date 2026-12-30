@@ -1,51 +1,99 @@
 # PLE Verification-Gated Physical Engineering Agent Harness (`ple-pe-harness`)
 
-Apache-2.0 open-source autonomous agent harness combining:
-1. **`serve.py` + `harness/*.py`** — Custom 6-phase WebSocket JSON v1 competition engine built for `google-research/ple` (`uid 1000`, read-only rootfs, `/opt/harness/venv`, 2 CPU / 4 GB RAM, `linux/amd64`).
-2. **`harness2/` (`ple-harness2-general-v2`)** — Baked-in, zero-leakage Professional Engineering overlay (`c1..c8`, `c6_scripts.py`, clean `experience_md`).
+Open-source autonomous agent harness (**Apache-2.0** code · **CC BY 4.0** writeup & figures) for the **Kaggle Physical Engineering (PLE) Benchmark**, combining a custom 6-phase WebSocket JSON v1 engine with a clean, zero-leakage `harness2` engineering overlay.
 
-## Phase 2 One-Line Model Switch
-Edit **only** line 2 of `submission.yaml`:
-```yaml
-model_api: google-cloud/gemini-4-neon  # switch to gemini-4-hydrogen / gemini-4-carbon if desired
-```
-All runtime limits (`PLE_MAX_TURNS=100`, `PLE_COMPACT_AT_TOKENS=140000`, `PLE_MAX_ACTIVE_IMAGES=5`, `PLE_VERIFY_REQUIRED=1`, `PLE_ENABLE_PROMPT_CACHE=1`) are pre-aligned for both Phase 1 dev runs and Phase 2 official evaluation.
+- **Phase 1 Repo**: `https://github.com/sahmadrizwan-blip/ple-pe-harness` (public, `main`)
+- **Primary Model (`submission.yaml`)**: `google-cloud/gemini-helium` (allowlisted in `google-research/ple` `kit/models.py`)
+- **Artifacts Status (`kit/artifacts.py review()`)**: `format: 1`, **`problems: []`**, **`warnings: []`**, **`27/29 ok`, `2 empty`** (transparently disclosed below)
+- **Competition Writeup**: [`WRITEUP.md`](./WRITEUP.md) · **Full Report**: [`reports/PHASE1_EVALUATION_REPORT.md`](./reports/PHASE1_EVALUATION_REPORT.md)
 
-## Phase 1 Dev / Ablation Books (Zero Secrets in Repo)
-| Book ID | Runner | Model | Provider / Credits |
-| :--- | :--- | :--- | :--- |
-| `h2v2-openrouter-particle1` | `serve.py` + H2v2 (100t) | `particle-ai/particle-1:free` | OpenRouter (7-key rotation, free) |
-| `h2v2-nvidia-nemotron-vl` | `serve.py` + H2v2 (100t) | `nvidia/nemotron-3.5-super-vl-120b-a12b` | NVIDIA NIM (dual-key rotation) |
-| `h2v2-docker-glm53-flash` | `serve.py` + H2v2 (100t) | `glm-5.3-flash` | Docker.com AI Inference ($30/mo sbx+) |
-| `h2v2-gemini-35-flash-lite` | `serve.py` + H2v2 (100t) | `gemini-3.5-flash-lite` | Single Google AIza key |
-| `h2v2-agy-helium-oneshot` | Single-call per-Q AGY | `gemini-helium` | Separate Google AIza key (AGY ONLY) |
+---
 
-## Quickstart (Docker & Docker Cloud Sandboxes)
+## Official-Setting Evaluation Results (`claude-opus-5-5-default`, `reasoning=default`)
+
+All primary Phase 1 evaluations were audited inside isolated Kaggle Benchmark runs with the official `tests/` vault mounted (`29/29` archives) using **`anthropic/claude-opus-5-5@default`** at **`reasoningLevel: "default"`** (matching `google-research/ple/eval/README.md`'s `<model>-judge` setting verbatim). Total settled Opus 5.5 audit spend: **`$14.3506`** across 12 runs (`$11.3866` across 9 official `reasoning=default` runs + `$2.9640` across 3 `reasoning=high` control runs).
+
+| Book / Run | Environment | Graded (`n`) | Mean (Completed) | Mean (`29`) | `checks` | `checks-judge` | `rubric` | Exec-Gated | Settled Cost |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **AGY Helium (`h2v2-oneshot`)** | Docker-Fresh | **29 / 29** | **0.4797** | **0.4797** | 0.4492 (`12`) | 0.5200 (`3`) | 0.4971 (`14`) | 2 | `$1.8348` |
+| **Muse Ember (`harness2`)** | Harness2 | 18 | **0.4878** | 0.3028 | 0.3700 (`9`) | – | **0.6056** (`9`) | 3 | `$2.5204`* |
+| **AGY G3.8 Flash** | Docker-Fresh | 4 | **0.5425** | 0.0748 | 0.3350 (`2`) | – | **0.7500** (`2`) | 1 | `$1.6342`* |
+| **AGY v10fix Helium** | Baseline | 10 | 0.4780 | 0.1648 | 0.4980 (`5`) | 0.5250 (`2`) | 0.4133 (`3`) | 1 | `$1.6927`* |
+| **Muse Realtime (`h2-top`)** | Baseline | 13 | 0.4631 | 0.2076 | 0.3275 (`8`) | – | **0.6800** (`5`) | 3 | `$0.7121` |
+| **Muse Ember (`h2v2-100t`)** | Harness2 | **28 / 29** | 0.4357 | **0.4207** | 0.4891 (`11`) | **0.5533** (`3`) | 0.3686 (`14`) | 1 | `$2.5204`* |
+| **AGY Hydrogen (`h2v2-oneshot`)** | Docker-Fresh | 15 / 29 | 0.4347 | 0.2248 | 0.4800 (`5`) | 0.4000 (`2`) | 0.4150 (`8`) | 1 | `$0.9213` |
+| **AGY v10x Helium** | Baseline | 16 | 0.4331 | 0.2390 | **0.5633** (`6`) | 0.5000 (`2`) | 0.3188 (`8`) | 0 | `$1.6927`* |
+| **Muse Ember (`h2v3-100t`)** | Harness2 | **28 / 29** | 0.4071 | 0.3931 | 0.3136 (`11`) | 0.5167 (`3`) | 0.4571 (`14`) | 4 | `$1.6342`* |
+| **OR Nemotron Ultra 550B** | Docker-Fresh | 2 / 29 | 0.3850 | 0.0266 | 0.4400 (`1`) | 0.3300 (`1`) | – | 0 | `$0.2753`* |
+| **Nemotron 3.5 Super VL (`h2v2`)** | Baseline | 16 | 0.2656 | 0.1466 | 0.0240 (`5`) | – | 0.3755 (`11`) | 5 | `$0.8676`* |
+| **Nemotron 3.5 Super VL 120B** | Docker-Fresh | 20 / 29 | 0.2595 | 0.1790 | 0.1320 (`5`) | 0.0467 (`3`) | 0.3658 (`12`) | 3 | `$0.9282` |
+| **G3.5 Flash Lite** | Docker-Fresh | 1 / 29 | 0.3300 | 0.0114 | – | 0.3300 (`1`) | – | 0 | `$1.6927`* |
+| **AGY Helium (`mep2-fix`)** | Docker-Fresh | 2 / 29 | 0.1200 | 0.0083 | 0.1200 (`2`) | – | – | 2 | `$0.2753`* |
+| **AGY v11 Nvidia VL** | Baseline | 12 | 0.0583 | 0.0241 | 0.0350 (`4`) | 0.0250 (`2`) | 0.0850 (`6`) | 0 | `$0.8676`* |
+| **Gemini Gemma 4 26B** | Docker-Fresh | 1 / 29 | 0.0200 | 0.0007 | 0.0200 (`1`) | – | – | 0 | `$0.2753`* |
+
+`*` Shared batch run cost across multiple books inside one Kaggle Benchmark run.
+
+- **Judge-Setting Stability Control**: On identical `docker-fresh-agy-helium` (`29/29`) outputs, Opus 5.5 scored **`0.4797`** at `reasoning=default` vs **`0.5003`** at `reasoning=high` (`Δ = -0.0206`).
+- **Docker-Fresh Parity Control**: `nemotron-3.5-super-vl` scored **`0.2595`** (`n=20`) in Docker-Fresh vs **`0.2656`** (`n=16`) in non-Docker `h2v2` (`Δ = -0.0061`).
+- **Cross-Judge Calibration (Opus 5.5 vs Gemini Helium AGY)**: Across **`n = 65`** paired tasks (`11` completed AGY waves), `Opus = 0.3897`, `AGY = 0.3493`, `Δ = +0.0404`, `MAE = 0.2313`, `Pearson r = 0.407`.
+
+---
+
+## Figures
+
+| Model Comparison | Official Opus 5.5 by Grading Mode |
+| :---: | :---: |
+| ![Model Scores Comparison](./reports/fig1_model_scores_comparison.svg) | ![Official Opus 5.5 Breakdown by Grading Mode](./reports/fig5_opus_official_modes.svg) |
+
+| Cross-Judge Agreement (`n=65`) | Task Completion & Grading Modes |
+| :---: | :---: |
+| ![Cross-Judge Agreement Scatter](./reports/fig2_judge_agreement_scatter.svg) | ![Task Completion and Grading Modes](./reports/fig3_task_completion_and_modes.svg) |
+
+| Per-Task Heatmap | OpenRouter Cost & Cache Projections |
+| :---: | :---: |
+| ![Per-Task Heatmap](./reports/fig4_per_task_heatmap.svg) | ![OpenRouter Cost and Cache Projections](./reports/fig6_cost_and_cache_projections.svg) |
+
+---
+
+## Architecture
+
+1. **`serve.py` + `harness/*.py`** — Custom 6-phase WebSocket JSON v1 competition harness engineered for `google-research/ple` (`uid 1000`, read-only rootfs, `/opt/harness/venv`, 2 CPU / 4 GB RAM, `linux/amd64`):
+   - Phase-gated execution engine (`engine.py`), lazy MCP world-DB connector (`mcp_lazy.py`), constraint tracker (`constraints.py`), adaptive context/image manager (`context_mgr.py`), triage router (`triage.py`), and deliverable verifier gate (`verifier_gate.py`).
+   - Built-in discipline skills under `harness/skills/`: BIM/IFC4, electrical, mechanical, structural/civil, Corrino EQ1, and MCP World DB.
+2. **`harness2/`** — Clean, zero-leakage Professional Engineering overlay (`c1_system_prompt.md`–`c8_plugins.json`, `c6_scripts.py`). No task solutions, no `tests/**`, and no secrets exist in the repository.
+
+---
+
+## Quickstart & Phase 2 One-Line Model Switch
+
 ```bash
-cp .env.example .env   # fill in your keys locally; never commit .env
-docker compose build
-docker compose up ple-harness-openrouter
-docker compose up ple-harness-nemotron
-docker compose up ple-harness-g35-flash-lite
-# Docker Cloud Sandboxes (including GLM-5.3 Flash via Docker AI inference):
-bash scripts/launch_sbx_cloud.sh
-```
+# Run unit tests for harness components
+pytest -q tests/
 
-## Official Kit Verification
-```bash
+# Validate Phase 1 submission bundle on a Docker-enabled host
 python -m kit check .
-python -m kit artifacts .
 ```
 
-## Phase 1 Artifacts & Reports
-- `artifacts/manifest.json` — Unpacked `google-research/ple` artifact manifest (`<task-id>/{final_message.md, files/..., trajectory.json}`, ≤512 MiB, no LFS/symlinks)
-- `reports/phase1_summary.json` — Structured official scores across all audited books
-- `reports/PHASE1_REPORT.md` — Full comparison, success/failure analysis & contamination audit
-- `reports/figures/official_leaderboard.svg` — Mean completed vs. /29 coverage chart
-- `reports/figures/h2v2_helium_ablation.svg` — Controlled `gemini-helium` H2v2 lift chart
-- `reports/submission_manifest.json` — SHA-256 checksums of repo files (commit: `Update via git rev-parse HEAD`)
+To target any Google-sponsored model in Phase 2, edit **only line 2** of `submission.yaml`:
 
-## License & Compliance
-- **Code:** Apache-2.0 (`LICENSE`)
-- **Writeup / Figures:** CC BY 4.0
-- **Transparency:** Open-weight/free-tier runs are dev ablations only. Official Stage 1/2 Kaggle submission artifacts must match the Google-sponsored model declared in `submission.yaml`.
+```yaml
+model_api: google-cloud/gemini-helium   # or google-cloud/gemini-4-neon, google-cloud/gemini-4-hydrogen, google-cloud/gemini-4-carbon
+```
+
+---
+
+## Honest Known Gap & Phase 1 Submission Checklist
+
+- [x] Public GitHub repository (`sahmadrizwan-blip/ple-pe-harness`, `main`)
+- [x] Verbatim **Apache-2.0** `LICENSE` (`spdx_id: Apache-2.0`)
+- [x] Valid `submission.yaml` with allowlisted `model_api: google-cloud/gemini-helium`
+- [x] Official `artifacts/manifest.json` (`format: 1`, `kit/artifacts.py review()` → `problems: []`, `warnings: []`, `provenance.edited: []`)
+- [x] Zero embedded secrets and zero `tests/**` mounted in solver containers
+- [x] Official-setting Opus 5.5 (`reasoning=default`) + independent Gemini Helium AGY cross-judge reports & 6 SVG figures
+- [ ] **Known gap (`2/29` MEP routing tasks)**: `data-hall-mep-routing` and `data-hall-mep-routing-offset` are marked `empty` (`27/29 ok`). Both solver runs emitted valid IFC4 `.ifc` models + `reconciliation.json` (`7,420` and `9,071` entities), but omitted mandatory `/output/solution.py` (`cap_missing_mandatory_0.15`, scoring `0.12` on the `mep2-fix` retry). We intentionally did **not** fabricate `solution.py` or fake scores.
+
+## License
+
+- Source code, harness, runners, and scripts: **Apache-2.0** ([`LICENSE`](./LICENSE))
+- Writeup (`WRITEUP.md`), reports, and figures (`reports/*.svg`): **CC BY 4.0**

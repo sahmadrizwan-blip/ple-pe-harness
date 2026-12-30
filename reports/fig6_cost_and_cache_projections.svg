@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 440" width="1040" height="440" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="36" y="34" font-size="19" font-weight="700" fill="#0f172a">Full 29-Task OpenRouter Cost Profile (Measured &amp; Projected, USD)</text>
+<text x="36" y="55" font-size="12" fill="#475569">Prompt-cached token range across 29 PLE dev tasks · Basis: Low (5.64M uc / 102.56M cr / 1.62M out) → High (7.51M uc / 234.18M cr / 2.42M out)</text>
+<rect x="36" y="68" width="12" height="10" rx="2" fill="#cbd5e1"/>
+<text x="53" y="77" font-size="11" fill="#475569">Low-profile floor (29/29)</text>
+<rect x="205" y="68" width="12" height="10" rx="2" fill="#2563eb"/>
+<text x="222" y="77" font-size="11" fill="#475569">Low → High cost range (95–97% prompt cache hit)</text>
+<line x1="225.0" y1="92" x2="225.0" y2="372" stroke="#94a3b8" stroke-width="1"/>
+<text x="225.0" y="391" text-anchor="middle" font-size="11" fill="#64748b">$0</text>
+<line x1="283.3" y1="92" x2="283.3" y2="372" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,4"/>
+<text x="283.3" y="391" text-anchor="middle" font-size="11" fill="#64748b">$2</text>
+<line x1="341.7" y1="92" x2="341.7" y2="372" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,4"/>
+<text x="341.7" y="391" text-anchor="middle" font-size="11" fill="#64748b">$4</text>
+<line x1="400.0" y1="92" x2="400.0" y2="372" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,4"/>
+<text x="400.0" y="391" text-anchor="middle" font-size="11" fill="#64748b">$6</text>
+<line x1="458.3" y1="92" x2="458.3" y2="372" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,4"/>
+<text x="458.3" y="391" text-anchor="middle" font-size="11" fill="#64748b">$8</text>
+<line x1="575.0" y1="92" x2="575.0" y2="372" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,4"/>
+<text x="575.0" y="391" text-anchor="middle" font-size="11" fill="#64748b">$12</text>
+<line x1="691.7" y1="92" x2="691.7" y2="372" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,4"/>
+<text x="691.7" y="391" text-anchor="middle" font-size="11" fill="#64748b">$16</text>
+<line x1="808.3" y1="92" x2="808.3" y2="372" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,4"/>
+<text x="808.3" y="391" text-anchor="middle" font-size="11" fill="#64748b">$20</text>
+<line x1="925.0" y1="92" x2="925.0" y2="372" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,4"/>
+<text x="925.0" y="391" text-anchor="middle" font-size="11" fill="#64748b">$24</text>
+<text x="211" y="116.0" text-anchor="end" font-size="11.8" font-weight="600" fill="#0f172a">Qwen 4 35B A3B (:tee)</text>
+<rect x="225.0" y="101.0" width="17.5" height="22" rx="3" fill="#e2e8f0"/>
+<rect x="242.5" y="101.0" width="11.1" height="22" rx="3" fill="#0d9488"/>
+<text x="261.6" y="116.0" font-size="11" font-weight="600" fill="#1e293b">$0.60–$0.98 <tspan font-weight="400" fill="#64748b">(Projected)</tspan></text>
+<text x="211" y="156.0" text-anchor="end" font-size="11.8" font-weight="600" fill="#0f172a">Qwen 4 35B A3B (:batch)</text>
+<rect x="225.0" y="141.0" width="19.5" height="22" rx="3" fill="#e2e8f0"/>
+<rect x="244.5" y="141.0" width="13.4" height="22" rx="3" fill="#0891b2"/>
+<text x="266.0" y="156.0" font-size="11" font-weight="600" fill="#1e293b">$0.67–$1.13 <tspan font-weight="400" fill="#64748b">(Projected)</tspan></text>
+<text x="211" y="196.0" text-anchor="end" font-size="11.8" font-weight="600" fill="#0f172a">Muse Ember 1.1 (std)</text>
+<rect x="225.0" y="181.0" width="34.1" height="22" rx="3" fill="#e2e8f0"/>
+<rect x="259.1" y="181.0" width="19.5" height="22" rx="3" fill="#2563eb"/>
+<text x="286.7" y="196.0" font-size="11" font-weight="600" fill="#1e293b">$1.17–$1.84 <tspan font-weight="400" fill="#64748b">(Measured 29/29)</tspan></text>
+<text x="211" y="236.0" text-anchor="end" font-size="11.8" font-weight="600" fill="#0f172a">Qwen 4 35B A3B (std)</text>
+<rect x="225.0" y="221.0" width="35.9" height="22" rx="3" fill="#e2e8f0"/>
+<rect x="260.9" y="221.0" width="23.3" height="22" rx="3" fill="#4f46e5"/>
+<text x="292.2" y="236.0" font-size="11" font-weight="600" fill="#1e293b">$1.23–$2.03 <tspan font-weight="400" fill="#64748b">(Projected)</tspan></text>
+<text x="211" y="276.0" text-anchor="end" font-size="11.8" font-weight="600" fill="#0f172a">GLM 5.3 Flash (:batch)</text>
+<rect x="225.0" y="261.0" width="33.8" height="22" rx="3" fill="#e2e8f0"/>
+<rect x="258.8" y="261.0" width="37.6" height="22" rx="3" fill="#7c3aed"/>
+<text x="304.5" y="276.0" font-size="11" font-weight="600" fill="#1e293b">$1.16–$2.45 <tspan font-weight="400" fill="#64748b">(Projected)</tspan></text>
+<text x="211" y="316.0" text-anchor="end" font-size="11.8" font-weight="600" fill="#0f172a">GLM 5.3 Flash (std)</text>
+<rect x="225.0" y="301.0" width="69.1" height="22" rx="3" fill="#e2e8f0"/>
+<rect x="294.1" y="301.0" width="67.4" height="22" rx="3" fill="#d97706"/>
+<text x="369.5" y="316.0" font-size="11" font-weight="600" fill="#1e293b">$2.37–$4.68 <tspan font-weight="400" fill="#64748b">(Projected)</tspan></text>
+<text x="211" y="356.0" text-anchor="end" font-size="11.8" font-weight="600" fill="#0f172a">GLM 5.3 Main (std)</text>
+<rect x="225.0" y="341.0" width="315.0" height="22" rx="3" fill="#e2e8f0"/>
+<rect x="540.0" y="341.0" width="334.3" height="22" rx="3" fill="#dc2626"/>
+<text x="882.3" y="356.0" font-size="11" font-weight="600" fill="#1e293b">$10.80–$22.26 <tspan font-weight="400" fill="#64748b">(Projected)</tspan></text>
+<rect x="650" y="218" width="350" height="72" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="666" y="239" font-size="11.5" font-weight="700" fill="#0f172a">Why Prompt Caching Dominates Cost</text>
+<text x="666" y="257" font-size="10.8" fill="#475569">• Measured 29/29 Mid profile: 103.2M cached vs 5.7M uncached (94.8% hit).</text>
+<text x="666" y="274" font-size="10.8" fill="#475569">• High profile: 234.2M cached vs 7.5M uncached (96.9% hit).</text>
+<text x="36" y="422" font-size="10.5" fill="#64748b">Note: Muse Ember 1.1 values measured directly from completed 29/29 harness2 runs. Qwen 4 35B A3B &amp; GLM 5.3 pricing projected from live OpenRouter rate tables onto identical measured token envelopes.</text>
+</svg>
