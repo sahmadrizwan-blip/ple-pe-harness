@@ -4,41 +4,39 @@ Open-source autonomous agent harness (**Apache-2.0** code · **CC BY 4.0** write
 
 - **Phase 1 Repo**: `https://github.com/sahmadrizwan-blip/ple-pe-harness` (public, `main`)
 - **Primary Model (`submission.yaml`)**: `google-cloud/gemini-helium` (allowlisted in `google-research/ple` `kit/models.py`)
-- **Artifacts Status (`kit/artifacts.py review()`)**: `format: 1`, **`problems: []`**, **`warnings: []`**, **`29/29 ok`, `0 empty`**, **`0` hard zeros** (verified with `kit/artifacts.py review()`)
+- **Artifacts Status (`kit/artifacts.py review()`)**: `format: 1`, **`problems: []`**, **`warnings: []`**, **`29/29 ok`, `0 empty`**, **`0` hard zeros**
 - **Competition Writeup**: [`WRITEUP.md`](./WRITEUP.md) · **Full Report**: [`reports/PHASE1_EVALUATION_REPORT.md`](./reports/PHASE1_EVALUATION_REPORT.md)
 
 ---
 
-## Official-Setting Evaluation Results (`claude-opus-5-5-default`, `reasoning=default`)
+## Dual-Judge Evaluation Summary (Official Opus 5.5 + Independent AGY-Helium Executable Judge)
 
-All primary Phase 1 evaluations were audited inside isolated Kaggle Benchmark runs with the official `tests/` vault mounted (`29/29` archives) using **`anthropic/claude-opus-5-5@default`** at **`reasoningLevel: "default"`** (matching `google-research/ple/eval/README.md`'s `<model>-judge` setting verbatim). Total settled Opus 5.5 audit spend: **`$14.3506`** across 12 runs (`$11.3866` across 9 official `reasoning=default` runs + `$2.9640` across 3 `reasoning=high` control runs).
+Primary evaluations were audited inside isolated Kaggle Benchmark runs with the official `tests/` vault mounted (`29/29` archives) using **`anthropic/claude-opus-5-5@default`** at **`reasoningLevel: "default"`** (matching `google-research/ple/eval/README.md`'s `<model>-judge` setting verbatim), alongside an independent **AGY-Helium Executable Judge** (`14` completed waves) that unpacks deliverables and executes real `tests/*.py` scripts in-sandbox under `S = 0.4·p + 0.6·[h=1]·O′`.
 
-| Book / Run | Environment | Graded (`n`) | Mean (Completed) | Mean (`29`) | `checks` | `checks-judge` | `rubric` | Exec-Gated | Settled Cost |
-| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| **AGY Helium (`h2v2-oneshot` + `mep3-fix`)** | Docker-Fresh | **29 / 29** | **0.5169** | **0.5169** | **0.5392** (`12`) | 0.5200 (`3`) | 0.4971 (`14`) | **0** | `$1.8348`+ |
-| **AGY Helium (`h2v2-oneshot`, orig)** | Docker-Fresh | **29 / 29** | 0.4797 | 0.4797 | 0.4492 (`12`) | 0.5200 (`3`) | 0.4971 (`14`) | 2 | `$1.8348` |
-| **Muse Ember (`harness2`)** | Harness2 | 18 | **0.4878** | 0.3028 | 0.3700 (`9`) | – | **0.6056** (`9`) | 3 | `$2.5204`* |
-| **AGY G3.8 Flash** | Docker-Fresh | 4 | **0.5425** | 0.0748 | 0.3350 (`2`) | – | **0.7500** (`2`) | 1 | `$1.6342`* |
-| **AGY v10fix Helium** | Baseline | 10 | 0.4780 | 0.1648 | 0.4980 (`5`) | 0.5250 (`2`) | 0.4133 (`3`) | 1 | `$1.6927`* |
-| **Muse Realtime (`h2-top`)** | Baseline | 13 | 0.4631 | 0.2076 | 0.3275 (`8`) | – | **0.6800** (`5`) | 3 | `$0.7121` |
-| **Muse Ember (`h2v2-100t`)** | Harness2 | **28 / 29** | 0.4357 | **0.4207** | 0.4891 (`11`) | **0.5533** (`3`) | 0.3686 (`14`) | 1 | `$2.5204`* |
-| **AGY Hydrogen (`h2v2-oneshot`)** | Docker-Fresh | 15 / 29 | 0.4347 | 0.2248 | 0.4800 (`5`) | 0.4000 (`2`) | 0.4150 (`8`) | 1 | `$0.9213` |
-| **AGY v10x Helium** | Baseline | 16 | 0.4331 | 0.2390 | **0.5633** (`6`) | 0.5000 (`2`) | 0.3188 (`8`) | 0 | `$1.6927`* |
-| **Muse Ember (`h2v3-100t`)** | Harness2 | **28 / 29** | 0.4071 | 0.3931 | 0.3136 (`11`) | 0.5167 (`3`) | 0.4571 (`14`) | 4 | `$1.6342`* |
-| **OR Nemotron Ultra 550B** | Docker-Fresh | 2 / 29 | 0.3850 | 0.0266 | 0.4400 (`1`) | 0.3300 (`1`) | – | 0 | `$0.2753`* |
-| **Nemotron 3.5 Super VL (`h2v2`)** | Baseline | 16 | 0.2656 | 0.1466 | 0.0240 (`5`) | – | 0.3755 (`11`) | 5 | `$0.8676`* |
-| **Nemotron 3.5 Super VL 120B** | Docker-Fresh | 20 / 29 | 0.2595 | 0.1790 | 0.1320 (`5`) | 0.0467 (`3`) | 0.3658 (`12`) | 3 | `$0.9282` |
-| **G3.5 Flash Lite** | Docker-Fresh | 1 / 29 | 0.3300 | 0.0114 | – | 0.3300 (`1`) | – | 0 | `$1.6927`* |
-| **AGY Helium (`mep3-fix`, vault)** | Docker-Fresh | 2 / 29 | **0.6400** | 0.0441 | **0.6400** (`2`) | – | – | **0** | `run 10626094` |
-| **AGY Helium (`mep2-fix`)** | Docker-Fresh | 2 / 29 | 0.1200 | 0.0083 | 0.1200 (`2`) | – | – | 2 | `$0.2753`* |
-| **AGY v11 Nvidia VL** | Baseline | 12 | 0.0583 | 0.0241 | 0.0350 (`4`) | 0.0250 (`2`) | 0.0850 (`6`) | 0 | `$0.8676`* |
-| **Gemini Gemma 4 26B** | Docker-Fresh | 1 / 29 | 0.0200 | 0.0007 | 0.0200 (`1`) | – | – | 0 | `$0.2753`* |
+### Primary Submission Book & Nemotron Cohort
 
-`*` Shared batch run cost across multiple books inside one Kaggle Benchmark run.
+| Book / Run | Verified OK | Opus 5.5 `default` (Graded) | **Opus 5.5 (`/29`)** | `checks` / `checks-j` / `rubric` | AGY-Helium Judge (Graded) | AGY HC Pass | Status |
+| :--- | ---: | ---: | ---: | :--- | ---: | ---: | :--- |
+| **AGY Helium (`h2v2-oneshot` + `mep3-fix`)** | **29 / 29** | **0.5169** (`29`) | **0.5169** | **0.5392** / 0.5200 / 0.4971 | **0.4384** (`29`, orig)* | 11 / 29 | **Submitted (`0` zeros)** |
+| **AGY Helium (`h2v2-oneshot`, orig)** | 29 / 29 | 0.4797 (`29`) | 0.4797 | 0.4492 / 0.5200 / 0.4971 | 0.4384 (`29`) | 11 / 29 | Pre-MEP3 baseline |
+| **Nemotron 3.5 Super VL 120B (`h2v2`)** | 23 / 29 | 0.2595 (`20`) | 0.1790 | 0.1320 / 0.0467 / 0.3658 | 0.1366 (`22`) | 1 / 22 | 6 pending tasks running |
+
+*Incremental AGY-Helium wave (`df_w15_mep3_fix`) is running to score the 2 `mep3-fix` upgrades (`0.68` and `0.60` on official Opus 5.5 `default`).
+
+### Other Models Run on the Same Docker-Fresh Cohort (Concise Summary)
+
+| Model (Docker-Fresh `h2v2` Cohort) | Verified OK | Opus 5.5 `default` | AGY-Helium Executable Judge | AGY HC Pass |
+| :--- | ---: | ---: | ---: | ---: |
+| **AGY Hydrogen (`gemini-4-hydrogen`)** | 23 / 29 | 0.4347 (`n=15`, `0.2248`/29) | **0.4683** (`n=16`, `0.2584`/29) | 7 / 16 |
+| **OR Nemotron Ultra 550B** | 21 / 29 | 0.3850 (`n=2`, `0.0266`/29) | 0.1108 (`n=3`, `0.0115`/29) | 0 / 3 |
+| **AGY Gemini 3.8 Flash** | 6 / 29 | 0.5425 (`n=4`, `0.0748`/29) | 0.2545 (`n=4`, `0.0351`/29) | 0 / 4 |
+| **Flint v1.1** | 4 / 29 | 0.0875 (`n=4`, `high` ctrl) | 0.1427 (`n=4`, `0.0197`/29) | 0 / 4 |
+| **Gemini 3.5 Flash Lite** | 1 / 29 | 0.3300 (`n=1`, `0.0114`/29) | 0.0459 (`n=1`, `0.0016`/29) | 0 / 1 |
+| **Gemini Gemma 4 26B** | 14 / 29 | 0.0200 (`n=1`, `0.0007`/29) | 0.0000 (`n=1`) | 0 / 1 |
 
 - **Judge-Setting Stability Control**: On identical `docker-fresh-agy-helium` (`29/29`) outputs, Opus 5.5 scored **`0.4797`** at `reasoning=default` vs **`0.5003`** at `reasoning=high` (`Δ = -0.0206`).
 - **Docker-Fresh Parity Control**: `nemotron-3.5-super-vl` scored **`0.2595`** (`n=20`) in Docker-Fresh vs **`0.2656`** (`n=16`) in non-Docker `h2v2` (`Δ = -0.0061`).
-- **Cross-Judge Calibration (Opus 5.5 vs Gemini Helium AGY)**: Across **`n = 65`** paired tasks (`11` completed AGY waves), `Opus = 0.3897`, `AGY = 0.3493`, `Δ = +0.0404`, `MAE = 0.2313`, `Pearson r = 0.407`.
+- **Cross-Judge Calibration (Opus 5.5 vs AGY-Helium Executable Judge)**: Across **`n = 74`** paired tasks (`14` completed AGY waves), `Opus = 0.3689`, `AGY = 0.3223`, `Δ = +0.0466`, `MAE = 0.2256`, **`Pearson r = 0.450`**.
 
 ---
 
@@ -47,13 +45,9 @@ All primary Phase 1 evaluations were audited inside isolated Kaggle Benchmark ru
 | Model Comparison | Official Opus 5.5 by Grading Mode |
 | :---: | :---: |
 | ![Model Scores Comparison](./reports/fig1_model_scores_comparison.svg) | ![Official Opus 5.5 Breakdown by Grading Mode](./reports/fig5_opus_official_modes.svg) |
-
-| Cross-Judge Agreement (`n=65`) | Task Completion & Grading Modes |
-| :---: | :---: |
+| Cross-Judge Agreement (`n=74`) | Task Completion & Grading Modes |
 | ![Cross-Judge Agreement Scatter](./reports/fig2_judge_agreement_scatter.svg) | ![Task Completion and Grading Modes](./reports/fig3_task_completion_and_modes.svg) |
-
 | Per-Task Heatmap | OpenRouter Cost & Cache Projections |
-| :---: | :---: |
 | ![Per-Task Heatmap](./reports/fig4_per_task_heatmap.svg) | ![OpenRouter Cost and Cache Projections](./reports/fig6_cost_and_cache_projections.svg) |
 
 ---
@@ -85,15 +79,15 @@ model_api: google-cloud/gemini-helium   # or google-cloud/gemini-4-neon, google-
 
 ---
 
-## Honest Known Gap & Phase 1 Submission Checklist
+## Phase 1 Submission Checklist
 
 - [x] Public GitHub repository (`sahmadrizwan-blip/ple-pe-harness`, `main`)
 - [x] Verbatim **Apache-2.0** `LICENSE` (`spdx_id: Apache-2.0`)
 - [x] Valid `submission.yaml` with allowlisted `model_api: google-cloud/gemini-helium`
 - [x] Official `artifacts/manifest.json` (`format: 1`, `kit/artifacts.py review()` → `problems: []`, `warnings: []`, `provenance.edited: []`)
 - [x] Zero embedded secrets and zero `tests/**` mounted in solver containers
-- [x] Official-setting Opus 5.5 (`reasoning=default`) + independent Gemini Helium AGY cross-judge reports & 6 SVG figures
-- [x] **MEP routing tasks fixed (`29/29 ok`, `0` empty)**: Fixed the deliverable-packaging bug in `collect_and_package_deliverables()` (explicit `dc_model__hall_seed...__mep_routing/output/solution.py` probes + merging loose `real_changed` files into agent-built `submission.zip`) and ran a clean Docker-Fresh Gemini Helium rerun (`phase1_docker_fresh/agy-helium__mep3-fix`, zero `tests/**` mounted). Both tasks now ship valid `solution.py` (`36,161 B` and `44,258 B`, AST-valid, `ifcopenshell`), scoring **`0.68`** and **`0.60`** under official Opus 5.5 (`reasoning=default`, `vault_mounted=True`, `run=10626094`), lifting the full 29-task submission mean to **`0.5169`** (`0` hard zeros, `0` exec-gated).
+- [x] Official-setting Opus 5.5 (`reasoning=default`) + independent AGY-Helium executable cross-judge reports & 6 SVG figures
+- [x] **MEP routing tasks fixed (`29/29 ok`, `0` empty)**: Fixed the deliverable-packaging bug in `collect_and_package_deliverables()` and ran a clean Docker-Fresh Gemini Helium rerun (`phase1_docker_fresh/agy-helium__mep3-fix`, zero `tests/**`). Both tasks now ship valid `solution.py` (`36,161 B` and `44,258 B`, AST-valid, `ifcopenshell`), scoring **`0.68`** and **`0.60`** under official Opus 5.5 (`reasoning=default`, `vault_mounted=True`, `run=10626094`), lifting the full 29-task submission mean to **`0.5169`** (`0` hard zeros, `0` exec-gated).
 
 ## License
 
