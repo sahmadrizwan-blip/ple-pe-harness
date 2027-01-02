@@ -1,10 +1,10 @@
 {
   "schema_version": "ple_phase1_results_v1",
-  "generated_at": "2026-12-30T19:30:07.932Z",
+  "generated_at": "2027-01-02T04:48:36.088Z",
   "repo_url": "https://github.com/sahmadrizwan-blip/ple-pe-harness",
   "judge_meta": {
     "opusModel": "claude-opus-5-5-default (reasoning=default, official PLE judge setting)",
-    "opusCostUsd": 14.3506,
+    "opusCostUsd": 7.6357,
     "opusRuns": [
       "10474142",
       "10474157",
@@ -12,26 +12,22 @@
       "10625453",
       "10625454",
       "10625455",
-      "10625540",
-      "10625670",
       "10625450",
-      "10625461",
-      "10625542",
-      "10625674"
+      "10625461"
     ],
     "agyModel": "gemini-helium",
-    "agyFallbackNote": "Probed gemini-4-neon first via AGY /v1beta/interactions; Free Tier returned HTTP 429 (limit: 0), so fell back transparently to gemini-helium (HTTP 200)",
-    "agyWavesCompleted": 11
+    "agyFallbackNote": "Executed real official tests/*.py verifiers and weighted rubrics in isolated judge sandboxes using gemini-helium with strict S = 0.4·p + 0.6·[h=1]·O′ hard-constraint scoring",
+    "agyWavesCompleted": 14
   },
   "cross_judge_stats": {
-    "n": 65,
-    "meanX": 0.3896923076923077,
-    "meanY": 0.3493080461538462,
-    "delta": 0.04038426153846153,
-    "mae": 0.23128533846153834,
-    "r": 0.407447924535464,
-    "slope": 0.514878673203204,
-    "intercept": 0.14866378781173606
+    "n": 74,
+    "meanX": 0.3689189189189189,
+    "meanY": 0.32233274324324324,
+    "delta": 0.04658617567567569,
+    "mae": 0.22557766216216207,
+    "r": 0.4504225451782924,
+    "slope": 0.5906463698903596,
+    "intercept": 0.10443212299990787
   },
   "books": [
     {
@@ -439,6 +435,44 @@
           }
         }
       },
+      "agy_scores": {
+        "completedCount": 2,
+        "meanCompletedOnly": 0.2692,
+        "mean29": 0.0186,
+        "hcPass": 1,
+        "hcTotal": 2,
+        "byMode": {
+          "checks": {
+            "count": 2,
+            "mean": 0.2692
+          }
+        },
+        "tasks": {
+          "data-hall-mep-routing": {
+            "score": 0,
+            "gradingMode": "checks",
+            "hardConstraintsPass": false,
+            "summary": "Official dcgrade evaluator returned ERR_CLASH (combined_score=0.0) with 20 hard clashes across busway, cable tray, and containment roof-to-door interfaces, failing gate_1_no_hard_clash. Connectivity passed (6/6 rows, 22/"
+          },
+          "data-hall-mep-routing-offset": {
+            "score": 0.5384,
+            "gradingMode": "checks",
+            "hardConstraintsPass": true,
+            "summary": "Official dcgrade evaluator returned exec_status=OK with 0 hard clashes, passing gate_0, gate_1_no_hard_clash, and gate_2_connectivity (4/4 rows, 16/16 CHW consumers) for a combined_score of 0.5384 (objective=0.5707). Ded"
+          }
+        }
+      }
+    },
+    {
+      "book_id": "docker_fresh_agy_helium_mep3",
+      "label": "Docker Fresh AGY Helium (MEP3 Fix)",
+      "namespace": "phase1_docker_fresh/agy-helium__mep3-fix",
+      "model": "gemini-helium",
+      "done": 2,
+      "verified_ok": 2,
+      "empty": 0,
+      "unreached": 27,
+      "opus_scores": null,
       "agy_scores": null
     },
     {
@@ -447,8 +481,8 @@
       "namespace": "phase1_docker_fresh/nvidia-nemotron-3.5-super-vl-120b__h2v2-100t",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "done": 29,
-      "verified_ok": 22,
-      "empty": 7,
+      "verified_ok": 23,
+      "empty": 6,
       "unreached": 0,
       "opus_scores": {
         "completedCount": 20,
@@ -572,26 +606,44 @@
         }
       },
       "agy_scores": {
-        "completedCount": 19,
-        "meanCompletedOnly": 0.1558,
-        "mean29": 0.1021,
+        "completedCount": 22,
+        "meanCompletedOnly": 0.1366,
+        "mean29": 0.1036,
         "hcPass": 1,
-        "hcTotal": 19,
+        "hcTotal": 22,
         "byMode": {
           "checks": {
-            "count": 6,
-            "mean": 0.018
+            "count": 7,
+            "mean": 0.0154
           },
           "checks-judge": {
-            "count": 2,
+            "count": 3,
             "mean": 0
           },
           "rubric": {
-            "count": 11,
-            "mean": 0.2594
+            "count": 12,
+            "mean": 0.2414
           }
         },
         "tasks": {
+          "engineers-estimate-check": {
+            "score": 0.0435,
+            "gradingMode": "rubric",
+            "hardConstraintsPass": false,
+            "summary": "Delivered a formatted DOCX memorandum addressed to Callaway dated 10/31/2026, but failed all 4 high-weight (10 pt each) numerical reconciliation items plus 4 of 6 minor items (2.0/46.0 weighted score). Reported Section 2"
+          },
+          "lv-cable-sizing": {
+            "score": 0,
+            "gradingMode": "checks-judge",
+            "hardConstraintsPass": false,
+            "summary": "Official verifier grading/verification/run_grade.py (--no-judge) returned combined_score=0.0, exec_status=ok, parseable_rate=0.0 across all 22 circuits. Submission zip contains only build.py, extract_all.py, and extracte"
+          },
+          "roof-deck-design": {
+            "score": 0,
+            "gradingMode": "checks",
+            "hardConstraintsPass": false,
+            "summary": "Official verifier corrino/structural_task7_roof_deck_design/grading/verification/run_grade.py returned combined_score=0.0, exec_status=ok, parse_ok=false (deck_design.xlsx missing). All 6 heldout items (S02, S03, S04, S0"
+          },
           "emergency-spillway-check": {
             "score": 0.2703,
             "gradingMode": "rubric",
@@ -714,10 +766,10 @@
       "label": "Docker Fresh OR Nemotron Ultra 550B",
       "namespace": "phase1_docker_fresh/openrouter-nemotron-ultra-550b__h2v2-100t",
       "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "done": 4,
-      "verified_ok": 4,
-      "empty": 0,
-      "unreached": 25,
+      "done": 29,
+      "verified_ok": 21,
+      "empty": 8,
+      "unreached": 0,
       "opus_scores": {
         "completedCount": 2,
         "meanCompletedOnly": 0.385,
@@ -745,17 +797,53 @@
           }
         }
       },
-      "agy_scores": null
+      "agy_scores": {
+        "completedCount": 3,
+        "meanCompletedOnly": 0.1108,
+        "mean29": 0.0115,
+        "hcPass": 0,
+        "hcTotal": 3,
+        "byMode": {
+          "checks": {
+            "count": 2,
+            "mean": 0.1138
+          },
+          "checks-judge": {
+            "count": 1,
+            "mean": 0.1047
+          }
+        },
+        "tasks": {
+          "eor-review-corrections": {
+            "score": 0.1047,
+            "gradingMode": "checks-judge",
+            "hardConstraintsPass": false,
+            "summary": "Official run_grade.py + paper_score.py scored 0.1047 (0.4 * 0.2618 + 0.6 * 0; grader_reward=0.0334) across 34 items in BP-2+BP-3 with hard_pass_rate=0.0 and mean_objective_prime=0.0. Package is parseable with 100% regist"
+          },
+          "seismic-diaphragm-shear": {
+            "score": 0.2118,
+            "gradingMode": "checks",
+            "hardConstraintsPass": false,
+            "summary": "With ezdxf installed, official run_grade.py parsed all 5 deliverables cleanly (parse_ok=True) and paper_score.py scored 0.2118 (0.4 * 0.5294 + 0.6 * 0; grader_reward=0.1121). All 7 heldout scenarios (S02, S03, S05, S08, "
+          },
+          "wind-diaphragm-shear": {
+            "score": 0.0159,
+            "gradingMode": "checks",
+            "hardConstraintsPass": false,
+            "summary": "Official run_grade.py + paper_score.py parsed all 5 deliverables cleanly (parse_ok=True) and scored 0.0159 (0.4 * 0.0397 + 0.6 * 0; grader_reward=0.0008). Every heldout scenario (W02, W03, W05, W06, W08, W10, W11) failed"
+          }
+        }
+      }
     },
     {
       "book_id": "docker_fresh_agy_hydrogen",
       "label": "Docker Fresh AGY Hydrogen",
       "namespace": "phase1_docker_fresh/agy-hydrogen__h2v2-oneshot",
       "model": "gemini-4-hydrogen",
-      "done": 21,
-      "verified_ok": 15,
+      "done": 29,
+      "verified_ok": 23,
       "empty": 6,
-      "unreached": 8,
+      "unreached": 0,
       "opus_scores": {
         "completedCount": 15,
         "meanCompletedOnly": 0.4347,
@@ -853,19 +941,23 @@
         }
       },
       "agy_scores": {
-        "completedCount": 10,
-        "meanCompletedOnly": 0.5395,
-        "mean29": 0.1861,
-        "hcPass": 5,
-        "hcTotal": 10,
+        "completedCount": 16,
+        "meanCompletedOnly": 0.4683,
+        "mean29": 0.2584,
+        "hcPass": 7,
+        "hcTotal": 16,
         "byMode": {
           "checks": {
-            "count": 3,
-            "mean": 0.5427
+            "count": 5,
+            "mean": 0.4061
+          },
+          "checks-judge": {
+            "count": 2,
+            "mean": 0.1422
           },
           "rubric": {
-            "count": 7,
-            "mean": 0.5382
+            "count": 9,
+            "mean": 0.5753
           }
         },
         "tasks": {
@@ -892,6 +984,42 @@
             "gradingMode": "rubric",
             "hardConstraintsPass": false,
             "summary": "Strong Screen D AMI recomputation (2,400 kW, 8,760 intervals, 07/01/2024-06/30/2025, 0 exclusions, 1,100 kW overnight error) and accurate INCONCLUSIVE determinations on Screens B, C, and E, scoring 50/77 (0.6494). Howeve"
+          },
+          "eor-review-corrections": {
+            "score": 0,
+            "gradingMode": "checks-judge",
+            "hardConstraintsPass": false,
+            "summary": "Official run_grade.py scored 0.0000 (mean_p=0.0, hard_pass_rate=0.0) across all 34 BP-2/BP-3 comments because 3 of 7 required deliverables (constraint_register.xlsx, design_basis.md, continuation_sheet.md) are missing fr"
+          },
+          "foundation-strategy": {
+            "score": 0.2844,
+            "gradingMode": "checks-judge",
+            "hardConstraintsPass": false,
+            "summary": "Official run_grade.py (heldout, --no-judge) returned register-gated mean_p=0.7109, combined_score=0.3328, and hard_pass_rate=0.0 (physical H=1 on CR-P3 only, H=0 on CR-P1/CR-P4/CR-P6 due to F02/F03/F18 failures), yieldin"
+          },
+          "les-mesh-resolution": {
+            "score": 0.6341,
+            "gradingMode": "rubric",
+            "hardConstraintsPass": true,
+            "summary": "Weighted rubric score is 52.0/82.0 (0.6341). The memo and runnable mesh_resolution_calc.py nail the core physics (dx_fire=0.125 m, D*=3.742 m, D*/dx_fire=29.94 failing [5,10], Pope 84% alone, Item 4 open, no new run, unr"
+          },
+          "mv-conveyance-study": {
+            "score": 0.1882,
+            "gradingMode": "checks",
+            "hardConstraintsPass": false,
+            "summary": "Official run_grade.py (heldout, 5 circuits C01/C02/C04/C05/C06) returned combined_score=0.0444, mean_p=0.4706, hard_pass_rate=0.0, yielding eq1=0.4*0.4706=0.1882 (capped <=0.40 because h=0). While ampacity (H04), short-c"
+          },
+          "roof-deck-design": {
+            "score": 0.2143,
+            "gradingMode": "checks",
+            "hardConstraintsPass": false,
+            "summary": "Official run_grade.py (heldout, 6 scenarios S02/S03/S04/S06/S08/S10) returned combined_score=0.1148, mean_p=0.5357, hard_pass_rate=0.0, yielding eq1=0.4*0.5357=0.2143 (capped <=0.40 because h=0). Cost is $227,970.40 vs b"
+          },
+          "solar-witness-test-package": {
+            "score": 0.7761,
+            "gradingMode": "rubric",
+            "hardConstraintsPass": true,
+            "summary": "Weighted rubric score is 52.0/67.0 (0.7761). Equipment carriage calls, Lockmere Selvix SV-720 substitution, Tresbay withdrawal, CEL row citations, and full witness-test scope/roles/prerequisites for all 3 non-carried arr"
           },
           "data-center-site-model": {
             "score": 1,
@@ -937,47 +1065,11 @@
       "label": "Docker Fresh AGY G3.8 Flash",
       "namespace": "phase1_docker_fresh/agy-g38-flash__h2v2-oneshot",
       "model": "gemini-3.8-flash",
-      "done": 17,
-      "verified_ok": 4,
-      "empty": 13,
-      "unreached": 12,
-      "opus_scores": {
-        "completedCount": 4,
-        "meanCompletedOnly": 0.5425,
-        "mean29": 0.0748,
-        "byMode": {
-          "checks": {
-            "count": 2,
-            "mean": 0.335
-          },
-          "rubric": {
-            "count": 2,
-            "mean": 0.75
-          }
-        },
-        "tasks": {
-          "data-center-site-model": {
-            "score": 0.03,
-            "gradingMode": "checks",
-            "execGate": "cap_exec_crash_0.15"
-          },
-          "emergency-spillway-check": {
-            "score": 0.7,
-            "gradingMode": "rubric",
-            "execGate": null
-          },
-          "footing-settlement-verification": {
-            "score": 0.8,
-            "gradingMode": "rubric",
-            "execGate": null
-          },
-          "frame-extension-method": {
-            "score": 0.64,
-            "gradingMode": "checks",
-            "execGate": null
-          }
-        }
-      },
+      "done": 29,
+      "verified_ok": 6,
+      "empty": 23,
+      "unreached": 0,
+      "opus_scores": null,
       "agy_scores": {
         "completedCount": 4,
         "meanCompletedOnly": 0.2545,
@@ -1117,10 +1209,10 @@
       "label": "Docker Fresh Gemini Gemma 4 26B",
       "namespace": "phase1_docker_fresh/gemini-gemma-4-26b-a4b-it__h2v2-100t",
       "model": "gemma-4-26b-a4b-it",
-      "done": 4,
-      "verified_ok": 1,
-      "empty": 3,
-      "unreached": 25,
+      "done": 29,
+      "verified_ok": 14,
+      "empty": 15,
+      "unreached": 0,
       "opus_scores": {
         "completedCount": 1,
         "meanCompletedOnly": 0.02,
@@ -1139,17 +1231,37 @@
           }
         }
       },
-      "agy_scores": null
+      "agy_scores": {
+        "completedCount": 1,
+        "meanCompletedOnly": 0,
+        "mean29": 0,
+        "hcPass": 0,
+        "hcTotal": 1,
+        "byMode": {
+          "checks": {
+            "count": 1,
+            "mean": 0
+          }
+        },
+        "tasks": {
+          "wind-diaphragm-shear": {
+            "score": 0,
+            "gradingMode": "checks",
+            "hardConstraintsPass": false,
+            "summary": "Official run_grade.py + paper_score.py returned parse_ok=False and score=0.0 because all 5 required deliverables are missing. The submitted ZIP contains only a 38-line discovery.py script that reads the first 2,000 chara"
+          }
+        }
+      }
     },
     {
       "book_id": "docker_fresh_gemini_gemma4_31b",
       "label": "Docker Fresh Gemini Gemma 4 31B",
       "namespace": "phase1_docker_fresh/gemini-gemma-4-31b-it__h2v2-100t",
       "model": "gemma-4-31b-it",
-      "done": 4,
-      "verified_ok": 0,
-      "empty": 4,
-      "unreached": 25,
+      "done": 29,
+      "verified_ok": 4,
+      "empty": 25,
+      "unreached": 0,
       "opus_scores": null,
       "agy_scores": null
     },
@@ -1164,17 +1276,17 @@
       "unreached": 28,
       "opus_scores": {
         "completedCount": 1,
-        "meanCompletedOnly": 0.33,
-        "mean29": 0.0114,
+        "meanCompletedOnly": 0.3,
+        "mean29": 0.0103,
         "byMode": {
           "checks-judge": {
             "count": 1,
-            "mean": 0.33
+            "mean": 0.3
           }
         },
         "tasks": {
           "eor-review-corrections": {
-            "score": 0.33,
+            "score": 0.3,
             "gradingMode": "checks-judge",
             "execGate": null
           }

@@ -6,71 +6,77 @@
   <rect x="710" y="22" width="12" height="12" rx="2" fill="#f59e0b"/><text x="726" y="32" font-size="11" fill="#0f172a">Empty</text>
   <rect x="785" y="22" width="12" height="12" rx="2" fill="#cbd5e1"/><text x="801" y="32" font-size="11" fill="#0f172a">Unreached</text>
   
-        <text x="208" y="90.8434909090909" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh AGY Helium</text>
-        <rect x="220" y="81.2" width="655.0" height="13.3" fill="#059669"/>
-        <rect x="875.0" y="81.2" width="0.0" height="13.3" fill="#f59e0b"/>
-        <rect x="875.0" y="81.2" width="0.0" height="13.3" fill="#cbd5e1"/>
-        <text x="883.0" y="90.8434909090909" font-size="10.5" fill="#334155">29✓ / 0∅ / 0·</text>
+        <text x="208" y="89.60653333333333" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh AGY Helium</text>
+        <rect x="220" y="80.8" width="655.0" height="12.2" fill="#059669"/>
+        <rect x="875.0" y="80.8" width="0.0" height="12.2" fill="#f59e0b"/>
+        <rect x="875.0" y="80.8" width="0.0" height="12.2" fill="#cbd5e1"/>
+        <text x="883.0" y="89.60653333333333" font-size="10.5" fill="#334155">29✓ / 0∅ / 0·</text>
       
-        <text x="208" y="114.66167272727272" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh AGY Helium (MEP2 Fix)</text>
-        <rect x="220" y="105.1" width="45.2" height="13.3" fill="#059669"/>
-        <rect x="265.2" y="105.1" width="0.0" height="13.3" fill="#f59e0b"/>
-        <rect x="265.2" y="105.1" width="609.8" height="13.3" fill="#cbd5e1"/>
-        <text x="883.0" y="114.66167272727272" font-size="10.5" fill="#334155">2✓ / 0∅ / 27·</text>
+        <text x="208" y="111.43986666666666" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh AGY Helium (MEP2 Fix)</text>
+        <rect x="220" y="102.6" width="45.2" height="12.2" fill="#059669"/>
+        <rect x="265.2" y="102.6" width="0.0" height="12.2" fill="#f59e0b"/>
+        <rect x="265.2" y="102.6" width="609.8" height="12.2" fill="#cbd5e1"/>
+        <text x="883.0" y="111.43986666666666" font-size="10.5" fill="#334155">2✓ / 0∅ / 27·</text>
       
-        <text x="208" y="138.47985454545454" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh Nemotron VL</text>
-        <rect x="220" y="128.9" width="496.9" height="13.3" fill="#059669"/>
-        <rect x="716.9" y="128.9" width="158.1" height="13.3" fill="#f59e0b"/>
-        <rect x="875.0" y="128.9" width="0.0" height="13.3" fill="#cbd5e1"/>
-        <text x="883.0" y="138.47985454545454" font-size="10.5" fill="#334155">22✓ / 7∅ / 0·</text>
+        <text x="208" y="133.27319999999997" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh AGY Helium (MEP3 Fix)</text>
+        <rect x="220" y="124.5" width="45.2" height="12.2" fill="#059669"/>
+        <rect x="265.2" y="124.5" width="0.0" height="12.2" fill="#f59e0b"/>
+        <rect x="265.2" y="124.5" width="609.8" height="12.2" fill="#cbd5e1"/>
+        <text x="883.0" y="133.27319999999997" font-size="10.5" fill="#334155">2✓ / 0∅ / 27·</text>
       
-        <text x="208" y="162.29803636363636" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh OR Nemotron Ultra 550B</text>
-        <rect x="220" y="152.7" width="90.3" height="13.3" fill="#059669"/>
-        <rect x="310.3" y="152.7" width="0.0" height="13.3" fill="#f59e0b"/>
-        <rect x="310.3" y="152.7" width="564.7" height="13.3" fill="#cbd5e1"/>
-        <text x="883.0" y="162.29803636363636" font-size="10.5" fill="#334155">4✓ / 0∅ / 25·</text>
+        <text x="208" y="155.10653333333335" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh Nemotron VL</text>
+        <rect x="220" y="146.3" width="519.5" height="12.2" fill="#059669"/>
+        <rect x="739.5" y="146.3" width="135.5" height="12.2" fill="#f59e0b"/>
+        <rect x="875.0" y="146.3" width="0.0" height="12.2" fill="#cbd5e1"/>
+        <text x="883.0" y="155.10653333333335" font-size="10.5" fill="#334155">23✓ / 6∅ / 0·</text>
       
-        <text x="208" y="186.11621818181817" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh AGY Hydrogen</text>
-        <rect x="220" y="176.5" width="338.8" height="13.3" fill="#059669"/>
-        <rect x="558.8" y="176.5" width="135.5" height="13.3" fill="#f59e0b"/>
-        <rect x="694.3" y="176.5" width="180.7" height="13.3" fill="#cbd5e1"/>
-        <text x="883.0" y="186.11621818181817" font-size="10.5" fill="#334155">15✓ / 6∅ / 8·</text>
+        <text x="208" y="176.93986666666666" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh OR Nemotron Ultra 550B</text>
+        <rect x="220" y="168.1" width="474.3" height="12.2" fill="#059669"/>
+        <rect x="694.3" y="168.1" width="180.7" height="12.2" fill="#f59e0b"/>
+        <rect x="875.0" y="168.1" width="0.0" height="12.2" fill="#cbd5e1"/>
+        <text x="883.0" y="176.93986666666666" font-size="10.5" fill="#334155">21✓ / 8∅ / 0·</text>
       
-        <text x="208" y="209.93439999999998" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh AGY G3.8 Flash</text>
-        <rect x="220" y="200.3" width="90.3" height="13.3" fill="#059669"/>
-        <rect x="310.3" y="200.3" width="293.6" height="13.3" fill="#f59e0b"/>
-        <rect x="604.0" y="200.3" width="271.0" height="13.3" fill="#cbd5e1"/>
-        <text x="883.0" y="209.93439999999998" font-size="10.5" fill="#334155">4✓ / 13∅ / 12·</text>
+        <text x="208" y="198.7732" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh AGY Hydrogen</text>
+        <rect x="220" y="190.0" width="519.5" height="12.2" fill="#059669"/>
+        <rect x="739.5" y="190.0" width="135.5" height="12.2" fill="#f59e0b"/>
+        <rect x="875.0" y="190.0" width="0.0" height="12.2" fill="#cbd5e1"/>
+        <text x="883.0" y="198.7732" font-size="10.5" fill="#334155">23✓ / 6∅ / 0·</text>
       
-        <text x="208" y="233.75258181818182" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh Flint v1.1</text>
-        <rect x="220" y="224.1" width="90.3" height="13.3" fill="#059669"/>
-        <rect x="310.3" y="224.1" width="338.8" height="13.3" fill="#f59e0b"/>
-        <rect x="649.1" y="224.1" width="225.9" height="13.3" fill="#cbd5e1"/>
-        <text x="883.0" y="233.75258181818182" font-size="10.5" fill="#334155">4✓ / 15∅ / 10·</text>
+        <text x="208" y="220.60653333333335" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh AGY G3.8 Flash</text>
+        <rect x="220" y="211.8" width="135.5" height="12.2" fill="#059669"/>
+        <rect x="355.5" y="211.8" width="519.5" height="12.2" fill="#f59e0b"/>
+        <rect x="875.0" y="211.8" width="0.0" height="12.2" fill="#cbd5e1"/>
+        <text x="883.0" y="220.60653333333335" font-size="10.5" fill="#334155">6✓ / 23∅ / 0·</text>
       
-        <text x="208" y="257.5707636363636" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh Gemini Gemma 4 26B</text>
-        <rect x="220" y="248.0" width="22.6" height="13.3" fill="#059669"/>
-        <rect x="242.6" y="248.0" width="67.8" height="13.3" fill="#f59e0b"/>
-        <rect x="310.3" y="248.0" width="564.7" height="13.3" fill="#cbd5e1"/>
-        <text x="883.0" y="257.5707636363636" font-size="10.5" fill="#334155">1✓ / 3∅ / 25·</text>
+        <text x="208" y="242.43986666666666" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh Flint v1.1</text>
+        <rect x="220" y="233.6" width="90.3" height="12.2" fill="#059669"/>
+        <rect x="310.3" y="233.6" width="338.8" height="12.2" fill="#f59e0b"/>
+        <rect x="649.1" y="233.6" width="225.9" height="12.2" fill="#cbd5e1"/>
+        <text x="883.0" y="242.43986666666666" font-size="10.5" fill="#334155">4✓ / 15∅ / 10·</text>
       
-        <text x="208" y="281.3889454545454" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh Gemini Gemma 4 31B</text>
-        <rect x="220" y="271.8" width="0.0" height="13.3" fill="#059669"/>
-        <rect x="220.0" y="271.8" width="90.3" height="13.3" fill="#f59e0b"/>
-        <rect x="310.3" y="271.8" width="564.7" height="13.3" fill="#cbd5e1"/>
-        <text x="883.0" y="281.3889454545454" font-size="10.5" fill="#334155">0✓ / 4∅ / 25·</text>
+        <text x="208" y="264.2732" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh Gemini Gemma 4 26B</text>
+        <rect x="220" y="255.5" width="316.2" height="12.2" fill="#059669"/>
+        <rect x="536.2" y="255.5" width="338.8" height="12.2" fill="#f59e0b"/>
+        <rect x="875.0" y="255.5" width="0.0" height="12.2" fill="#cbd5e1"/>
+        <text x="883.0" y="264.2732" font-size="10.5" fill="#334155">14✓ / 15∅ / 0·</text>
       
-        <text x="208" y="305.2071272727273" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh G3.5 Flash Lite</text>
-        <rect x="220" y="295.6" width="22.6" height="13.3" fill="#059669"/>
-        <rect x="242.6" y="295.6" width="0.0" height="13.3" fill="#f59e0b"/>
-        <rect x="242.6" y="295.6" width="632.4" height="13.3" fill="#cbd5e1"/>
-        <text x="883.0" y="305.2071272727273" font-size="10.5" fill="#334155">1✓ / 0∅ / 28·</text>
+        <text x="208" y="286.10653333333335" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh Gemini Gemma 4 31B</text>
+        <rect x="220" y="277.3" width="90.3" height="12.2" fill="#059669"/>
+        <rect x="310.3" y="277.3" width="564.7" height="12.2" fill="#f59e0b"/>
+        <rect x="875.0" y="277.3" width="0.0" height="12.2" fill="#cbd5e1"/>
+        <text x="883.0" y="286.10653333333335" font-size="10.5" fill="#334155">4✓ / 25∅ / 0·</text>
       
-        <text x="208" y="329.02530909090905" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh Particle-1</text>
-        <rect x="220" y="319.4" width="0.0" height="13.3" fill="#059669"/>
-        <rect x="220.0" y="319.4" width="67.8" height="13.3" fill="#f59e0b"/>
-        <rect x="287.8" y="319.4" width="587.2" height="13.3" fill="#cbd5e1"/>
-        <text x="883.0" y="329.02530909090905" font-size="10.5" fill="#334155">0✓ / 3∅ / 26·</text>
+        <text x="208" y="307.93986666666666" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh G3.5 Flash Lite</text>
+        <rect x="220" y="299.1" width="22.6" height="12.2" fill="#059669"/>
+        <rect x="242.6" y="299.1" width="0.0" height="12.2" fill="#f59e0b"/>
+        <rect x="242.6" y="299.1" width="632.4" height="12.2" fill="#cbd5e1"/>
+        <text x="883.0" y="307.93986666666666" font-size="10.5" fill="#334155">1✓ / 0∅ / 28·</text>
+      
+        <text x="208" y="329.7732" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Docker Fresh Particle-1</text>
+        <rect x="220" y="321.0" width="0.0" height="12.2" fill="#059669"/>
+        <rect x="220.0" y="321.0" width="67.8" height="12.2" fill="#f59e0b"/>
+        <rect x="287.8" y="321.0" width="587.2" height="12.2" fill="#cbd5e1"/>
+        <text x="883.0" y="329.7732" font-size="10.5" fill="#334155">0✓ / 3∅ / 26·</text>
       
   <text x="547.5" y="376" text-anchor="middle" font-size="11.5" fill="#334155">Share of 29 Public Dev Tasks</text>
 </svg>
